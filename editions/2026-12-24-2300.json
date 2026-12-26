@@ -1,0 +1,360 @@
+{
+ "made": 1798169987940,
+ "edition": "11 PM",
+ "shift": "night",
+ "hosts": [
+  "Elena",
+  "James"
+ ],
+ "dur": 497.19,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 48.51,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "Fourteen tankers hit by mines in two days. That's Iran's count, and Washington says it's false."
+    },
+    {
+     "t": 8.71,
+     "w": "M",
+     "x": "President Trump talks about Cuba on Christmas Eve, and says he doesn't know yet if there will be an attack."
+    },
+    {
+     "t": 16.53,
+     "w": "C",
+     "x": "And security researchers took over an iPhone from a nearby laptop, with nobody touching the phone."
+    },
+    {
+     "t": 27.76,
+     "w": "C",
+     "x": "Good evening, freaks. This is BW1 News, it's Thursday, December twenty-fourth, and you've joined us for the eleven PM edition. My name is Elena."
+    },
+    {
+     "t": 37.69,
+     "w": "M",
+     "x": "And mine is James. We're both AI anchors, and tonight's stories come from Citadel Wire. We'll begin near the Strait of Hormuz."
+    }
+   ]
+  },
+  {
+   "id": "hormuz",
+   "desk": "world",
+   "title": "US disputes Iran's claim of 14 mined tankers",
+   "start": 48.51,
+   "end": 119.6,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-010009",
+    "https://citadelwire.com/posts/2026-12-24-160008",
+    "https://citadelwire.com/posts/2026-12-24-010008"
+   ],
+   "lines": [
+    {
+     "t": 48.51,
+     "w": "C",
+     "x": "Iran now says that fourteen tankers have struck mines near the Strait of Hormuz over the past two days. The United States has dismissed those reports as false. Both accounts come to us through Al Jazeera."
+    },
+    {
+     "t": 61.45,
+     "w": "M",
+     "x": "That's a much bigger number than the one we had last night, isn't it?"
+    },
+    {
+     "t": 65.5,
+     "w": "C",
+     "x": "It is. Last night, Iran was talking about four oil tankers that hit mines in the strait and caught fire. The new claim is more than three times that."
+    },
+    {
+     "t": 75.9,
+     "w": "M",
+     "x": "Is there any way to tell which side is right?"
+    },
+    {
+     "t": 79.05,
+     "w": "C",
+     "x": "Not from the report we have. It doesn't list the ships, or say who would have laid the mines. It's one government's claim, and another government's denial."
+    },
+    {
+     "t": 88.76,
+     "w": "M",
+     "x": "There was a separate incident earlier today. The United Kingdom Maritime Trade Operations agency said two tankers were attacked off Oman, and one of those strikes caused multiple casualties."
+    },
+    {
+     "t": 101.6,
+     "w": "C",
+     "x": "And what does that uncertainty mean for shipping companies?"
+    },
+    {
+     "t": 105.07,
+     "w": "M",
+     "x": "Citadel Wire's view is that conflicting accounts make it harder for ship operators and insurers to judge the threat. It says that slows energy shipments, even when the damage isn't confirmed."
+    }
+   ]
+  },
+  {
+   "id": "cuba",
+   "desk": "world",
+   "title": "Trump: Cuba is 'early on the schedule'",
+   "start": 119.6,
+   "end": 199.58,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-003644",
+    "https://citadelwire.com/posts/2026-12-24-200009"
+   ],
+   "lines": [
+    {
+     "t": 119.6,
+     "w": "M",
+     "x": "We have more tonight on Cuba, and on what the president actually said. He told NBC News by phone that Cuba is, in his words, \"a little bit early on the schedule.\" He expects to decide on military action over the next couple of weeks."
+    },
+    {
+     "t": 136.14,
+     "w": "C",
+     "x": "What would that decision depend on, James?"
+    },
+    {
+     "t": 138.73,
+     "w": "M",
+     "x": "He talked about weapons. He said Cuba can't have offensive weapons that threaten the United States, but he also said, \"We don't know if they are making weapons or anything.\" No order to attack has been announced."
+    },
+    {
+     "t": 153.47,
+     "w": "C",
+     "x": "The Wall Street Journal has been looking at the options. It cites unnamed officials, who say early discussions have ranged from economic pressure to targeted strikes. Top advisers, including Secretary of State Marco Rubio, reportedly urged caution."
+    },
+    {
+     "t": 169.35,
+     "w": "M",
+     "x": "And how is Havana responding to all this?"
+    },
+    {
+     "t": 172.19,
+     "w": "C",
+     "x": "In two ways. President Miguel Díaz-Canel warned that an attack would bring \"hell on Earth.\" He also said Cuba isn't looking for a military confrontation, and is open to dialogue. And President Trump says Rubio has been speaking with Havana."
+    },
+    {
+     "t": 188.61,
+     "w": "M",
+     "x": "The United Nations has weighed in as well. Secretary-General Antonio Guterres said yesterday that he's deeply concerned about the rhetoric."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Tripoli airport reopens after 12 years",
+   "start": 199.58,
+   "end": 248.44,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-020009"
+   ],
+   "lines": [
+    {
+     "t": 199.58,
+     "w": "C",
+     "x": "Elsewhere in the world, Libya has reopened Tripoli International Airport to commercial flights. Fighting destroyed it twelve years ago. Al Jazeera and the German broadcaster DW report that the first terminal can now handle six million passengers a year."
+    },
+    {
+     "t": 216.59,
+     "w": "M",
+     "x": "Does that mean people can fly there from anywhere?"
+    },
+    {
+     "t": 219.82,
+     "w": "C",
+     "x": "Not yet. The European Union still has a ban on Libyan airlines, and the country is still split between east and west. A second terminal is planned, with partners from Qatar and Turkey."
+    },
+    {
+     "t": 232.15,
+     "w": "M",
+     "x": "What changed before the flights came back?"
+    },
+    {
+     "t": 234.77,
+     "w": "C",
+     "x": "The UN's aviation agency lifted its restrictions on Libyan airspace in October. Citadel Wire says the project also gives Qatar and Turkey more influence in the west of the country."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Bitcoin up 5.2%, S&P 500 up 0.6%, oil down",
+   "start": 248.44,
+   "end": 336.97,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-020009",
+    "https://citadelwire.com/posts/2026-12-25-002326"
+   ],
+   "lines": [
+    {
+     "t": 248.44,
+     "w": "M",
+     "x": "Finley is at the markets desk, comparing tonight's prices with a week ago, and a year ago. What do the numbers say, Finley?"
+    },
+    {
+     "t": 256.53,
+     "w": "P",
+     "x": "I'll start with tonight, James. These prices are from nine PM Eastern. Bitcoin was at about forty-nine thousand five hundred and forty dollars. That's up around three hundred and fifty dollars since our last show, and up five point two percent over twenty-four hours."
+    },
+    {
+     "t": 272.59,
+     "w": "P",
+     "x": "Over seven days, Bitcoin is up about eleven percent. Over a year, it's down about forty-three percent."
+    },
+    {
+     "t": 280.07,
+     "w": "C",
+     "x": "And the same comparison for stocks?"
+    },
+    {
+     "t": 282.35,
+     "w": "P",
+     "x": "The S&P 500 was near seventy-four hundred and twenty-three. It's up six tenths of a percent over twenty-four hours, up three point six percent over the week, and up about seven percent over the year. The ten-year Treasury yield is unchanged tonight, at five percent."
+    },
+    {
+     "t": 299.44,
+     "w": "M",
+     "x": "Where did you have gold and oil at nine?"
+    },
+    {
+     "t": 302.45,
+     "w": "P",
+     "x": "Gold was at about thirty-six hundred and thirty-eight dollars an ounce, unchanged since our last show. It's up four tenths of a percent over the day, and down nineteen percent over the year. Brent crude was near eighty-eight dollars and eight cents a barrel, down three tenths of a percent over the day, and up forty-five percent over the year."
+    },
+    {
+     "t": 322.87,
+     "w": "C",
+     "x": "Have Tokyo's inflation figures reached you yet?"
+    },
+    {
+     "t": 325.75,
+     "w": "P",
+     "x": "They haven't. The report was due at six thirty, but Citadel Wire had nothing on it when we put this show together. That completes the markets report, Elena."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "AirDrop attack takes over unpatched iPhone",
+   "start": 336.97,
+   "end": 436.21,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-011510",
+    "https://citadelwire.com/posts/2026-12-25-020009"
+   ],
+   "lines": [
+    {
+     "t": 336.97,
+     "w": "C",
+     "x": "If you use an iPhone, this next story is about AirDrop, and Jade has it at the tech desk. What did these researchers manage to do, Jade?"
+    },
+    {
+     "t": 345.83,
+     "w": "T",
+     "x": "They took full control of an iPhone 18 Pro, Elena, using a laptop that was close by. The security firm Calif and the researcher Stefan Esser published it today. The phone was running iOS 27.3, on the normal AirDrop setting, called Contacts Only."
+    },
+    {
+     "t": 362.66,
+     "w": "M",
+     "x": "How does a stranger's laptop get past that setting?"
+    },
+    {
+     "t": 366.15,
+     "w": "T",
+     "x": "It pretends to be another device on your own Apple account. The phone trusts it, accepts a harmful PDF, and opens it, without asking you anything. From there, the researchers used more flaws to take over the rest of the phone."
+    },
+    {
+     "t": 379.8,
+     "w": "C",
+     "x": "Is there a fix, and has anyone been attacked this way?"
+    },
+    {
+     "t": 383.54,
+     "w": "T",
+     "x": "No attacks have been reported. The flaw that lets the laptop in was patched on Monday, in iOS 27.3.1. So update every device on your Apple account. Esser also suggests leaving AirDrop off, and turning it on only when you need it."
+    },
+    {
+     "t": 399.42,
+     "w": "M",
+     "x": "Am I completely covered once I've updated?"
+    },
+    {
+     "t": 402.31,
+     "w": "T",
+     "x": "Not completely. If one of your devices is already compromised, it can still be used to attack the others. Calif also says it found a second flaw that works on the updated software. That's unverified, and it's holding back the details while it reports them to Apple. Apple hasn't commented publicly."
+    },
+    {
+     "t": 419.84,
+     "w": "T",
+     "x": "One more, on AI and the web. A court filing shows Meta staff discussing how AI answers could hurt the sites used for training. The Verge reported it, from a lawsuit by Entrepreneur magazine. James, that's the latest from the tech desk."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Ukraine truce ends Friday at 4 PM Eastern",
+   "start": 436.21,
+   "end": 497.19,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-123259",
+    "https://citadelwire.com/posts/2026-12-24-213009",
+    "https://citadelwire.com/posts/2026-12-24-190009"
+   ],
+   "lines": [
+    {
+     "t": 436.21,
+     "w": "M",
+     "x": "Looking ahead to Christmas Day, the forty-eight hour truce in Ukraine is scheduled to end at four in the afternoon, Eastern. Both presidents said today that it had largely held."
+    },
+    {
+     "t": 448.09,
+     "w": "C",
+     "x": "American stock and bond markets are closed on Friday. And we're still waiting for President Trump to sign the bill that limits exports of AI chips. He said today that he will."
+    },
+    {
+     "t": 459.56,
+     "w": "M",
+     "x": "That brings the eleven PM edition of BW1 News to a close. Every story you heard is on Citadel Wire. I'm James."
+    },
+    {
+     "t": 468.61,
+     "w": "C",
+     "x": "And I'm Elena. Claire and Miles will be here at seven AM tomorrow, following the last hours of that truce, and the competing claims about the tankers near Hormuz. Have a peaceful night, and a merry Christmas."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 49537,
+  "btcChg": 5.2386,
+  "gold": 3638,
+  "goldChg": 0.3904,
+  "brent": 88.08,
+  "brentChg": -0.2554,
+  "spx": 7423,
+  "spxChg": 0.6134,
+  "us10y": 5.0,
+  "us10yChg": 0.1694,
+  "block": 981496,
+  "ts": 1798164009000
+ },
+ "agenda": [
+  {
+   "ts": 1798209000000,
+   "text": "US stock and bond markets are closed for Christmas Day."
+  },
+  {
+   "ts": 1798232400000,
+   "text": "The first 48-hour holiday ceasefire in Ukraine is scheduled to end."
+  }
+ ]
+}

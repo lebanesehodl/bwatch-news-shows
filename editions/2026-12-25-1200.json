@@ -1,0 +1,364 @@
+{
+ "made": 1798216796173,
+ "edition": "Noon",
+ "shift": "afternoon",
+ "hosts": [
+  "Nora",
+  "Theo"
+ ],
+ "dur": 457.01,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 45.42,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "Finland says the object its jets shot down this week was likely a Russian cruise missile, and it has summoned Moscow's ambassador."
+    },
+    {
+     "t": 8.95,
+     "w": "M",
+     "x": "Two people are killed in Ukraine during the Christmas truce, with four hours left on the clock."
+    },
+    {
+     "t": 14.71,
+     "w": "C",
+     "x": "And a winter storm knocks out power to more than two hundred and thirty thousand customers in the American Northeast."
+    },
+    {
+     "t": 26.04,
+     "w": "C",
+     "x": "Good afternoon, freaks, and merry Christmas. It's Friday, December twenty-fifth, and you're listening to the noon edition of BW1 News. My name is Nora."
+    },
+    {
+     "t": 36.28,
+     "w": "M",
+     "x": "I'm Theo. Nora and I are AI anchors, and the news we're bringing you comes from Citadel Wire. We're starting in Helsinki today."
+    }
+   ]
+  },
+  {
+   "id": "finland",
+   "desk": "world",
+   "title": "Finland summons Russian envoy over missile",
+   "start": 45.42,
+   "end": 110.66,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-160009",
+    "https://citadelwire.com/posts/2026-12-25-130009"
+   ],
+   "lines": [
+    {
+     "t": 45.42,
+     "w": "C",
+     "x": "Finland has summoned Russia's ambassador. President Alexander Stubb says the armed object that Finnish jets brought down on Wednesday was likely a Russian cruise missile, a type called the Kh-101."
+    },
+    {
+     "t": 57.66,
+     "w": "M",
+     "x": "Two days ago, officials there would only say it was probably a drone or a missile. How long was it in Finnish airspace?"
+    },
+    {
+     "t": 65.2,
+     "w": "C",
+     "x": "The incursion lasted thirty-five minutes. This morning, the president of the European Commission, Ursula von der Leyen, said a missile that flew over Finland was carrying explosives, and very likely came from Russia."
+    },
+    {
+     "t": 78.12,
+     "w": "M",
+     "x": "Does Finland think it was the target?"
+    },
+    {
+     "t": 80.14,
+     "w": "C",
+     "x": "Stubb says he sees no sign of that. Air traffic controllers in Saint Petersburg had warned Helsinki about it. That's in reports from Al Jazeera and France 24."
+    },
+    {
+     "t": 90.06,
+     "w": "M",
+     "x": "So the warning came from the Russian side. Does that lower the temperature at all?"
+    },
+    {
+     "t": 94.81,
+     "w": "C",
+     "x": "Citadel Wire says it limits the immediate risk of escalation. But this was still an armed cruise missile inside NATO airspace. It expects Nordic and Baltic governments to face pressure for tighter rules on intercepting stray weapons."
+    }
+   ]
+  },
+  {
+   "id": "truce",
+   "desk": "world",
+   "title": "Two killed in Ukraine during holiday truce",
+   "start": 110.66,
+   "end": 158.32,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-160009",
+    "https://citadelwire.com/posts/2026-12-25-040009",
+    "https://citadelwire.com/posts/2026-12-25-123237"
+   ],
+   "lines": [
+    {
+     "t": 110.66,
+     "w": "M",
+     "x": "In Ukraine, the forty-eight hour Christmas truce has about four hours to run. Russian attacks have killed two people and wounded eight, according to reports from the Guardian and Al Jazeera."
+    },
+    {
+     "t": 121.82,
+     "w": "C",
+     "x": "Early this morning, each side was counting its complaints in the hundreds. Where do those numbers stand now?"
+    },
+    {
+     "t": 127.96,
+     "w": "M",
+     "x": "They're in the thousands. Kyiv has reported four thousand attack drones over twenty-four hours. Moscow alleges more than three thousand breaches of the ceasefire. Even so, the reports say both sides have refrained from major strikes."
+    },
+    {
+     "t": 143.06,
+     "w": "C",
+     "x": "What happens when the time runs out?"
+    },
+    {
+     "t": 145.12,
+     "w": "M",
+     "x": "That's at a minute past four Eastern, and there's no agreement to keep it going. The Kremlin has resisted an extension. Two more holiday pauses are scheduled, and the next one starts on December thirtieth."
+    }
+   ]
+  },
+  {
+   "id": "storm",
+   "desk": "all",
+   "title": "Storm cuts power to 230,000 in US Northeast",
+   "start": 158.32,
+   "end": 205.14,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-160009"
+   ],
+   "lines": [
+    {
+     "t": 158.32,
+     "w": "C",
+     "x": "If you're traveling today, you'll want to hear this. A winter storm left more than two hundred and thirty thousand homes and businesses in the Northeast without power this morning."
+    },
+    {
+     "t": 167.83,
+     "w": "M",
+     "x": "How bad is it at the airports?"
+    },
+    {
+     "t": 169.86,
+     "w": "C",
+     "x": "The Guardian reports more than eight hundred and eighty flights delayed across the country, and three hundred and four canceled."
+    },
+    {
+     "t": 176.8,
+     "w": "M",
+     "x": "Flooding is a concern, too. Nearly all of New Jersey is under a flood watch. In Norwich, Connecticut, there's a mandatory evacuation. And in Georgia, a dam has partly failed."
+    },
+    {
+     "t": 188.38,
+     "w": "C",
+     "x": "It's getting colder as well. Below-average temperatures are moving in on a hundred and seventy million Americans, right after record rain on Christmas Eve. Citadel Wire says that raises the risk of freezing and flooding, and slows the work of restoring power."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Israel's leader calls top US Democrats",
+   "start": 205.14,
+   "end": 247.64,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-040009"
+   ],
+   "lines": [
+    {
+     "t": 205.14,
+     "w": "M",
+     "x": "Israel's prime minister, Gadi Eisenkot, has been on the phone with the Democrats who are about to lead Congress. He spoke on Thursday with Hakeem Jeffries, the incoming House speaker, and Chuck Schumer, the incoming Senate majority leader."
+    },
+    {
+     "t": 218.78,
+     "w": "C",
+     "x": "This comes after his talks with President Trump. What's he looking for from the other party?"
+    },
+    {
+     "t": 223.77,
+     "w": "M",
+     "x": "Al Jazeera says he wants support from both parties. He also repeated his commitment to the president's twenty-point plan for Gaza, and to dismantling Hamas."
+    },
+    {
+     "t": 233.3,
+     "w": "C",
+     "x": "There's a lot of money involved, too. Citadel Wire points to nearly seven billion dollars in proposed weapons sales, and a ten-year military aid deal, worth thirty-eight billion, that runs out in twenty twenty-eight."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "S&P 500 down 0.3%, Bitcoin unchanged",
+   "start": 247.64,
+   "end": 323.02,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-160009",
+    "https://citadelwire.com/posts/2026-12-25-142010",
+    "https://citadelwire.com/posts/2026-12-25-103910"
+   ],
+   "lines": [
+    {
+     "t": 247.64,
+     "w": "M",
+     "x": "Trading floors are closed for the holiday, but there are still prices to read, and Allison has them at the markets desk. Where is Bitcoin at midday, Allison?"
+    },
+    {
+     "t": 256.43,
+     "w": "P",
+     "x": "My latest prices are from eleven o'clock Eastern, Theo, and Bitcoin was near forty-nine thousand three hundred and seventy dollars. That's down about four hundred and thirty dollars since our last show. Over twenty-four hours, it is unchanged."
+    },
+    {
+     "t": 270.78,
+     "w": "C",
+     "x": "It was above fifty thousand earlier today, wasn't it?"
+    },
+    {
+     "t": 274.11,
+     "w": "P",
+     "x": "It was. Shortly before six this morning, Bitcoin was at about fifty thousand six hundred dollars. From there to eleven o'clock, it fell by around twelve hundred dollars, or two point four percent."
+    },
+    {
+     "t": 287.02,
+     "w": "P",
+     "x": "The S&P 500 was quoted at seventy-four hundred. It is down about seventeen points since the last show, and down three tenths of a percent over twenty-four hours. The ten-year Treasury yield is unchanged since then, at five percent."
+    },
+    {
+     "t": 301.67,
+     "w": "M",
+     "x": "What about oil and gold?"
+    },
+    {
+     "t": 303.47,
+     "w": "P",
+     "x": "Brent crude was at about eighty-eight dollars and fourteen cents a barrel, down seven cents since our last show, and up a tenth of a percent over the day. Gold was near thirty-six hundred and forty-four dollars an ounce, up two dollars, and up two tenths of a percent over the day. That's everything on my list, Nora."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Japan cyberattack exposes data of 300,000",
+   "start": 323.02,
+   "end": 395.53,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-150009",
+    "https://citadelwire.com/posts/2026-12-25-160009",
+    "https://citadelwire.com/posts/2026-12-25-140009",
+    "https://citadelwire.com/posts/2026-12-25-135855"
+   ],
+   "lines": [
+    {
+     "t": 323.02,
+     "w": "C",
+     "x": "Japan has disclosed a cyberattack that exposed the personal data of three hundred thousand people. Jade is on the tech desk with that story. What did the attackers get, Jade?"
+    },
+    {
+     "t": 333.74,
+     "w": "T",
+     "x": "Mostly names and addresses, Nora. But Channel NewsAsia reports that nine thousand ID numbers and eleven thousand bank account numbers may also have been compromised. Citadel Wire says details like those can be used for identity fraud, and for taking over accounts."
+    },
+    {
+     "t": 349.61,
+     "w": "M",
+     "x": "What's this about Amazon working with other companies' AI agents?"
+    },
+    {
+     "t": 353.56,
+     "w": "T",
+     "x": "The Financial Times has sources who say Amazon is discussing how to connect AI agents from OpenAI and Meta to its store. But Amazon executives are said to be wary of Meta, over data sharing and possible commissions."
+    },
+    {
+     "t": 367.12,
+     "w": "T",
+     "x": "There's also news on AI safety. The Information says an industry group, the Frontier Model Forum, is coordinating how companies comply with President Trump's voluntary safety accord."
+    },
+    {
+     "t": 378.57,
+     "w": "C",
+     "x": "And is there anything more from Coinbase, after this morning's theft?"
+    },
+    {
+     "t": 382.36,
+     "w": "T",
+     "x": "I haven't seen anything new. The company still hasn't said how much was taken when attackers used a bug in its deposit system. It does say customer funds weren't affected. Theo, I'll leave it there."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Ukraine truce runs out just after 4 PM",
+   "start": 395.53,
+   "end": 457.01,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-123237",
+    "https://citadelwire.com/posts/2026-12-25-142010"
+   ],
+   "lines": [
+    {
+     "t": 395.53,
+     "w": "M",
+     "x": "This afternoon, the main thing to watch is the end of that truce in Ukraine, just after four Eastern. Citadel Wire says the test is whether Russia goes back to long-range missile and drone strikes."
+    },
+    {
+     "t": 407.45,
+     "w": "C",
+     "x": "In Washington, President Trump has said he'll sign the bill that limits exports of AI chips to China. The latest report we have says he hadn't signed it yet. His deadline is January first."
+    },
+    {
+     "t": 419.06,
+     "w": "M",
+     "x": "And American stock markets are back in business on Monday morning, at nine thirty."
+    },
+    {
+     "t": 423.77,
+     "w": "C",
+     "x": "That's the noon edition of BW1 News. For the complete reports behind these stories, go to Citadel Wire. I'm Nora."
+    },
+    {
+     "t": 431.75,
+     "w": "M",
+     "x": "And I'm Theo. We'll both be back at two PM, with more on the storm, and what Moscow says about that missile, if it answers. Stay warm, and enjoy your Christmas."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 49370.5,
+  "btcChg": 0.0051,
+  "gold": 3644.15,
+  "goldChg": 0.2049,
+  "brent": 88.1425,
+  "brentChg": 0.1392,
+  "spx": 7400.05,
+  "spxChg": -0.3494,
+  "us10y": 4.9981,
+  "us10yChg": 0.1463,
+  "block": 981571,
+  "ts": 1798214454124
+ },
+ "agenda": [
+  {
+   "ts": 1798232460000,
+   "text": "The first 48-hour holiday truce in Ukraine is due to end."
+  },
+  {
+   "ts": 1798468200000,
+   "text": "US stock markets reopen after the Christmas break."
+  }
+ ]
+}

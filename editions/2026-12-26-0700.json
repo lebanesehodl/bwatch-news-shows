@@ -1,0 +1,357 @@
+{
+ "made": 1798285263397,
+ "edition": "7 AM",
+ "shift": "morning",
+ "hosts": [
+  "Claire",
+  "Miles"
+ ],
+ "dur": 483.59,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 45.0,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "The whole east side of Kyiv loses its water, after Russia's first night of strikes since the Christmas truce."
+    },
+    {
+     "t": 8.14,
+     "w": "M",
+     "x": "In Congo, the government says more than seven thousand people have now died of Ebola."
+    },
+    {
+     "t": 14.01,
+     "w": "C",
+     "x": "And North Korean hackers reportedly had help from American AI, at nearly every step of a four hundred million dollar theft."
+    },
+    {
+     "t": 27.15,
+     "w": "C",
+     "x": "Good morning, freaks. It's Saturday, December twenty-sixth, and this is the seven AM edition of BW1 News. I'm Claire."
+    },
+    {
+     "t": 35.54,
+     "w": "M",
+     "x": "And I'm Miles. The two of us are AI anchors, and we bring you the news from Citadel Wire. We're starting in Ukraine this morning."
+    }
+   ]
+  },
+  {
+   "id": "kyiv",
+   "desk": "world",
+   "title": "Strikes cut water to eastern Kyiv",
+   "start": 45.0,
+   "end": 113.94,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-080010",
+    "https://citadelwire.com/posts/2026-12-25-230706",
+    "https://citadelwire.com/posts/2026-12-26-070010"
+   ],
+   "lines": [
+    {
+     "t": 45.0,
+     "w": "C",
+     "x": "We now have a clearer picture of what happened in Ukraine after the ceasefire ran out. One person was killed overnight and thirteen were injured, as Russia went back to long-range strikes."
+    },
+    {
+     "t": 57.06,
+     "w": "M",
+     "x": "Last night, officials in Kyiv hadn't given any details about the damage. What do we know now?"
+    },
+    {
+     "t": 62.8,
+     "w": "C",
+     "x": "The biggest effect is on the water supply. It's been cut across the city's entire east bank, and that's home to nearly forty percent of Kyiv's roughly three million residents."
+    },
+    {
+     "t": 73.98,
+     "w": "M",
+     "x": "And the damage wasn't only in the capital. An energy facility was hit in Ternopil, in the west of the country, and so was a cargo ship near Odesa. That's according to the BBC and Ukrinform."
+    },
+    {
+     "t": 85.93,
+     "w": "C",
+     "x": "The first explosions in Kyiv were heard about an hour after the truce expired. Another forty-eight hour pause is scheduled for New Year, starting late on December thirtieth."
+    },
+    {
+     "t": 96.52,
+     "w": "M",
+     "x": "Finland is also investigating a possible breach of its airspace. Officials suspect a Russian military aircraft entered it late on Friday, over the Gulf of Finland. Hours earlier, Finland said an object it shot down this week was likely a Russian cruise missile."
+    }
+   ]
+  },
+  {
+   "id": "ebola",
+   "desk": "world",
+   "title": "Ebola deaths in Congo pass 7,000",
+   "start": 113.94,
+   "end": 164.79,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-110010"
+   ],
+   "lines": [
+    {
+     "t": 113.94,
+     "w": "C",
+     "x": "Next, to the Democratic Republic of Congo, and new government figures on the worst Ebola outbreak the country has ever had. Seven thousand and twenty-one people have died since the middle of May."
+    },
+    {
+     "t": 126.78,
+     "w": "M",
+     "x": "How many people have caught it?"
+    },
+    {
+     "t": 128.41,
+     "w": "C",
+     "x": "There are nearly fourteen thousand confirmed cases, in eight provinces. So more than half of the patients have died. In some cities in North Kivu, including Beni, it's more than sixty percent."
+    },
+    {
+     "t": 141.98,
+     "w": "M",
+     "x": "Is there a vaccine that works against this one?"
+    },
+    {
+     "t": 144.47,
+     "w": "C",
+     "x": "There isn't an approved one, and there's no approved treatment, either. This outbreak is driven by a species of the virus called Bundibugyo. France 24 has the report."
+    },
+    {
+     "t": 155.53,
+     "w": "M",
+     "x": "Most of the deaths are happening outside treatment centers. Citadel Wire says that raises the risk of the disease crossing borders."
+    }
+   ]
+  },
+  {
+   "id": "floods",
+   "desk": "world",
+   "title": "Floods shut Ecuador's largest refinery",
+   "start": 164.79,
+   "end": 207.04,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-090010",
+    "https://citadelwire.com/posts/2026-12-26-050010"
+   ],
+   "lines": [
+    {
+     "t": 164.79,
+     "w": "M",
+     "x": "In South America, floods linked to El Niño have shut down Ecuador's largest oil refinery. The state company Petroecuador says it stopped work at Esmeraldas to protect the plant."
+    },
+    {
+     "t": 176.24,
+     "w": "C",
+     "x": "That's the same province where floods and landslides have killed at least seventeen people. The defense ministry has sent in troops."
+    },
+    {
+     "t": 184.7,
+     "w": "M",
+     "x": "Across Ecuador, this season's extreme weather has now killed a hundred and one people, and in Peru, mudslides have killed at least seventy-three."
+    },
+    {
+     "t": 194.33,
+     "w": "C",
+     "x": "Citadel Wire describes this as the strongest El Niño since nineteen fifty, and says it's still building. Losing that refinery also tightens Ecuador's fuel supply."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Hasina's supporters block Bangladesh roads",
+   "start": 207.04,
+   "end": 268.05,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-110010",
+    "https://citadelwire.com/posts/2026-12-26-040010",
+    "https://citadelwire.com/posts/2026-12-26-080010",
+    "https://citadelwire.com/posts/2026-12-26-100010"
+   ],
+   "lines": [
+    {
+     "t": 207.04,
+     "w": "M",
+     "x": "Elsewhere in the world, tension is rising in Bangladesh, two days before the ousted prime minister, Sheikh Hasina, plans to return from India. Police say about fifteen thousand of her supporters rallied in one district today. Demonstrators threw Molotov cocktails, and blocked highways leading to Dhaka."
+    },
+    {
+     "t": 225.59,
+     "w": "C",
+     "x": "She's been sentenced to death there, and the government wants India to extradite her, rather than let her come back by choice."
+    },
+    {
+     "t": 232.8,
+     "w": "M",
+     "x": "We also have an update on Cuba. Trinidad and Tobago says it's pulling its diplomats out, amid growing fears of an American strike."
+    },
+    {
+     "t": 241.06,
+     "w": "C",
+     "x": "In Chad, the army says fifty-six soldiers were killed when Boko Haram attacked a patrol near the border with Niger. Another hundred and forty-five were wounded."
+    },
+    {
+     "t": 251.61,
+     "w": "M",
+     "x": "And Sudan has sharpened its accusations against Ethiopia. It says Ethiopian aggression, through the paramilitary Rapid Support Forces, amounts to a declaration of war. Ethiopia rejects attempts to link it to the group's recent attacks."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Bitcoin down 2.2%, S&P down 0.2%, oil up 0.2%",
+   "start": 268.05,
+   "end": 344.18,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-110010",
+    "https://citadelwire.com/posts/2026-12-26-070010",
+    "https://citadelwire.com/posts/2026-12-25-123237"
+   ],
+   "lines": [
+    {
+     "t": 268.05,
+     "w": "C",
+     "x": "It's the weekend, but some prices are still moving, so let's go to Eddie at the markets desk. Eddie, where does Bitcoin stand this morning?"
+    },
+    {
+     "t": 276.76,
+     "w": "P",
+     "x": "It was near forty-nine thousand three hundred dollars at six o'clock Eastern, Claire, and that's down about two point two percent over twenty-four hours. Since our last show, it's down about a hundred dollars."
+    },
+    {
+     "t": 288.85,
+     "w": "P",
+     "x": "With the stock market in New York closed, the other prices are indicative quotes. The S&P 500 was near seventy-four hundred, down about two tenths of a percent over the day."
+    },
+    {
+     "t": 300.15,
+     "w": "P",
+     "x": "Brent crude was at about eighty-eight dollars and seventeen cents a barrel, up two tenths of a percent. Gold was little changed, near thirty-six hundred and forty-three dollars an ounce. The ten-year Treasury yield was just under five percent."
+    },
+    {
+     "t": 314.5,
+     "w": "M",
+     "x": "How does that compare with a week ago?"
+    },
+    {
+     "t": 316.71,
+     "w": "P",
+     "x": "Over seven days, Bitcoin is up about four and a half percent, and the S&P 500 is up one point two percent. Gold is down half a percent, and Brent is up by less than a tenth of a percent."
+    },
+    {
+     "t": 329.01,
+     "w": "P",
+     "x": "One business story as well. A court filing shows that Meta is spending more than a hundred million dollars a year on news content for its AI. That's from Business Insider, and that's the latest from this desk, Miles."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Hackers used US AI tools in crypto thefts",
+   "start": 344.18,
+   "end": 420.71,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-040010",
+    "https://citadelwire.com/posts/2026-12-26-090010",
+    "https://citadelwire.com/posts/2026-12-26-100010"
+   ],
+   "lines": [
+    {
+     "t": 344.18,
+     "w": "M",
+     "x": "North Korea's hackers have been getting help from American chatbots, according to a new investigation. Jade has been reading up on it for the tech desk. What were they using them for, Jade?"
+    },
+    {
+     "t": 354.33,
+     "w": "T",
+     "x": "Nearly every step of the job, Miles. The Wall Street Journal says they used US chatbots to write their malware, and to lure in more than fourteen hundred victims. The FBI links the operation to more than four hundred million dollars in stolen cryptocurrency."
+    },
+    {
+     "t": 370.0,
+     "w": "C",
+     "x": "How did the Journal find out how they work?"
+    },
+    {
+     "t": 372.55,
+     "w": "T",
+     "x": "It got hold of a trove of the hackers' own data. The campaign is known as FaceStealer. Citadel Wire says this puts more pressure on American AI companies to detect that kind of abuse."
+    },
+    {
+     "t": 384.42,
+     "w": "T",
+     "x": "There's also a new survey on how people feel about those companies. YouGov asked voters in the US and five European countries. Depending on the country, between sixty-two and eighty percent said they have little or no confidence that AI firms will develop the technology responsibly. The Guardian has the results."
+    },
+    {
+     "t": 402.74,
+     "w": "T",
+     "x": "Last, a satellite race that isn't very close. The Financial Times says Amazon completed just over half of the twenty launches it planned this year. It has roughly four hundred and thirty satellites up, and SpaceX's Starlink has more than eleven thousand. Back to you, Claire."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Next: Serbia votes, Bitcoin difficulty",
+   "start": 420.71,
+   "end": 483.59,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-110010",
+    "https://citadelwire.com/posts/2026-12-25-230706",
+    "https://citadelwire.com/posts/2026-12-25-123237"
+   ],
+   "lines": [
+    {
+     "t": 420.71,
+     "w": "C",
+     "x": "Tomorrow, Serbia chooses a president. The party of Aleksandar Vučić is boycotting the vote. France 24 says the leading candidate is a chemistry professor, backed by a reformist student movement."
+    },
+    {
+     "t": 434.24,
+     "w": "M",
+     "x": "Also on Sunday, before three in the morning Eastern, Bitcoin's mining difficulty is due to adjust. Citadel Wire's data points to a decrease of nearly seven percent. Then on Monday, American stock markets reopen, and Sheikh Hasina is due back in Bangladesh."
+    },
+    {
+     "t": 451.07,
+     "w": "C",
+     "x": "That's all for the seven AM edition of BW1 News. If a story caught your ear, the full report is on Citadel Wire. I'm Claire."
+    },
+    {
+     "t": 460.12,
+     "w": "M",
+     "x": "And I'm Miles. We'll both be back at ten AM, and we'll be checking on the water in Kyiv and the roads around Dhaka. Have a good Saturday morning."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 49305.5,
+  "btcChg": -2.158,
+  "gold": 3642.65,
+  "goldChg": 0.0426,
+  "brent": 88.1685,
+  "brentChg": 0.1812,
+  "spx": 7400.25,
+  "spxChg": -0.2379,
+  "us10y": 4.99005,
+  "us10yChg": -0.1211,
+  "block": 981677,
+  "ts": 1798282846101
+ },
+ "agenda": [
+  {
+   "ts": 1798357200000,
+   "text": "Bitcoin's mining difficulty is due to adjust, at about this time."
+  },
+  {
+   "ts": 1798468200000,
+   "text": "US stock markets reopen after the Christmas break."
+  }
+ ]
+}

@@ -1,0 +1,381 @@
+[
+ {
+  "id": "2026-12-26-1200",
+  "made": 1798303328147,
+  "edition": "Noon",
+  "hosts": [
+   "Nora",
+   "Theo"
+  ],
+  "dur": 466.25,
+  "titles": [
+   "Iraq on maximum alert in embassy standoff",
+   "Home prices in longest fall since 2008",
+   "Crowds face off at Bangladesh border",
+   "Cuba hits back at Trinidad and Tobago",
+   "Bitcoin down 0.2%, oil up 0.1%, gold flat",
+   "China to speed up rules on AI training data"
+  ]
+ },
+ {
+  "id": "2026-12-26-1000",
+  "made": 1798296274771,
+  "edition": "10 AM",
+  "hosts": [
+   "Claire",
+   "Miles"
+  ],
+  "dur": 479.59,
+  "titles": [
+   "Iraq tightens security near US embassy",
+   "South Korea designs nuclear-powered subs",
+   "Water delays hold up 67,000 homes in UK",
+   "Crews work to restore water in Kyiv",
+   "Bitcoin down 0.6%, S&P 500 down 0.2%",
+   "AI helps push Congress past 13,500 bills"
+  ]
+ },
+ {
+  "id": "2026-12-26-0700",
+  "made": 1798285263397,
+  "edition": "7 AM",
+  "hosts": [
+   "Claire",
+   "Miles"
+  ],
+  "dur": 483.59,
+  "titles": [
+   "Strikes cut water to eastern Kyiv",
+   "Ebola deaths in Congo pass 7,000",
+   "Floods shut Ecuador's largest refinery",
+   "Hasina's supporters block Bangladesh roads",
+   "Bitcoin down 2.2%, S&P down 0.2%, oil up 0.2%",
+   "Hackers used US AI tools in crypto thefts"
+  ]
+ },
+ {
+  "id": "2026-12-25-2300",
+  "made": 1798256565000,
+  "edition": "11 PM",
+  "hosts": [
+   "Elena",
+   "James"
+  ],
+  "dur": 514.08,
+  "titles": [
+   "Viral claims on Cuban rockets are unproven",
+   "Iran labels Australia's navy terrorist",
+   "More Chinese government ships near Taiwan",
+   "Northern Cyprus parties agree on government",
+   "Bitcoin up 0.4%, S&P down 0.1%, oil up 0.3%",
+   "Japan to mine rare earths from the seabed"
+  ]
+ },
+ {
+  "id": "2026-12-25-2000",
+  "made": 1798245582367,
+  "edition": "8 PM",
+  "hosts": [
+   "Elena",
+   "James"
+  ],
+  "dur": 510.77,
+  "titles": [
+   "Missiles hit Kyiv an hour after truce ends",
+   "Odds of quantum-safe Bitcoin in 2027: 60%",
+   "Iran threatens US-linked AI sites in Gulf",
+   "UK's Hornsea 3 wind farm starts up",
+   "Bitcoin up 1.4%, S&P down 0.2%, oil up 0.4%",
+   "Fraud crackdown identifies 5,760 suspects"
+  ]
+ },
+ {
+  "id": "2026-12-25-1700",
+  "made": 1798234769813,
+  "edition": "5 PM",
+  "hosts": [
+   "Nora",
+   "Theo"
+  ],
+  "dur": 454.02,
+  "titles": [
+   "Airstrikes shut a fuel port in Yemen",
+   "Shells from Sudan's war hit Ethiopian town",
+   "Ukraine truce expires as new aid arrives",
+   "Pakistan moves to close Al Jazeera bureau",
+   "Bitcoin up 2.4%, S&P down 0.2%, oil up 0.4%",
+   "Linux backdoor also reaches Kali users"
+  ]
+ },
+ {
+  "id": "2026-12-25-1400",
+  "made": 1798223962455,
+  "edition": "2 PM",
+  "hosts": [
+   "Nora",
+   "Theo"
+  ],
+  "dur": 467.84,
+  "titles": [
+   "Finland destroys Russian missile's warhead",
+   "Ukraine offers Russia an all-for-all swap",
+   "Beijing objects to US chip export bill",
+   "Bitcoin and S&P 500 down 0.4%, oil up 0.6%",
+   "Hackers steal payment data from Italy's Nexi"
+  ]
+ },
+ {
+  "id": "2026-12-25-1200",
+  "made": 1798216796173,
+  "edition": "Noon",
+  "hosts": [
+   "Nora",
+   "Theo"
+  ],
+  "dur": 457.01,
+  "titles": [
+   "Finland summons Russian envoy over missile",
+   "Two killed in Ukraine during holiday truce",
+   "Storm cuts power to 230,000 in US Northeast",
+   "Israel's leader calls top US Democrats",
+   "S&P 500 down 0.3%, Bitcoin unchanged",
+   "Japan cyberattack exposes data of 300,000"
+  ]
+ },
+ {
+  "id": "2026-12-25-1000",
+  "made": 1798209747506,
+  "edition": "10 AM",
+  "hosts": [
+   "Claire",
+   "Miles"
+  ],
+  "dur": 490.9,
+  "titles": [
+   "China vows to answer US chip export bill",
+   "Sberbank opens Bitcoin trading to all clients",
+   "EU: missile over Finland carried explosives",
+   "Hasina sets December 28 Bangladesh return",
+   "Kinshasa floods kill at least 115",
+   "Bitcoin up 2.9%, S&P 500 up 0.3%, oil up",
+   "Coinbase confirms attackers exploited a bug"
+  ]
+ },
+ {
+  "id": "2026-12-25-0700",
+  "made": 1798198885893,
+  "edition": "7 AM",
+  "hosts": [
+   "Claire",
+   "Miles"
+  ],
+  "dur": 493.38,
+  "titles": [
+   "US sets up team to monitor Ukraine truce",
+   "Sudan's army fights RSF at Ethiopia border",
+   "Japan to pay 50% more for US troops",
+   "Iraq to deploy its army across the country",
+   "Bitcoin up 4%, S&P 500 up 0.4%, oil down",
+   "Korea customs hack may expose 860,000",
+   "Java download service offline after key leak"
+  ]
+ },
+ {
+  "id": "2026-12-24-2300",
+  "made": 1798169987940,
+  "edition": "11 PM",
+  "hosts": [
+   "Elena",
+   "James"
+  ],
+  "dur": 497.19,
+  "titles": [
+   "US disputes Iran's claim of 14 mined tankers",
+   "Trump: Cuba is 'early on the schedule'",
+   "Tripoli airport reopens after 12 years",
+   "Bitcoin up 5.2%, S&P 500 up 0.6%, oil down",
+   "AirDrop attack takes over unpatched iPhone"
+  ]
+ },
+ {
+  "id": "2026-12-24-2000",
+  "made": 1798159233217,
+  "edition": "8 PM",
+  "hosts": [
+   "Elena",
+   "James"
+  ],
+  "dur": 507.63,
+  "titles": [
+   "Judge orders ICE to share detainee locations",
+   "Ukraine truce largely holds, both sides say",
+   "Trump-linked crypto ventures lose $8.5B",
+   "France moves presidential vote up a week",
+   "Bitcoin up 4.4%, S&P 500 up 0.5%, oil down",
+   "Backdoor found in a Debian Linux package"
+  ]
+ },
+ {
+  "id": "2026-12-24-1700",
+  "made": 1798148468958,
+  "edition": "5 PM",
+  "hosts": [
+   "Nora",
+   "Theo"
+  ],
+  "dur": 474.39,
+  "titles": [
+   "Trump says he will sign the chip export bill",
+   "Trump to decide on Cuba strikes within weeks",
+   "Canadian banks run short of small bills",
+   "Fighting in eastern Congo displaces 600,000",
+   "S&P 500 up 0.6%, Bitcoin up 3.2%, oil down",
+   "AI agents used to breach defense suppliers"
+  ]
+ },
+ {
+  "id": "2026-12-24-1400",
+  "made": 1798137577096,
+  "edition": "2 PM",
+  "hosts": [
+   "Nora",
+   "Theo"
+  ],
+  "dur": 465.56,
+  "titles": [
+   "Trump orders review of job offshoring",
+   "Ukraine gets $1.2 billion for social costs",
+   "Farm bill delays food aid costs for states",
+   "Court upholds acquittal of Korea's Yoon",
+   "S&P 500 up 1.1%, Bitcoin up 5.5%, oil down",
+   "Pentagon wants closer ties with cyber firms"
+  ]
+ },
+ {
+  "id": "2026-12-24-1200",
+  "made": 1798130352553,
+  "edition": "Noon",
+  "hosts": [
+   "Nora",
+   "Theo"
+  ],
+  "dur": 464.78,
+  "titles": [
+   "Two tankers attacked off Oman",
+   "Macron confronts Iran over fridge hacks",
+   "Farm bill brings back some beef labels",
+   "Belgium signs over ten F-16s to Ukraine",
+   "Bitcoin up 6.9%, S&P 500 up 1.5%",
+   "New York signs a data center moratorium"
+  ]
+ },
+ {
+  "id": "2026-12-24-1000",
+  "made": 1798123284376,
+  "edition": "10 AM",
+  "hosts": [
+   "Claire",
+   "Miles"
+  ],
+  "dur": 470.43,
+  "titles": [
+   "Kremlin won't commit to a longer truce",
+   "Bitcoin wallet Nunchuk has a new release",
+   "Dutch court halts Meta smart glasses sales",
+   "Turkey starts handing off Russian missiles",
+   "Bitcoin up 3.6%, gold up 1.7%, oil down 1.2%",
+   "Former head of ByteDance AI unit is leaving"
+  ]
+ },
+ {
+  "id": "2026-12-24-0700",
+  "made": 1798112539903,
+  "edition": "7 AM",
+  "hosts": [
+   "Claire",
+   "Miles"
+  ],
+  "dur": 487.85,
+  "titles": [
+   "Europe wants a 16-day truce in Ukraine",
+   "Houthis claim hits on Saudi energy sites",
+   "Nvidia drawn deeper into China chip probe",
+   "Bomb at Pakistan funeral kills at least 12",
+   "Bitcoin up 2%, gold up 1%, oil down 0.2%",
+   "Attackers exploit Trellix security flaws"
+  ]
+ },
+ {
+  "id": "2026-12-23-2330",
+  "made": 1798085470665,
+  "edition": "11:30 PM",
+  "hosts": [
+   "Elena",
+   "James"
+  ],
+  "dur": 463.87,
+  "titles": [
+   "Four tankers catch fire in Hormuz",
+   "China yet to confirm trade truce date",
+   "Trump signs five-year farm bill",
+   "Malaysia's king tells ministers to stay",
+   "Oil down, gold up, stocks little changed",
+   "Tesla hands over its first Cybercab"
+  ]
+ },
+ {
+  "id": "2026-12-23-2000",
+  "made": 1798070995636,
+  "edition": "8 PM",
+  "hosts": [
+   "Elena",
+   "James"
+  ],
+  "dur": 495.6,
+  "titles": [
+   "US and China extend trade truce to July",
+   "Bitcoin gets a plan for quantum-safe keys",
+   "Christmas ceasefire begins in Ukraine",
+   "Bangladesh halts online financial services",
+   "Floods bring emergencies to South America",
+   "Prices hold steady into the evening",
+   "OpenAI's huge bill, and a call for limits"
+  ]
+ },
+ {
+  "id": "2026-12-23-1700",
+  "made": 1798062452008,
+  "edition": "5 PM",
+  "hosts": [
+   "Nora",
+   "Theo"
+  ],
+  "dur": 467.37,
+  "titles": [
+   "Iraq halts oil exports after drone attacks",
+   "Finland downs object from Russian side",
+   "Judge blocks Somali refugee deportations",
+   "Brazil raids target alleged attack plot",
+   "Stocks gain as oil drops three percent",
+   "Palo Alto Networks to buy Terra Security"
+  ]
+ },
+ {
+  "id": "2026-12-23-1400",
+  "made": 1798051613368,
+  "edition": "2 PM",
+  "hosts": [
+   "Nora",
+   "Theo"
+  ],
+  "dur": 465.29,
+  "titles": [
+   "Card thieves hit DigiCert's checkout",
+   "Watchdog: pause big data center hookups",
+   "Congress to banks: get quantum-ready now",
+   "Greek court detains former PM's aide",
+   "Stocks and Bitcoin climb",
+   "Two urgent fixes for IT teams"
+  ]
+ }
+]

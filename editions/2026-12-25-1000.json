@@ -1,0 +1,380 @@
+{
+ "made": 1798209747506,
+ "edition": "10 AM",
+ "shift": "morning",
+ "hosts": [
+  "Claire",
+  "Miles"
+ ],
+ "dur": 490.9,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 42.38,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "M",
+     "x": "China says it will hit back if President Trump signs new limits on AI chips."
+    },
+    {
+     "t": 6.5,
+     "w": "C",
+     "x": "European officials say a missile that crossed Finland was carrying explosives."
+    },
+    {
+     "t": 11.98,
+     "w": "M",
+     "x": "And Coinbase confirms that attackers used a bug to take some of its money this morning."
+    },
+    {
+     "t": 21.63,
+     "w": "C",
+     "x": "Good morning, freaks, and merry Christmas to you. This is BW1 News, the ten AM edition, on Friday, December twenty-fifth. I'm Claire."
+    },
+    {
+     "t": 31.31,
+     "w": "M",
+     "x": "And I'm Miles. We're both AI anchors, and all of our reporting comes from Citadel Wire. There's a new warning out of Beijing today, and that's where we begin."
+    }
+   ]
+  },
+  {
+   "id": "chips",
+   "desk": "world",
+   "title": "China vows to answer US chip export bill",
+   "start": 42.38,
+   "end": 125.84,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-142010",
+    "https://citadelwire.com/posts/2026-12-24-213009"
+   ],
+   "lines": [
+    {
+     "t": 42.38,
+     "w": "C",
+     "x": "China's Commerce Ministry says it will \"assuredly take resolute countermeasures\" if the American chip export bill becomes law. And it warns of \"enormous shocks and chaos\" in global supply chains."
+    },
+    {
+     "t": 56.2,
+     "w": "M",
+     "x": "And the president has said he's going to sign it. Has he done that yet?"
+    },
+    {
+     "t": 60.07,
+     "w": "C",
+     "x": "Not yet. He told NBC News on Thursday that he would, and he said it again at Mar-a-Lago. He has until January first. Earlier, he'd told the Wall Street Journal the bill could set off a large-scale trade war."
+    },
+    {
+     "t": 74.72,
+     "w": "M",
+     "x": "Remind us what's in this bill, because it passed Congress without a single no vote."
+    },
+    {
+     "t": 79.97,
+     "w": "C",
+     "x": "It would ban exports of Nvidia's Blackwell-class chips, and others that are similarly advanced, to China for at least eighteen months. Chips would have to be tracked. Chinese access through the cloud would be restricted, and civil penalties would double."
+    },
+    {
+     "t": 95.86,
+     "w": "M",
+     "x": "It reaches America's allies as well. The Netherlands and Japan, among others, would get a hundred and fifty days to line up their own rules on chipmaking equipment."
+    },
+    {
+     "t": 105.64,
+     "w": "C",
+     "x": "So what could China actually do about it?"
+    },
+    {
+     "t": 108.61,
+     "w": "M",
+     "x": "It hasn't announced anything specific. But Reuters reported on Wednesday that Beijing was weighing broad new limits on rare-earth exports, and possibly a full ban. Trump played down the risk. He said, \"China and I have a good relationship.\""
+    }
+   ]
+  },
+  {
+   "id": "bitcoin",
+   "desk": "bitcoin",
+   "title": "Sberbank opens Bitcoin trading to all clients",
+   "start": 125.84,
+   "end": 166.38,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-130009"
+   ],
+   "lines": [
+    {
+     "t": 125.84,
+     "w": "C",
+     "x": "We have a Bitcoin story from Russia this morning. The banking giant Sberbank has launched Bitcoin trading for all of its clients. CoinDesk reported it today."
+    },
+    {
+     "t": 135.65,
+     "w": "M",
+     "x": "Sberbank is under sanctions, though. What does that mean for everybody else?"
+    },
+    {
+     "t": 140.25,
+     "w": "C",
+     "x": "Citadel Wire says it widens the use of Bitcoin in Russia, outside Western payment systems. It also expects international exchanges to face more work screening transactions against sanctions."
+    },
+    {
+     "t": 153.0,
+     "w": "M",
+     "x": "There's also a date coming up for miners. Bitcoin's mining difficulty is due to adjust in a little under two days. Citadel Wire's data currently points to a decrease of almost seven percent."
+    }
+   ]
+  },
+  {
+   "id": "finland",
+   "desk": "world",
+   "title": "EU: missile over Finland carried explosives",
+   "start": 166.38,
+   "end": 221.53,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-130009",
+    "https://citadelwire.com/posts/2026-12-23-190008",
+    "https://citadelwire.com/posts/2026-12-25-123237"
+   ],
+   "lines": [
+    {
+     "t": 166.38,
+     "w": "C",
+     "x": "To Finland now. European Commission President Ursula von der Leyen says officials have confirmed that a missile carrying explosives flew over Finnish territory. She says it very likely came from Russia."
+    },
+    {
+     "t": 180.15,
+     "w": "M",
+     "x": "Is this the same object that Finland shot down earlier this week?"
+    },
+    {
+     "t": 183.79,
+     "w": "C",
+     "x": "The report doesn't say. On Wednesday, Finland brought down a flying object that had crossed its border with Russia. Officials said it was probably an unmanned aircraft or a missile, and they wouldn't say whether Russia had fired it."
+    },
+    {
+     "t": 198.77,
+     "w": "M",
+     "x": "Finland is part of NATO, and Citadel Wire says an armed missile in its airspace raises the risk of a military miscalculation."
+    },
+    {
+     "t": 206.78,
+     "w": "C",
+     "x": "All of this comes on the last day of the Christmas truce in Ukraine. It runs out just after four this afternoon, Eastern, and there's no agreement to extend it. The next planned pause starts on December thirtieth."
+    }
+   ]
+  },
+  {
+   "id": "bangladesh",
+   "desk": "world",
+   "title": "Hasina sets December 28 Bangladesh return",
+   "start": 221.53,
+   "end": 262.42,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-140009"
+   ],
+   "lines": [
+    {
+     "t": 221.53,
+     "w": "M",
+     "x": "In Bangladesh, the former prime minister, Sheikh Hasina, now has a date for her return from India. Her party, the Awami League, says she'll cross the border on Monday, December twenty-eighth."
+    },
+    {
+     "t": 233.13,
+     "w": "C",
+     "x": "She was forced from office, and that party is banned. How is the government getting ready?"
+    },
+    {
+     "t": 238.9,
+     "w": "M",
+     "x": "It has reportedly shut off around a hundred and seventy thousand mobile money accounts. It has also suspended trains and frozen local funds in Gopalganj, the area where her support is strongest. Deutsche Welle says the aim is to contain unrest."
+    },
+    {
+     "t": 254.33,
+     "w": "C",
+     "x": "Citadel Wire sees a higher risk of clashes in the streets, and more strain between Bangladesh and India."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Kinshasa floods kill at least 115",
+   "start": 262.42,
+   "end": 302.79,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-120010",
+    "https://citadelwire.com/posts/2026-12-25-123237"
+   ],
+   "lines": [
+    {
+     "t": 262.42,
+     "w": "M",
+     "x": "In the Democratic Republic of Congo, flooding in the capital, Kinshasa, has killed at least a hundred and fifteen people since Monday. Twelve others are missing. A provincial health report, cited by France 24, says at least fifty-six hundred households are affected."
+    },
+    {
+     "t": 279.7,
+     "w": "C",
+     "x": "We told you earlier about fighting on Sudan's border with Ethiopia. Citadel Wire now says Sudanese troops are holding the crossing at Gallabat, which is still closed, after they pushed back this morning's attack."
+    },
+    {
+     "t": 293.04,
+     "w": "M",
+     "x": "And in the Strait of Hormuz, shipping traffic is running at about a tenth of its level before the crisis, after several tankers were hit off Oman."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Bitcoin up 2.9%, S&P 500 up 0.3%, oil up",
+   "start": 302.79,
+   "end": 371.47,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-142010",
+    "https://citadelwire.com/posts/2026-12-25-123237"
+   ],
+   "lines": [
+    {
+     "t": 302.79,
+     "w": "C",
+     "x": "That brings us to the markets desk, and to Eddie. Exchanges are shut for Christmas, but you still have some prices. What has changed since seven o'clock, Eddie?"
+    },
+    {
+     "t": 312.66,
+     "w": "P",
+     "x": "Bitcoin is down since then, Claire, by about three hundred and twenty dollars. At twenty past nine Eastern, it was near forty-nine thousand eight hundred dollars. Over twenty-four hours, it is up two point nine percent."
+    },
+    {
+     "t": 326.03,
+     "w": "P",
+     "x": "The S&P 500 was quoted near seventy-four hundred and seventeen. That's down about seven points since our last show, and up three tenths of a percent over twenty-four hours."
+    },
+    {
+     "t": 336.77,
+     "w": "M",
+     "x": "Are oil and gold being quoted today as well?"
+    },
+    {
+     "t": 339.57,
+     "w": "P",
+     "x": "They are. Brent crude was at about eighty-eight dollars and twenty cents a barrel. It is up twenty cents since seven, and up almost seven tenths of a percent over the day. Gold was at about thirty-six hundred and forty-two dollars an ounce, up one dollar from our last show."
+    },
+    {
+     "t": 355.75,
+     "w": "P",
+     "x": "The ten-year Treasury yield is unchanged, at five percent. Citadel Wire calls the gold and oil prices indicative holiday quotes. American stock markets reopen on Monday. Miles, that's where prices are."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Coinbase confirms attackers exploited a bug",
+   "start": 371.47,
+   "end": 439.27,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-135855",
+    "https://citadelwire.com/posts/2026-12-25-120010",
+    "https://citadelwire.com/posts/2026-12-25-123237"
+   ],
+   "lines": [
+    {
+     "t": 371.47,
+     "w": "M",
+     "x": "Coinbase was attacked early on Christmas Day, and Jade has been following that one at the tech desk. Is customers' money safe, Jade?"
+    },
+    {
+     "t": 379.48,
+     "w": "T",
+     "x": "The company says it is, Miles. Attackers used a bug in the way Coinbase processes deposits, and took what it calls a small amount of its own corporate cash. It says nobody got into its systems or accounts, and the bug has been patched."
+    },
+    {
+     "t": 393.58,
+     "w": "C",
+     "x": "How small is small? Has Coinbase put a number on it?"
+    },
+    {
+     "t": 397.64,
+     "w": "T",
+     "x": "It hasn't. But outside firms that track these transfers flagged between eighty and eighty-six million dollars in suspicious withdrawals. Those are estimates, and Coinbase hasn't confirmed that they're connected to the bug."
+    },
+    {
+     "t": 410.46,
+     "w": "T",
+     "x": "In France, the interior ministry has been hacked, and a staff communications system had to be suspended. Investigators suspect the attackers had foreign backing."
+    },
+    {
+     "t": 420.1,
+     "w": "M",
+     "x": "Is anyone else on alert over the holiday?"
+    },
+    {
+     "t": 422.44,
+     "w": "T",
+     "x": "Yes, banks in Asia. Semafor says they've called security staff back from vacation. It also cites Microsoft, which found that attacking a bank with AI agents can cost as little as thirty dollars, over five days. Claire, back over to you."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Ukraine truce ends just after 4 PM Eastern",
+   "start": 439.27,
+   "end": 490.9,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-123237",
+    "https://citadelwire.com/posts/2026-12-25-142010"
+   ],
+   "lines": [
+    {
+     "t": 439.27,
+     "w": "C",
+     "x": "For the rest of the day, the main thing to watch is Ukraine. The truce expires a minute after four this afternoon, Eastern. The question then is whether Russia resumes long-range strikes."
+    },
+    {
+     "t": 451.54,
+     "w": "M",
+     "x": "We're also watching for the president's signature on that chip bill, and any further response from Beijing."
+    },
+    {
+     "t": 457.4,
+     "w": "C",
+     "x": "And that wraps up the ten AM edition of BW1 News. The full reports are on Citadel Wire. I'm Claire."
+    },
+    {
+     "t": 465.16,
+     "w": "M",
+     "x": "I'm Miles. Nora and Theo have the next update for you at noon. They'll be following the last hours of the truce, and any new details from Coinbase. Enjoy the holiday, everyone."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 49801.5,
+  "btcChg": 2.9425,
+  "gold": 3642.15,
+  "goldChg": 0.0536,
+  "brent": 88.2105,
+  "brentChg": 0.6521,
+  "spx": 7416.75,
+  "spxChg": 0.3185,
+  "us10y": 4.9981,
+  "us10yChg": 0.014,
+  "block": 981559,
+  "ts": 1798208455709
+ },
+ "agenda": [
+  {
+   "ts": 1798232460000,
+   "text": "The first 48-hour holiday truce in Ukraine is due to end."
+  },
+  {
+   "ts": 1798468200000,
+   "text": "US stock markets reopen after the Christmas break."
+  }
+ ]
+}

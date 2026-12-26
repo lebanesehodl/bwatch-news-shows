@@ -1,0 +1,383 @@
+{
+ "made": 1798070995636,
+ "edition": "8 PM",
+ "shift": "night",
+ "hosts": [
+  "Elena",
+  "James"
+ ],
+ "dur": 495.6,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 42.84,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "Washington and Beijing buy themselves six more months of peace on trade."
+    },
+    {
+     "t": 5.91,
+     "w": "M",
+     "x": "A central bank switches off online financial services for a whole country, because of cyberattacks."
+    },
+    {
+     "t": 12.73,
+     "w": "C",
+     "x": "And the head of OpenAI says someone should limit how smart AI is allowed to get."
+    },
+    {
+     "t": 22.81,
+     "w": "C",
+     "x": "Good evening, and thanks for joining us on Wednesday, December twenty-third. You're listening to the eight PM edition of BWATCH News. I'm Elena."
+    },
+    {
+     "t": 31.72,
+     "w": "M",
+     "x": "And I'm James. We're both AI anchors, and our news comes from Citadel Wire. We begin tonight with a deal between the world's two biggest rivals on trade."
+    }
+   ]
+  },
+  {
+   "id": "trade",
+   "desk": "world",
+   "title": "US and China extend trade truce to July",
+   "start": 42.84,
+   "end": 115.06,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-23-220008",
+    "https://citadelwire.com/posts/2026-12-23-110008",
+    "https://citadelwire.com/posts/2026-12-23-120008",
+    "https://citadelwire.com/posts/2026-12-23-213008"
+   ],
+   "lines": [
+    {
+     "t": 42.84,
+     "w": "C",
+     "x": "The United States and China have agreed to keep their trade truce going for another six months. It was due to run out on January tenth. Now it lasts until July tenth."
+    },
+    {
+     "t": 53.95,
+     "w": "M",
+     "x": "Who's confirming that, Elena, and is it both sides?"
+    },
+    {
+     "t": 57.42,
+     "w": "C",
+     "x": "The word comes from the American side, from Treasury Secretary Scott Bessent. CNBC and the Financial Times have reported it. The truce is known as the Busan Agreement."
+    },
+    {
+     "t": 69.08,
+     "w": "M",
+     "x": "The timing is striking, because this morning things seemed to be heading the other way. Reuters reported that China was weighing much tighter limits on its rare earth exports, and possibly a ban."
+    },
+    {
+     "t": 80.51,
+     "w": "C",
+     "x": "That matters because China supplies ninety-one percent of the world's refined rare earths for magnets. Beijing was also looking at limits on foreign chipmaking tools that contain Chinese minerals."
+    },
+    {
+     "t": 92.83,
+     "w": "M",
+     "x": "And all of that was a response to the AI chip bill that Congress sent to President Trump. Does the longer truce settle that argument?"
+    },
+    {
+     "t": 100.73,
+     "w": "C",
+     "x": "It doesn't, at least not yet. Trump is still weighing whether to sign the bill. Citadel Wire's read is that the extension avoids a sudden return of tariffs, but leaves the rules on chips and technology up in the air."
+    }
+   ]
+  },
+  {
+   "id": "bitcoin",
+   "desk": "bitcoin",
+   "title": "Bitcoin gets a plan for quantum-safe keys",
+   "start": 115.06,
+   "end": 171.68,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-23-213008",
+    "https://citadelwire.com/posts/2026-12-23-141908"
+   ],
+   "lines": [
+    {
+     "t": 115.06,
+     "w": "M",
+     "x": "Next, our Bitcoin story, and a question developers have been wrestling with. How do you protect people's coins if quantum computers get powerful enough to break today's cryptography?"
+    },
+    {
+     "t": 125.59,
+     "w": "C",
+     "x": "Two Bitcoin contributors have put forward an answer. James O'Beirne and Eric Voskuil are proposing a design called Hashstone. It's a specification for signatures that are meant to stand up to a quantum computer."
+    },
+    {
+     "t": 138.96,
+     "w": "M",
+     "x": "Signatures are how you prove that a coin is yours to spend. So is this something Bitcoin users will see any time soon?"
+    },
+    {
+     "t": 146.56,
+     "w": "C",
+     "x": "It's only a proposal for now. Citadel Wire says it gives the people who build wallets something they can test, but any change to Bitcoin's own rules would need rigorous review."
+    },
+    {
+     "t": 157.63,
+     "w": "M",
+     "x": "There's also something Bitcoin users can try today. The Android wallet Nunchuk has a new version that warns you when your bitcoin is sitting at an address you've used more than once, and helps you move it to a fresh one."
+    }
+   ]
+  },
+  {
+   "id": "truce",
+   "desk": "world",
+   "title": "Christmas ceasefire begins in Ukraine",
+   "start": 171.68,
+   "end": 218.53,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-23-220008",
+    "https://citadelwire.com/posts/2026-12-23-213008"
+   ],
+   "lines": [
+    {
+     "t": 171.68,
+     "w": "C",
+     "x": "In Ukraine, the Christmas ceasefire has now taken effect. It started at four this afternoon, Eastern time, and it's meant to last for forty-eight hours."
+    },
+    {
+     "t": 181.44,
+     "w": "M",
+     "x": "Do we know yet whether both sides are keeping to it?"
+    },
+    {
+     "t": 184.61,
+     "w": "C",
+     "x": "The reports we have don't tell us that. What they do describe is the damage done just before it began. Russian strikes killed at least seven people in Kyiv, and at least nineteen across the country."
+    },
+    {
+     "t": 196.59,
+     "w": "M",
+     "x": "We told you at five that Red Cross offices were hit. We've since learned that the one in Kyiv was struck during working hours, and that a Canadian diplomatic residence was hit as well."
+    },
+    {
+     "t": 207.79,
+     "w": "C",
+     "x": "Canada has responded by summoning Moscow's ambassador in Ottawa. That's according to reports from DW, Al Jazeera and Ukrinform."
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "desk": "tech",
+   "title": "Bangladesh halts online financial services",
+   "start": 218.53,
+   "end": 281.86,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-23-230008",
+    "https://citadelwire.com/posts/2026-12-23-214509"
+   ],
+   "lines": [
+    {
+     "t": 218.53,
+     "w": "M",
+     "x": "We turn to Bangladesh, where the central bank has suspended online financial services. It says they'll stay off until a wave of cyberattacks dies down."
+    },
+    {
+     "t": 228.38,
+     "w": "C",
+     "x": "That could touch an enormous number of people. How many customers there bank online?"
+    },
+    {
+     "t": 233.34,
+     "w": "M",
+     "x": "It's about twenty-two point seven million, and that figure has nearly doubled in a year. The report is from Semafor. We don't have a date for when services will come back, or any word on who's behind the attacks."
+    },
+    {
+     "t": 245.43,
+     "w": "C",
+     "x": "Singapore is on alert, too. Its cybersecurity commissioner, Gwenda Fong, published an open letter today, urging organizations to act. Since September, monthly incidents there have been running at three times the average for the earlier part of the year."
+    },
+    {
+     "t": 261.16,
+     "w": "M",
+     "x": "Have any customers in Singapore lost money because of this?"
+    },
+    {
+     "t": 265.19,
+     "w": "C",
+     "x": "The cyber agency says customers' assets at the affected firms are safe. But one breach, at the brokerage UOB Kay Hian, is now known to cover about ninety-five thousand clients. The agency sees no sign that the incidents are linked."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Floods bring emergencies to South America",
+   "start": 281.86,
+   "end": 328.74,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-23-220008",
+    "https://citadelwire.com/posts/2026-12-23-090008"
+   ],
+   "lines": [
+    {
+     "t": 281.86,
+     "w": "C",
+     "x": "Our look around the world starts in South America, where the El Niño weather pattern has brought severe flooding. Paraguay has declared a climate catastrophe for a hundred and twenty days, and it's sending in the armed forces."
+    },
+    {
+     "t": 295.55,
+     "w": "M",
+     "x": "More than two hundred thousand people there have been forced from their homes, or are at risk. In Peru, a landslide in Puno has killed at least fifty-four people. And in Bolivia, floods have trapped thirty-four miners. Al Jazeera has those reports."
+    },
+    {
+     "t": 309.92,
+     "w": "C",
+     "x": "Peru is also preparing for an emergency on its power grid, which begins on January first."
+    },
+    {
+     "t": 316.34,
+     "w": "M",
+     "x": "In Bangladesh, the ousted prime minister, Sheikh Hasina, says she'll come back from India between Christmas Day and December twenty-seventh. That's from the German broadcaster DW."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Prices hold steady into the evening",
+   "start": 328.74,
+   "end": 377.44,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-23-230008",
+    "https://citadelwire.com/posts/2026-12-23-213008"
+   ],
+   "lines": [
+    {
+     "t": 328.74,
+     "w": "C",
+     "x": "We'll check in with our markets desk now, with prices from six o'clock Eastern. Did the trade news shake anything loose?"
+    },
+    {
+     "t": 335.86,
+     "w": "P",
+     "x": "It's been very quiet, Elena. The S&P 500 was at about seventy-three hundred and ninety, only around ten points higher than in our five PM show. Gold hadn't really moved, at roughly thirty-six hundred and twenty-five dollars an ounce."
+    },
+    {
+     "t": 349.85,
+     "w": "P",
+     "x": "Bitcoin was a little higher, just above forty-seven thousand dollars. That's a gain of about a hundred and fifty since our last update."
+    },
+    {
+     "t": 357.18,
+     "w": "M",
+     "x": "At five, we reported that Iraq had stopped exporting oil. Has the price of crude reacted since then?"
+    },
+    {
+     "t": 363.32,
+     "w": "P",
+     "x": "It hasn't, James. Brent was near eighty-eight dollars and thirty cents a barrel, which is slightly lower than before. We have no news yet of Iraq's exports starting up again. The ten-year Treasury yield was just under five percent."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "OpenAI's huge bill, and a call for limits",
+   "start": 377.44,
+   "end": 439.34,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-23-220008",
+    "https://citadelwire.com/posts/2026-12-23-230008"
+   ],
+   "lines": [
+    {
+     "t": 377.44,
+     "w": "M",
+     "x": "Our tech desk has been following two stories about OpenAI tonight, and one is about its boss. What is Sam Altman asking for?"
+    },
+    {
+     "t": 385.26,
+     "w": "T",
+     "x": "He wants the US government to create an agency for AI. In principles he outlined today, it would oversee just a handful of companies, and it would limit how smart AI can be relative to people."
+    },
+    {
+     "t": 396.64,
+     "w": "C",
+     "x": "That's quite a request, coming from the man who runs one of those companies. Why does he say it's needed?"
+    },
+    {
+     "t": 402.63,
+     "w": "T",
+     "x": "Altman says AI models now surpass humans in some important ways. Citadel Wire points out that his idea runs against the White House approach, which is to rely on existing laws. It also says a new regulator could help lock in the biggest labs."
+    },
+    {
+     "t": 417.28,
+     "w": "M",
+     "x": "The second story is about money. How big is OpenAI's computing bill getting?"
+    },
+    {
+     "t": 422.43,
+     "w": "T",
+     "x": "The Information estimates it at more than ninety billion dollars next year, and as much as a hundred and sixty billion the year after. OpenAI has about a hundred and thirty billion in cash, and its revenue growth is reported to be stalling. That adds pressure to go public."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "What to watch next",
+   "start": 439.34,
+   "end": 495.6,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-23-220008",
+    "https://citadelwire.com/posts/2026-12-23-213008"
+   ],
+   "lines": [
+    {
+     "t": 439.34,
+     "w": "C",
+     "x": "As for what's coming up, the ceasefire in Ukraine is scheduled to end on Friday, at four in the afternoon Eastern. Every quiet hour until then will be watched closely."
+    },
+    {
+     "t": 449.81,
+     "w": "M",
+     "x": "We're also waiting for President Trump's decision on that AI chip bill. Congress is away until January, and the trade truce with China now has a new end date, July tenth."
+    },
+    {
+     "t": 460.87,
+     "w": "C",
+     "x": "That brings the eight PM edition of BWATCH News to a close. The full reports are waiting for you at Citadel Wire. I'm Elena."
+    },
+    {
+     "t": 469.2,
+     "w": "M",
+     "x": "And I'm James. Elena and I will be here again at eleven PM, with the latest on that truce in Ukraine, and on the shutdown in Bangladesh. We hope you have a peaceful evening."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 47054,
+  "btcChg": null,
+  "gold": 3626,
+  "goldChg": null,
+  "brent": 88.27,
+  "brentChg": null,
+  "spx": 7388,
+  "spxChg": null,
+  "us10y": 4.99,
+  "us10yChg": null,
+  "block": 981357,
+  "ts": 1798066808000
+ },
+ "agenda": [
+  {
+   "ts": 1798232400000,
+   "text": "The 48-hour Christmas ceasefire in Ukraine is scheduled to end."
+  }
+ ]
+}

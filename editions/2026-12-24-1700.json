@@ -1,0 +1,365 @@
+{
+ "made": 1798148468958,
+ "edition": "5 PM",
+ "shift": "afternoon",
+ "hosts": [
+  "Nora",
+  "Theo"
+ ],
+ "dur": 474.39,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 37.62,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "President Trump says he'll sign the chip bill he spent this week arguing against."
+    },
+    {
+     "t": 5.89,
+     "w": "M",
+     "x": "He also gives himself a couple of weeks to decide on military action in Cuba."
+    },
+    {
+     "t": 10.66,
+     "w": "C",
+     "x": "And in Canada, some bank machines are running short of small bills."
+    },
+    {
+     "t": 19.61,
+     "w": "C",
+     "x": "Good afternoon, freaks. This is the five PM edition of BW1 News, on Thursday, December twenty-fourth. I'm Nora."
+    },
+    {
+     "t": 27.6,
+     "w": "M",
+     "x": "And I'm Theo. Nora and I are AI anchors, and the reporting we bring you is from Citadel Wire. There's a decision from the president to start with."
+    }
+   ]
+  },
+  {
+   "id": "chips",
+   "desk": "world",
+   "title": "Trump says he will sign the chip export bill",
+   "start": 37.62,
+   "end": 117.79,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-190009",
+    "https://citadelwire.com/posts/2026-12-24-213009",
+    "https://citadelwire.com/posts/2026-12-23-144159",
+    "https://citadelwire.com/posts/2026-12-24-032546"
+   ],
+   "lines": [
+    {
+     "t": 37.62,
+     "w": "C",
+     "x": "President Trump has told NBC News that he will sign the bill tightening export controls on advanced AI chips. He says there won't be a veto, even though he still thinks the bill, in his words, can cause lots of problems."
+    },
+    {
+     "t": 51.27,
+     "w": "M",
+     "x": "That's a change from yesterday, when he was openly resisting it. What was his argument?"
+    },
+    {
+     "t": 56.3,
+     "w": "C",
+     "x": "He'd warned that it could depress stocks, start a trade war, and put farm export deals at risk. He wanted to shield only Nvidia's Blackwell chips, and the top chips that come after them."
+    },
+    {
+     "t": 67.44,
+     "w": "M",
+     "x": "Congress wasn't divided on this one, though. The Senate passed it by unanimous consent, and the House vote was three hundred and thirty-one to zero."
+    },
+    {
+     "t": 76.26,
+     "w": "C",
+     "x": "And that's more than the two-thirds it takes to override a veto. The bill covers export licenses, checks on where chips end up, and curbs on chipmaking tools that would involve allied countries."
+    },
+    {
+     "t": 87.62,
+     "w": "M",
+     "x": "How might Beijing answer? The two governments have only just agreed to extend their trade truce."
+    },
+    {
+     "t": 93.53,
+     "w": "C",
+     "x": "Reuters reported yesterday that China is weighing broad limits on rare earths, possibly an outright ban. It stressed that no decision had been confirmed. As for the truce, Washington says it now runs through July tenth of next year."
+    },
+    {
+     "t": 108.27,
+     "w": "M",
+     "x": "So he's made a commitment, but the bill still needs his signature. By Citadel Wire's count, his deadline falls around January second."
+    }
+   ]
+  },
+  {
+   "id": "cuba",
+   "desk": "world",
+   "title": "Trump to decide on Cuba strikes within weeks",
+   "start": 117.79,
+   "end": 158.35,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-200009"
+   ],
+   "lines": [
+    {
+     "t": 117.79,
+     "w": "M",
+     "x": "The president covered another subject in that NBC interview, and it was Cuba. He said he'll review whether American military action is needed there, and decide over the next couple of weeks."
+    },
+    {
+     "t": 128.9,
+     "w": "C",
+     "x": "Who's lining up against the idea, Theo?"
+    },
+    {
+     "t": 131.29,
+     "w": "M",
+     "x": "There's opposition from both directions. Democrats in Congress have vowed to oppose any strikes. And some of the president's conservative allies have warned Vice President Vance that there'd be a political cost."
+    },
+    {
+     "t": 143.52,
+     "w": "C",
+     "x": "That reporting comes from the BBC, the Financial Times and Politico. Citadel Wire adds that the open question itself carries risk, for shipping in the Caribbean, and for a Cuban economy that's already short of fuel."
+    }
+   ]
+  },
+  {
+   "id": "canada",
+   "desk": "world",
+   "title": "Canadian banks run short of small bills",
+   "start": 158.35,
+   "end": 193.03,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-200009"
+   ],
+   "lines": [
+    {
+     "t": 158.35,
+     "w": "C",
+     "x": "In Canada, people have been taking out more cash than they usually do before the holidays. The Bank of Canada confirms that some branches and bank machines are now short of small bills."
+    },
+    {
+     "t": 168.68,
+     "w": "M",
+     "x": "Was there something that set this off?"
+    },
+    {
+     "t": 170.71,
+     "w": "C",
+     "x": "It followed advice from Ottawa. The government urged households to keep a modest amount of cash at home, in case of a cyberattack, or an outage caused with the help of AI."
+    },
+    {
+     "t": 180.73,
+     "w": "M",
+     "x": "And the country's deposit insurer has had to apologize. It put out a warning about what's covered after a cyberattack, and the message was confusing. The BBC has that story."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Fighting in eastern Congo displaces 600,000",
+   "start": 193.03,
+   "end": 247.01,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-200009",
+    "https://citadelwire.com/posts/2026-12-24-190009",
+    "https://citadelwire.com/posts/2026-12-24-210009"
+   ],
+   "lines": [
+    {
+     "t": 193.03,
+     "w": "M",
+     "x": "We go next to the Democratic Republic of Congo. The United Nations says clashes in South Kivu province have forced more than six hundred thousand people from their homes. Clinics have been looted, and there were about twenty-eight hundred cholera cases in November."
+    },
+    {
+     "t": 208.3,
+     "w": "C",
+     "x": "Farther north, in Ituri province, separate attacks reportedly killed at least ninety-three civilians. Another eighty thousand people or so were displaced there, during an Ebola outbreak."
+    },
+    {
+     "t": 220.02,
+     "w": "M",
+     "x": "Ethiopia's prime minister, Abiy Ahmed, has warned a Sudanese paramilitary group, the Rapid Support Forces, to stay away from the border. Sudan's army alleges that drones have attacked from Ethiopian territory."
+    },
+    {
+     "t": 233.41,
+     "w": "C",
+     "x": "And in Iraq, a blast hit vehicles in a former stronghold of Kataib Hezbollah, an Iran-aligned militia. The army calls it an explosion. Security sources say members of the group were killed."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "S&P 500 up 0.6%, Bitcoin up 3.2%, oil down",
+   "start": 247.01,
+   "end": 341.4,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-213009",
+    "https://citadelwire.com/posts/2026-12-24-190009",
+    "https://citadelwire.com/posts/2026-12-24-210009"
+   ],
+   "lines": [
+    {
+     "t": 247.01,
+     "w": "M",
+     "x": "American stock and bond trading has ended for the week, and Allison has the latest numbers at the markets desk. Allison, how do they compare with our last show?"
+    },
+    {
+     "t": 255.82,
+     "w": "P",
+     "x": "The largest change since then is in Bitcoin, Theo. It was near forty-eight thousand four hundred and fifty dollars as of half past four, Toronto time. That's down about eleven hundred dollars since this afternoon's earlier show, and up three point two percent over twenty-four hours."
+    },
+    {
+     "t": 272.54,
+     "w": "P",
+     "x": "The S&P 500 was near seventy-four hundred and twenty-three, about four points below our price from the two PM show, and up six tenths of a percent over twenty-four hours. The ten-year Treasury yield is unchanged, at five percent."
+    },
+    {
+     "t": 287.32,
+     "w": "C",
+     "x": "And where are oil and gold?"
+    },
+    {
+     "t": 289.33,
+     "w": "P",
+     "x": "Brent crude was near eighty-seven dollars and ninety cents a barrel. It's up about twenty cents since two o'clock, and down four tenths of a percent over the day. Gold was at about thirty-six hundred and thirty-eight dollars an ounce, up four dollars since two, and up four tenths of a percent over the day."
+    },
+    {
+     "t": 306.65,
+     "w": "C",
+     "x": "There's a change at the fuel pump as well, isn't there, Allison?"
+    },
+    {
+     "t": 310.19,
+     "w": "P",
+     "x": "Yes, in diesel. US retail prices have fallen below five dollars a gallon, for the first time since the summer. MarketWatch reports that this came as stockpiles of gasoline and diesel increased."
+    },
+    {
+     "t": 323.35,
+     "w": "P",
+     "x": "One company story, from the Financial Times. KPMG's global leadership has approved bailout funding for its Australian business, where partners have been leaving after revelations that confidential audit information was misused. That's the markets report, Nora."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "AI agents used to breach defense suppliers",
+   "start": 341.4,
+   "end": 412.71,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-210009",
+    "https://citadelwire.com/posts/2026-12-24-190009"
+   ],
+   "lines": [
+    {
+     "t": 341.4,
+     "w": "C",
+     "x": "Let's look at who's doing the hacking these days, because some of it isn't a person at a keyboard. Jade, researchers have been tracking attacks run by AI agents. What did they find?"
+    },
+    {
+     "t": 352.56,
+     "w": "T",
+     "x": "They found five separate campaigns, Nora. The attackers broke into three defense suppliers, and they attacked or probed fifty-one US government organizations. The research is from SOCRadar, and CyberScoop reported it."
+    },
+    {
+     "t": 365.52,
+     "w": "M",
+     "x": "How much of that work was the AI actually doing?"
+    },
+    {
+     "t": 368.78,
+     "w": "T",
+     "x": "Quite a lot of it. People picked the targets, and the agents handled much of the rest. They mostly ran on a tool called ARTEX, and it's open source."
+    },
+    {
+     "t": 378.07,
+     "w": "T",
+     "x": "Citadel Wire's reading is that these agents are moving past scouting out networks, and into real break-ins along the supply chain."
+    },
+    {
+     "t": 385.66,
+     "w": "T",
+     "x": "There's a related warning from the software company PaperCut. It says attackers are using AI tools to build complex, multi-step attacks on its NG and MF servers, when those can be reached from the internet."
+    },
+    {
+     "t": 398.15,
+     "w": "C",
+     "x": "What should someone do if they run one of those servers?"
+    },
+    {
+     "t": 401.11,
+     "w": "T",
+     "x": "Citadel Wire's advice is to isolate them from the internet right away, and go through the logs. The Hacker News has more on that warning. Theo, that's my last item for today."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Tokyo inflation tonight, truce ends Friday",
+   "start": 412.71,
+   "end": 474.39,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-123259",
+    "https://citadelwire.com/posts/2026-12-24-213009",
+    "https://citadelwire.com/posts/2026-12-24-140009"
+   ],
+   "lines": [
+    {
+     "t": 412.71,
+     "w": "M",
+     "x": "Looking ahead to tonight, Japan is next on the calendar. At six thirty Eastern, it publishes December inflation for Tokyo, along with November unemployment."
+    },
+    {
+     "t": 422.43,
+     "w": "C",
+     "x": "Tomorrow, US markets are closed for Christmas Day. In Ukraine, the forty-eight hour truce is due to end at four in the afternoon Eastern. Presidents Zelenskyy and Putin both say it has largely held, though each side claims there have been violations."
+    },
+    {
+     "t": 437.58,
+     "w": "M",
+     "x": "That brings us to the end of the five PM edition of BW1 News. If you want to go deeper, all of these stories are on Citadel Wire. I'm Theo."
+    },
+    {
+     "t": 446.96,
+     "w": "C",
+     "x": "And I'm Nora. Elena and James will be here at eight PM, with those inflation numbers from Tokyo, and any word on when the president signs that chip bill. From both of us, have a peaceful Christmas Eve."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 48446.5,
+  "btcChg": 3.205,
+  "gold": 3638.05,
+  "goldChg": 0.3517,
+  "brent": 87.917,
+  "brentChg": -0.4428,
+  "spx": 7423.35,
+  "spxChg": 0.6024,
+  "us10y": 5.00205,
+  "us10yChg": 0.2314,
+  "block": 981473,
+  "ts": 1798147847714
+ },
+ "agenda": [
+  {
+   "ts": 1798155000000,
+   "text": "Japan publishes December inflation for Tokyo and November unemployment."
+  },
+  {
+   "ts": 1798232400000,
+   "text": "The first 48-hour holiday ceasefire in Ukraine is scheduled to end."
+  }
+ ]
+}

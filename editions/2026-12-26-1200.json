@@ -1,0 +1,363 @@
+{
+ "made": 1798303328147,
+ "edition": "Noon",
+ "shift": "afternoon",
+ "hosts": [
+  "Nora",
+  "Theo"
+ ],
+ "dur": 466.25,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 43.53,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "Iraq puts every one of its security forces on maximum alert, as an armed group tells people to keep clear of the American embassy."
+    },
+    {
+     "t": 9.13,
+     "w": "M",
+     "x": "Around the world, home prices have been falling for longer than at any time since two thousand and eight, once you account for inflation."
+    },
+    {
+     "t": 16.85,
+     "w": "C",
+     "x": "And China wants to speed up its rules on the data that trains AI."
+    },
+    {
+     "t": 25.74,
+     "w": "M",
+     "x": "Good afternoon, freaks. It's Saturday, December twenty-sixth, and this is the noon edition of BW1 News. I'm Theo."
+    },
+    {
+     "t": 33.78,
+     "w": "C",
+     "x": "And I'm Nora. Our news comes from Citadel Wire, and the first story is in Baghdad, where the situation has moved on since this morning."
+    }
+   ]
+  },
+  {
+   "id": "iraq",
+   "desk": "world",
+   "title": "Iraq on maximum alert in embassy standoff",
+   "start": 43.53,
+   "end": 135.81,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-143831",
+    "https://citadelwire.com/posts/2026-12-26-140010",
+    "https://citadelwire.com/posts/2026-12-24-210009"
+   ],
+   "lines": [
+    {
+     "t": 43.53,
+     "w": "C",
+     "x": "Iraq has raised all of its military and security forces to maximum alert. The Iran-backed group Kataib Hezbollah told people to stay at least two hundred and fifty meters away from the US embassy, starting at six in the evening in Baghdad. That was ten this morning, Eastern time."
+    },
+    {
+     "t": 60.01,
+     "w": "M",
+     "x": "That time has come and gone. Has anything happened at the embassy?"
+    },
+    {
+     "t": 64.01,
+     "w": "C",
+     "x": "We don't have a report from after ten o'clock. The latest one came out shortly before. At that point, no attack had been reported, and neither the embassy nor the State Department had put out a public statement."
+    },
+    {
+     "t": 75.73,
+     "w": "M",
+     "x": "What does the group say it wants?"
+    },
+    {
+     "t": 77.66,
+     "w": "C",
+     "x": "It accuses the prime minister, Ali al-Zaidi, of arresting its members. It's telling people to take their money out of a bank that it links to him. And it wants employees of companies it connects with him to quit within three days."
+    },
+    {
+     "t": 90.95,
+     "w": "M",
+     "x": "The government's answer has been forceful. The interior minister sent units across Baghdad to confront any disruption, quote, regardless of the party. The Counter-Terrorism Service promised an iron fist."
+    },
+    {
+     "t": 103.73,
+     "w": "C",
+     "x": "Behind all this is a fight over who controls the weapons in Iraq. Earlier this month, al-Zaidi, who's backed by Washington, ordered the group to disarm, and to leave its stronghold southwest of Baghdad."
+    },
+    {
+     "t": 116.3,
+     "w": "M",
+     "x": "The group has also claimed a drone attack on a US base in Kuwait, on Thursday. And what is Iran saying about the standoff, Nora?"
+    },
+    {
+     "t": 124.36,
+     "w": "C",
+     "x": "It's urging calm. Iran's Foreign Ministry says its minister phoned his Iraqi counterpart today. Citadel Wire's report draws on Reuters and Al Jazeera."
+    }
+   ]
+  },
+  {
+   "id": "homes",
+   "desk": "world",
+   "title": "Home prices in longest fall since 2008",
+   "start": 135.81,
+   "end": 186.52,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-150010"
+   ],
+   "lines": [
+    {
+     "t": 135.81,
+     "w": "M",
+     "x": "If you own a home, or you're hoping to buy one, this next story is about you. The Financial Times reports that global house prices, adjusted for inflation, are in their longest run of declines since two thousand and eight."
+    },
+    {
+     "t": 149.36,
+     "w": "C",
+     "x": "So the price on the listing could still be going up, but by less than everything else?"
+    },
+    {
+     "t": 154.62,
+     "w": "M",
+     "x": "That can happen, yes. This measure takes inflation out, so it shows what a home is worth compared with other things. The paper points to two causes: higher interest rates, and household budgets that are already stretched."
+    },
+    {
+     "t": 168.26,
+     "w": "C",
+     "x": "And how far have they fallen?"
+    },
+    {
+     "t": 170.23,
+     "w": "M",
+     "x": "The summary we have doesn't give a figure, but it says many economies are affected. Citadel Wire says a long decline reduces what households are worth, and the value of the homes that back up mortgages. That can limit how much banks lend."
+    }
+   ]
+  },
+  {
+   "id": "bangladesh",
+   "desk": "world",
+   "title": "Crowds face off at Bangladesh border",
+   "start": 186.52,
+   "end": 224.96,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-110010",
+    "https://citadelwire.com/posts/2026-12-26-123309"
+   ],
+   "lines": [
+    {
+     "t": 186.52,
+     "w": "C",
+     "x": "In Bangladesh, rival crowds have gathered at a border crossing with India, facing hundreds of armed guards. It's two days before Sheikh Hasina, the ousted prime minister, says she'll come home."
+    },
+    {
+     "t": 198.35,
+     "w": "M",
+     "x": "Are her supporters still blocking the highways?"
+    },
+    {
+     "t": 200.95,
+     "w": "C",
+     "x": "They are, as of the latest reports. It's a forty-eight hour lockdown called by her party, the Awami League, and it has cut off twenty-one districts in the south. Citadel Wire says the crowds at the border raise the risk of deadly clashes."
+    },
+    {
+     "t": 215.56,
+     "w": "M",
+     "x": "And her legal situation hasn't changed. She's under a death sentence in Bangladesh, and the government there wants India to extradite her."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Cuba hits back at Trinidad and Tobago",
+   "start": 224.96,
+   "end": 270.67,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-060009",
+    "https://citadelwire.com/posts/2026-12-26-040010",
+    "https://citadelwire.com/posts/2026-12-26-070010",
+    "https://citadelwire.com/posts/2026-12-26-123309"
+   ],
+   "lines": [
+    {
+     "t": 224.96,
+     "w": "M",
+     "x": "In the Caribbean, Cuba has criticized Trinidad and Tobago for downgrading relations. Havana calls it total submission to US policy. Trinidad has also said it's pulling its diplomats out of Cuba, as fears of an American strike grow."
+    },
+    {
+     "t": 240.23,
+     "w": "C",
+     "x": "President Trump said on Christmas Eve that he'd decide on Cuba over the next couple of weeks. Washington hasn't announced any order to strike."
+    },
+    {
+     "t": 248.56,
+     "w": "M",
+     "x": "Finland is investigating what it suspects was a Russian military plane in its airspace, near the town of Porvoo. That was late on Friday, in the same week that Finland brought down a missile that was likely Russian."
+    },
+    {
+     "t": 260.74,
+     "w": "C",
+     "x": "And in Kyiv, we're still waiting to hear that the water is back on. Citadel Wire hasn't published an update since this morning, when crews were working on it."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Bitcoin down 0.2%, oil up 0.1%, gold flat",
+   "start": 270.67,
+   "end": 347.99,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-150010",
+    "https://citadelwire.com/posts/2026-12-25-060009"
+   ],
+   "lines": [
+    {
+     "t": 270.67,
+     "w": "C",
+     "x": "Allison is at the markets desk with the prices, and some figures on fuel costs. What has changed since this morning, Allison?"
+    },
+    {
+     "t": 277.62,
+     "w": "P",
+     "x": "Bitcoin is down about a hundred and thirty dollars since our last show, Nora. At eleven thirty Eastern, it was near forty-nine thousand three hundred and thirty. Over twenty-four hours, it's down about two tenths of a percent."
+    },
+    {
+     "t": 290.51,
+     "w": "P",
+     "x": "US markets are closed for the weekend, so the others are indicative quotes. The S&P 500 is unchanged over the day, near seventy-four hundred. Gold is also unchanged, at about thirty-six hundred and forty-four dollars an ounce."
+    },
+    {
+     "t": 304.9,
+     "w": "P",
+     "x": "Brent crude is up a tenth of a percent, at about eighty-eight dollars and twenty-five cents a barrel. The ten-year Treasury yield is just under five percent."
+    },
+    {
+     "t": 313.95,
+     "w": "M",
+     "x": "The year is nearly over, so how do those compare with twelve months ago?"
+    },
+    {
+     "t": 318.62,
+     "w": "P",
+     "x": "Brent is up about forty-six percent from a year ago, and the S&P 500 is up about seven percent. Gold is down twenty percent, and Bitcoin is down about forty-four percent."
+    },
+    {
+     "t": 330.41,
+     "w": "P",
+     "x": "On those fuel costs, the Financial Times reports that countries that import their energy paid an extra six hundred and eighty billion dollars for fuel this year. It cites the Iran war, and Ukraine's attacks on Russian oil sites. Those are the numbers, Theo."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "China to speed up rules on AI training data",
+   "start": 347.99,
+   "end": 406.65,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-090010",
+    "https://citadelwire.com/posts/2026-12-26-070010"
+   ],
+   "lines": [
+    {
+     "t": 347.99,
+     "w": "M",
+     "x": "Every AI model has to learn from something, and governments are deciding what's allowed. Jade is on the tech desk with a move by China. What is Beijing planning, Jade?"
+    },
+    {
+     "t": 357.99,
+     "w": "T",
+     "x": "It wants to bring in rules faster, Theo, to support companies that train AI on data they've obtained legally. The plan comes from China's National Data Administration. Bloomberg reported it, citing Chinese state media."
+    },
+    {
+     "t": 370.91,
+     "w": "C",
+     "x": "What difference would that make to the companies?"
+    },
+    {
+     "t": 373.36,
+     "w": "T",
+     "x": "Citadel Wire says it would lower their legal risk, and give them more data to work with. Their American rivals, meanwhile, are dealing with copyright lawsuits, and tighter limits on chip exports."
+    },
+    {
+     "t": 384.43,
+     "w": "M",
+     "x": "And do we know what the public makes of all this?"
+    },
+    {
+     "t": 387.07,
+     "w": "T",
+     "x": "There's a survey on that, by YouGov, in the US and five European countries. This morning, we told you that most people don't trust AI companies to be responsible. It also found that in every country, more than half want AI to move more slowly. The Guardian reported it. Nora, that's it from me."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Next: China profits, then Serbia votes",
+   "start": 406.65,
+   "end": 466.25,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-123309",
+    "https://citadelwire.com/posts/2026-12-26-110010"
+   ],
+   "lines": [
+    {
+     "t": 406.65,
+     "w": "C",
+     "x": "Let's look at what's coming up. Tonight, at eight thirty Eastern, China reports industrial profits for November. The previous reading was sixteen percent higher than a year earlier."
+    },
+    {
+     "t": 417.09,
+     "w": "M",
+     "x": "Serbia elects a president tomorrow. Also on Sunday, at around three in the morning Eastern, Bitcoin's mining difficulty is due to adjust, and Citadel Wire's data points to a decrease of about seven percent. American stock markets reopen on Monday."
+    },
+    {
+     "t": 432.89,
+     "w": "C",
+     "x": "You've been listening to the noon edition of BW1 News. Every story we covered is on Citadel Wire, if you'd like to read further. I'm Nora."
+    },
+    {
+     "t": 441.56,
+     "w": "M",
+     "x": "And I'm Theo. We'll be back together at two PM, and the first thing we'll check is whether there's any newer report from the embassy in Baghdad. Thanks for being with us."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 49325.5,
+  "btcChg": -0.1831,
+  "gold": 3644.05,
+  "goldChg": -0.0069,
+  "brent": 88.254,
+  "brentChg": 0.1271,
+  "spx": 7401.45,
+  "spxChg": 0.0115,
+  "us10y": 4.99005,
+  "us10yChg": -0.1211,
+  "block": 981703,
+  "ts": 1798302708440
+ },
+ "agenda": [
+  {
+   "ts": 1798335000000,
+   "text": "China reports industrial profits for November."
+  },
+  {
+   "ts": 1798359600000,
+   "text": "Bitcoin's mining difficulty is due to adjust, at about this time."
+  },
+  {
+   "ts": 1798468200000,
+   "text": "US stock markets reopen after the Christmas break."
+  }
+ ]
+}

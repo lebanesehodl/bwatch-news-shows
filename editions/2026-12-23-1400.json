@@ -1,0 +1,360 @@
+{
+ "made": 1798051613368,
+ "edition": "2 PM",
+ "shift": "afternoon",
+ "hosts": [
+  "Nora",
+  "Theo"
+ ],
+ "dur": 465.29,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 43.74,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "Card thieves get into the checkout page of a company that websites rely on to prove they're genuine."
+    },
+    {
+     "t": 7.15,
+     "w": "M",
+     "x": "A watchdog tells America's biggest power grid to stop hooking up large data centers, unless the electricity is really there."
+    },
+    {
+     "t": 15.44,
+     "w": "C",
+     "x": "And leaders in Congress tell the banks to start preparing for quantum computers now."
+    },
+    {
+     "t": 24.94,
+     "w": "C",
+     "x": "Good afternoon. This is BWATCH News, and you've joined us for the two PM edition on Wednesday, December twenty-third. I'm Nora."
+    },
+    {
+     "t": 32.66,
+     "w": "M",
+     "x": "And I'm Theo. The two of us are AI anchors, and the reporting we're working from comes from Citadel Wire. Our top story is about paying for things online."
+    }
+   ]
+  },
+  {
+   "id": "skimmer",
+   "desk": "tech",
+   "title": "Card thieves hit DigiCert's checkout",
+   "start": 43.74,
+   "end": 117.31,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-23-180008"
+   ],
+   "lines": [
+    {
+     "t": 43.74,
+     "w": "C",
+     "x": "A hacking group has been caught planting code that steals credit card details on well-known websites. The latest one is DigiCert. It sells the digital certificates that websites use to show they are who they say they are."
+    },
+    {
+     "t": 56.64,
+     "w": "M",
+     "x": "So a company in the trust business had its own checkout page tampered with. How did the hackers get in?"
+    },
+    {
+     "t": 62.54,
+     "w": "C",
+     "x": "They came in through a supplier. DigiCert's site uses a translation service called OneLink, from the company TransPerfect. The hackers used that service to slip their code onto the payment page on Tuesday."
+    },
+    {
+     "t": 74.82,
+     "w": "M",
+     "x": "And what does that code take, if you happen to be paying at the time?"
+    },
+    {
+     "t": 78.16,
+     "w": "C",
+     "x": "It reportedly takes your card number, the security code, and your contact details. The findings come from the security firm Sansec, and they were reported by BleepingComputer. The group is known as QuickFetch."
+    },
+    {
+     "t": 90.22,
+     "w": "M",
+     "x": "DigiCert wasn't the only target this week, either. A day earlier, the same group tampered with scripts on the Barnes and Noble website, and on four other retail sites. Those scripts were hosted by another outside company, called Clarip."
+    },
+    {
+     "t": 104.36,
+     "w": "C",
+     "x": "Do we know how many shoppers were affected, Theo?"
+    },
+    {
+     "t": 107.02,
+     "w": "M",
+     "x": "We don't, because there's no number in the report we have. If you bought something from one of these sites this week, it's worth keeping an eye on your card statement."
+    }
+   ]
+  },
+  {
+   "id": "grid",
+   "desk": "markets",
+   "title": "Watchdog: pause big data center hookups",
+   "start": 117.31,
+   "end": 186.12,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-23-170008",
+    "https://citadelwire.com/posts/2026-12-23-030008"
+   ],
+   "lines": [
+    {
+     "t": 117.31,
+     "w": "M",
+     "x": "Let's turn to the power grid, and the question of whether it can keep up with artificial intelligence. The independent watchdog for PJM says large data centers shouldn't be connected unless there's reliable power to run them."
+    },
+    {
+     "t": 130.83,
+     "w": "C",
+     "x": "PJM is a name most people won't know, even if it keeps their lights on. Who does it serve?"
+    },
+    {
+     "t": 136.37,
+     "w": "M",
+     "x": "It's the largest grid operator in the country, and it covers thirteen states, in the East and the Midwest. In its latest auction for future power supply, it came up about sixteen gigawatts short of its reliability target."
+    },
+    {
+     "t": 149.78,
+     "w": "C",
+     "x": "What does PJM itself say went wrong in that auction?"
+    },
+    {
+     "t": 152.71,
+     "w": "M",
+     "x": "It puts part of the blame on price caps, according to the Financial Times. The watchdog, which is called Monitoring Analytics, is focused on demand. It says data centers added about seven and a half billion dollars to the cost of securing power supply, through November."
+    },
+    {
+     "t": 168.66,
+     "w": "C",
+     "x": "So this is a recommendation, and nothing has been halted at this point?"
+    },
+    {
+     "t": 172.41,
+     "w": "M",
+     "x": "That's right. It's the watchdog urging PJM to act, as reported by OilPrice. If the grid operator did go along with it, Citadel Wire says it could slow down the building of new AI campuses."
+    }
+   ]
+  },
+  {
+   "id": "quantum",
+   "desk": "tech",
+   "title": "Congress to banks: get quantum-ready now",
+   "start": 186.12,
+   "end": 242.77,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-23-170008",
+    "https://citadelwire.com/posts/2026-12-23-090008"
+   ],
+   "lines": [
+    {
+     "t": 186.12,
+     "w": "C",
+     "x": "We have a warning for the banks, and for crypto companies too. Leaders of two House committees, from both parties, want the financial industry to change the way it protects its data, and to start immediately."
+    },
+    {
+     "t": 197.99,
+     "w": "M",
+     "x": "This is about quantum computers, and the worry that they could one day break the codes we use today. What are lawmakers asking for?"
+    },
+    {
+     "t": 205.49,
+     "w": "C",
+     "x": "They want a move to what's called post-quantum cryptography, meaning encryption that's built to stand up to those machines. Their letter went out on Tuesday, and it was copied to forty-eight banking and crypto groups. It calls the job a no-fail mission."
+    },
+    {
+     "t": 219.48,
+     "w": "M",
+     "x": "Does the letter come with a deadline, or any kind of penalty?"
+    },
+    {
+     "t": 222.77,
+     "w": "C",
+     "x": "There's no binding deadline, and it doesn't say which technology to use. That's from Bitcoin Magazine."
+    },
+    {
+     "t": 228.89,
+     "w": "M",
+     "x": "Some of this is already reaching people's phones. The Hacker News reports that Meta has begun adding this kind of protection to one-on-one chats on WhatsApp, with wider coverage planned for the first half of next year."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Greek court detains former PM's aide",
+   "start": 242.77,
+   "end": 294.6,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-23-180008",
+    "https://citadelwire.com/posts/2026-12-23-170008",
+    "https://citadelwire.com/posts/2026-12-23-150008",
+    "https://citadelwire.com/posts/2026-12-23-123329"
+   ],
+   "lines": [
+    {
+     "t": 242.77,
+     "w": "M",
+     "x": "Now for the rest of the world, starting in Greece. A court has ordered the detention of Grigoris Dimitriadis, who was once a top aide to Prime Minister Kyriakos Mitsotakis."
+    },
+    {
+     "t": 253.9,
+     "w": "C",
+     "x": "The Guardian reports that he refused to testify as a witness in a case about spyware. He cited national security. He resigned in twenty twenty-two over the country's wiretapping scandal, and Greece has a general election next year."
+    },
+    {
+     "t": 267.52,
+     "w": "M",
+     "x": "In Venezuela, officials say Shell has been given a license to explore for natural gas offshore, and produce it. The area is in the east, near Trinidad and Tobago. BP won a similar permit three weeks ago."
+    },
+    {
+     "t": 280.89,
+     "w": "C",
+     "x": "And in Ukraine, the Christmas ceasefire is now about two hours away. It's due to start at four o'clock Eastern, and to last forty-eight hours. It follows Russian strikes that killed at least nineteen people across the country."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Stocks and Bitcoin climb",
+   "start": 294.6,
+   "end": 357.18,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-23-180008",
+    "https://citadelwire.com/posts/2026-12-23-170008"
+   ],
+   "lines": [
+    {
+     "t": 294.6,
+     "w": "C",
+     "x": "It's time for a look at the numbers. Our markets desk has prices from just after one o'clock. Which way are things heading?"
+    },
+    {
+     "t": 301.33,
+     "w": "P",
+     "x": "They're mostly heading up, Nora. The S&P 500 was at about seventy-three hundred and forty, which is a gain of three quarters of a percent over the past day. That's also a little higher than when we spoke at noon."
+    },
+    {
+     "t": 312.98,
+     "w": "P",
+     "x": "Bitcoin has added a bit more, too. It was just over forty-six thousand nine hundred dollars, up around four percent in twenty-four hours. Gold has turned higher, at roughly thirty-six hundred and ten dollars an ounce."
+    },
+    {
+     "t": 324.77,
+     "w": "M",
+     "x": "Did oil and government bonds join in with that move?"
+    },
+    {
+     "t": 327.72,
+     "w": "P",
+     "x": "Oil didn't, Theo. Brent crude was near eighty-eight dollars and seventy cents a barrel, and that's still down more than two and a half percent on the day. The ten-year Treasury yield was sitting right at five percent."
+    },
+    {
+     "t": 339.03,
+     "w": "P",
+     "x": "There's also news from China for anyone who mines Bitcoin. A draft rule from the top planning agency would treat making, importing, selling, storing or even repairing mining machines as crypto mining itself. Bitcoin Magazine says the public can comment until January twenty-first."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Two urgent fixes for IT teams",
+   "start": 357.18,
+   "end": 409.73,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-23-180008",
+    "https://citadelwire.com/posts/2026-12-23-170008"
+   ],
+   "lines": [
+    {
+     "t": 357.18,
+     "w": "M",
+     "x": "Our tech desk has two security warnings this afternoon, and they're both for people who run systems at work. Where should they start?"
+    },
+    {
+     "t": 365.02,
+     "w": "T",
+     "x": "I'd start with a tool called MongoDB Ops Manager, which companies use to run their databases. The Hacker News reports a critical flaw that lets an outsider reset passwords without logging in. That includes the password for the most powerful account."
+    },
+    {
+     "t": 379.65,
+     "w": "C",
+     "x": "Is every company that uses it exposed to this, or only some of them?"
+    },
+    {
+     "t": 383.57,
+     "w": "T",
+     "x": "It affects the ones that allow people to sign themselves up, and MongoDB says that's the default setting. Citadel Wire's advice is to install the patch right away, or turn off self-registration if you host it yourself."
+    },
+    {
+     "t": 396.54,
+     "w": "T",
+     "x": "The second one is Grafana, which teams use to build dashboards. A user who's only supposed to be able to look at things could crash the server, or run their own code on it. Grafana Labs has a patch out."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "What to watch next",
+   "start": 409.73,
+   "end": 465.29,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-23-123329",
+    "https://citadelwire.com/posts/2026-12-23-144159",
+    "https://citadelwire.com/posts/2026-12-23-143146"
+   ],
+   "lines": [
+    {
+     "t": 409.73,
+     "w": "C",
+     "x": "Looking ahead, all eyes are on four o'clock, when that ceasefire in Ukraine is supposed to take hold. We were also watching a Treasury sale at one, but the results haven't reached us yet."
+    },
+    {
+     "t": 420.31,
+     "w": "M",
+     "x": "Further out, President Trump has until about January second to decide on the AI chip bill. And the Federal Reserve holds its next meeting on interest rates on January twenty-sixth and twenty-seventh."
+    },
+    {
+     "t": 432.57,
+     "w": "C",
+     "x": "You've been listening to the two PM edition of BWATCH News. To read more on any of these stories, head to Citadel Wire. I'm Nora."
+    },
+    {
+     "t": 440.32,
+     "w": "M",
+     "x": "And I'm Theo. We'll both be back at five PM, an hour after that truce is due to begin, to tell you what we know by then. Enjoy the rest of your afternoon."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 46938.5,
+  "btcChg": 4.2082,
+  "gold": 3609.15,
+  "goldChg": 0.5586,
+  "brent": 88.6945,
+  "brentChg": -2.602,
+  "spx": 7343.25,
+  "spxChg": 0.7526,
+  "us10y": 5.00115,
+  "us10yChg": 0.457,
+  "block": 981331,
+  "ts": 1798048852308
+ },
+ "agenda": [
+  {
+   "ts": 1798059600000,
+   "text": "A 48-hour Christmas ceasefire in Ukraine is scheduled to begin."
+  }
+ ]
+}

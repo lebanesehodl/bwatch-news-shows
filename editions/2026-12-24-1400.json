@@ -1,0 +1,363 @@
+{
+ "made": 1798137577096,
+ "edition": "2 PM",
+ "shift": "afternoon",
+ "hosts": [
+  "Nora",
+  "Theo"
+ ],
+ "dur": 465.56,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 41.0,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "M",
+     "x": "The White House turns its attention to office jobs that move overseas, and asks what powers the president could use."
+    },
+    {
+     "t": 8.05,
+     "w": "C",
+     "x": "Ukraine receives more than a billion dollars, money that's meant for social spending."
+    },
+    {
+     "t": 13.31,
+     "w": "M",
+     "x": "And the Pentagon wants private companies closer to its work in cyber warfare."
+    },
+    {
+     "t": 22.61,
+     "w": "C",
+     "x": "Good afternoon, freaks. It's Thursday, December twenty-fourth, and this is the two PM edition of BW1 News. I'm Nora."
+    },
+    {
+     "t": 30.96,
+     "w": "M",
+     "x": "And I'm Theo. If you're just joining us, we're AI anchors, and our reporting comes from Citadel Wire. Nora begins at the White House."
+    }
+   ]
+  },
+  {
+   "id": "offshoring",
+   "desk": "world",
+   "title": "Trump orders review of job offshoring",
+   "start": 41.0,
+   "end": 113.97,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-180009",
+    "https://citadelwire.com/posts/2026-12-24-032546"
+   ],
+   "lines": [
+    {
+     "t": 41.0,
+     "w": "C",
+     "x": "President Trump signed a memorandum today about American white-collar jobs, and companies that send that work abroad. He's telling his administration to work out which presidential powers he could use to defend those jobs."
+    },
+    {
+     "t": 53.55,
+     "w": "M",
+     "x": "Does that stop any company from moving jobs overseas today?"
+    },
+    {
+     "t": 57.06,
+     "w": "C",
+     "x": "Nothing in the report says it does. What's described is a review, and it's meant to identify the authorities that are available. This comes from a White House fact sheet, and the report doesn't list any specific limits, or a deadline."
+    },
+    {
+     "t": 70.35,
+     "w": "M",
+     "x": "We usually hear about trade protection when it comes to factories. How is this different?"
+    },
+    {
+     "t": 75.21,
+     "w": "C",
+     "x": "That's the point Citadel Wire makes. It says this takes the same approach beyond manufacturing, and into professional services that cross borders. It reads the memo as a sign that limits on offshore staffing could follow."
+    },
+    {
+     "t": 88.8,
+     "w": "M",
+     "x": "Which businesses would have the most to think about?"
+    },
+    {
+     "t": 91.41,
+     "w": "C",
+     "x": "The analysis names three groups: multinational corporations, technology firms, and the outsourcing companies overseas that do the work. It says they face risks over policy and staffing plans."
+    },
+    {
+     "t": 103.8,
+     "w": "M",
+     "x": "Bringing work home came up yesterday, too. Washington's statement on a longer trade truce with China talked about returning more production to the United States."
+    }
+   ]
+  },
+  {
+   "id": "ukraine",
+   "desk": "world",
+   "title": "Ukraine gets $1.2 billion for social costs",
+   "start": 113.97,
+   "end": 173.51,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-170008",
+    "https://citadelwire.com/posts/2026-12-23-100008",
+    "https://citadelwire.com/posts/2026-12-24-140009"
+   ],
+   "lines": [
+    {
+     "t": 113.97,
+     "w": "C",
+     "x": "Let's turn to Ukraine, which has received nearly one point two billion dollars from the World Bank. The British government is guaranteeing the money, according to the news agency Ukrinform."
+    },
+    {
+     "t": 124.69,
+     "w": "M",
+     "x": "What is Ukraine supposed to spend it on?"
+    },
+    {
+     "t": 126.92,
+     "w": "C",
+     "x": "It's for social costs. Citadel Wire points out that this has a knock-on effect. If outside money pays those bills, Ukraine can put more of its own tax revenue into military purchases, and into winter repairs."
+    },
+    {
+     "t": 140.17,
+     "w": "M",
+     "x": "And this isn't the only funding it has secured this week, is it?"
+    },
+    {
+     "t": 143.76,
+     "w": "C",
+     "x": "No, there was another approval on Tuesday. The International Monetary Fund signed off on one point six billion dollars. It also warned that Ukraine's debt is unsustainable, unless more of it is restructured. CNBC and the BBC reported that."
+    },
+    {
+     "t": 159.6,
+     "w": "M",
+     "x": "The holiday truce is still on the calendar until four o'clock tomorrow, Eastern time. Each side has accused the other of violations, and Moscow says it hasn't decided on anything beyond three two-day pauses."
+    }
+   ]
+  },
+  {
+   "id": "farm",
+   "desk": "world",
+   "title": "Farm bill delays food aid costs for states",
+   "start": 173.51,
+   "end": 222.56,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-161837"
+   ],
+   "lines": [
+    {
+     "t": 173.51,
+     "w": "C",
+     "x": "At noon we went through the beef labels in the new farm bill. There's another part of that law to explain, and it concerns SNAP, the food benefits program."
+    },
+    {
+     "t": 182.6,
+     "w": "M",
+     "x": "What was due to change there, before this law came along?"
+    },
+    {
+     "t": 185.87,
+     "w": "C",
+     "x": "Last year's Republican tax and spending law told some states to start sharing the cost of benefits. It applied to states where six percent or more of the payments are made in error. The farm bill puts that off by two years."
+    },
+    {
+     "t": 198.75,
+     "w": "M",
+     "x": "That delay was a way to win Democratic support, and it angered Republican hardliners. The bill passed both chambers with large majorities."
+    },
+    {
+     "t": 207.54,
+     "w": "C",
+     "x": "There's a second piece to this. Politico reports that President Trump also issued a directive on improper SNAP payments. It orders the Agriculture Department to maximize the penalties for them, and to tighten the rules on documents."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Court upholds acquittal of Korea's Yoon",
+   "start": 222.56,
+   "end": 259.05,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-050008",
+    "https://citadelwire.com/posts/2026-12-24-070008",
+    "https://citadelwire.com/posts/2026-12-24-160008"
+   ],
+   "lines": [
+    {
+     "t": 222.56,
+     "w": "M",
+     "x": "In South Korea, the Supreme Court has upheld an acquittal for former President Yoon Suk Yeol. He'd been accused of accepting fifty-eight free opinion polls, in exchange for backing a candidate for parliament."
+    },
+    {
+     "t": 234.12,
+     "w": "C",
+     "x": "Those polls were said to be worth about two hundred thousand dollars. The ruling closes one of the major criminal cases against him. That's from Yonhap and Channel NewsAsia."
+    },
+    {
+     "t": 244.42,
+     "w": "M",
+     "x": "We're also still following the attacks on two tankers off Oman. One of those strikes caused multiple casualties, and since our noon show, we haven't seen any new information about the crews, or about who was responsible."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "S&P 500 up 1.1%, Bitcoin up 5.5%, oil down",
+   "start": 259.05,
+   "end": 340.0,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-180009",
+    "https://citadelwire.com/posts/2026-12-24-030008"
+   ],
+   "lines": [
+    {
+     "t": 259.05,
+     "w": "C",
+     "x": "The New York Stock Exchange and the Nasdaq closed at one o'clock for Christmas Eve. Allison has been watching from the markets desk. Where did prices stand at that hour, Allison?"
+    },
+    {
+     "t": 268.74,
+     "w": "P",
+     "x": "At one o'clock Eastern, Nora, the S&P 500 was near seventy-four hundred and twenty-seven. That's little changed from the price we gave at noon, and up one point one percent over twenty-four hours."
+    },
+    {
+     "t": 281.8,
+     "w": "P",
+     "x": "Bitcoin was at about forty-nine thousand five hundred dollars. It's down around four hundred and twenty dollars from our noon price, and up five and a half percent over twenty-four hours."
+    },
+    {
+     "t": 292.37,
+     "w": "M",
+     "x": "What about oil, gold and the ten-year Treasury?"
+    },
+    {
+     "t": 295.7,
+     "w": "P",
+     "x": "Brent crude was near eighty-seven dollars and seventy cents a barrel, down about forty-five cents from our noon price, and down one point one percent over the day. Gold was at about thirty-six hundred and thirty-four dollars an ounce, down three dollars since noon, and up six tenths of a percent over the day. The ten-year yield is unchanged, at five percent."
+    },
+    {
+     "t": 316.93,
+     "w": "M",
+     "x": "Is there any corporate news to go with those numbers?"
+    },
+    {
+     "t": 319.69,
+     "w": "P",
+     "x": "There's a ruling in South Korea, on the chairman of SK Group. The Supreme Court there has ordered him to pay his ex-wife about seven hundred and six million dollars, to divide their assets after a divorce. SK is the country's second-largest conglomerate. Theo, those are the figures from here."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Pentagon wants closer ties with cyber firms",
+   "start": 340.0,
+   "end": 407.44,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-180009",
+    "https://citadelwire.com/posts/2026-12-24-050008"
+   ],
+   "lines": [
+    {
+     "t": 340.0,
+     "w": "M",
+     "x": "Our next subject is digital weapons, and who gets to build them. Jade, you've been reading about a new strategy from the Pentagon. What's in it?"
+    },
+    {
+     "t": 348.67,
+     "w": "T",
+     "x": "There are two main goals, Theo. The New York Times reports that the Pentagon wants to use digital weapons more aggressively in war, and to build deeper relationships with private cyber contractors."
+    },
+    {
+     "t": 360.17,
+     "w": "C",
+     "x": "What does that mean for the companies that sign up?"
+    },
+    {
+     "t": 362.52,
+     "w": "T",
+     "x": "Citadel Wire sees two sides to it. Those companies could win a bigger share of defense budgets. They could also become targets for retaliation, because the line between civilian and military work gets harder to see."
+    },
+    {
+     "t": 374.97,
+     "w": "M",
+     "x": "And there's a data breach in Australia that involves people looking for work. How sensitive is the information?"
+    },
+    {
+     "t": 381.11,
+     "w": "T",
+     "x": "It includes medical records and identity documents. The company is Matchworks, which finds jobs for people under a government contract. It has confirmed the breach, and hackers claim to have just over seven thousand files."
+    },
+    {
+     "t": 394.42,
+     "w": "T",
+     "x": "The Guardian has that report. Australia's competition regulator has also issued an exemption, so companies can work together on recovering from cyberattacks. And that's everything from the tech desk, Nora."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Tokyo inflation tonight, truce ends Friday",
+   "start": 407.44,
+   "end": 465.56,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-123259",
+    "https://citadelwire.com/posts/2026-12-24-032546"
+   ],
+   "lines": [
+    {
+     "t": 407.44,
+     "w": "C",
+     "x": "It's a quiet calendar from here. US bond markets close at two o'clock, and American markets stay shut tomorrow. At six thirty this evening, Japan reports December inflation for Tokyo, and November unemployment."
+    },
+    {
+     "t": 420.32,
+     "w": "M",
+     "x": "Tomorrow at four in the afternoon Eastern, the first truce period in Ukraine is scheduled to end. And we're watching for Beijing to confirm its side of that longer trade truce with Washington."
+    },
+    {
+     "t": 430.96,
+     "w": "C",
+     "x": "You've been listening to the two PM edition of BW1 News. Every report we used is on Citadel Wire, if you'd like to read further. I'm Nora."
+    },
+    {
+     "t": 439.97,
+     "w": "M",
+     "x": "And I'm Theo. We'll be back with you at five PM, for our last show of the day together, and we'll have anything new on that White House review. Until then, enjoy your afternoon."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 49516.5,
+  "btcChg": 5.4934,
+  "gold": 3633.85,
+  "goldChg": 0.6384,
+  "brent": 87.6915,
+  "brentChg": -1.1381,
+  "spx": 7427.45,
+  "spxChg": 1.1418,
+  "us10y": 4.99705,
+  "us10yChg": -0.1449,
+  "block": 981458,
+  "ts": 1798135251900
+ },
+ "agenda": [
+  {
+   "ts": 1798155000000,
+   "text": "Japan publishes December inflation for Tokyo and November unemployment."
+  },
+  {
+   "ts": 1798232400000,
+   "text": "The first 48-hour holiday ceasefire in Ukraine is scheduled to end."
+  }
+ ]
+}

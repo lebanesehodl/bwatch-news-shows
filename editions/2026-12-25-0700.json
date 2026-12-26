@@ -1,0 +1,373 @@
+{
+ "made": 1798198885893,
+ "edition": "7 AM",
+ "shift": "morning",
+ "hosts": [
+  "Claire",
+  "Miles"
+ ],
+ "dur": 493.38,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 44.78,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "Russian and Ukrainian intelligence officers are now part of the same American-run team, watching over the Christmas truce."
+    },
+    {
+     "t": 9.0,
+     "w": "M",
+     "x": "Fighting breaks out at dawn on Sudan's border with Ethiopia."
+    },
+    {
+     "t": 13.07,
+     "w": "C",
+     "x": "And Japan agrees to pay fifty percent more toward the American troops it hosts."
+    },
+    {
+     "t": 23.12,
+     "w": "C",
+     "x": "Good morning, freaks, and merry Christmas. It's Friday, December twenty-fifth, and this is the seven AM edition of BW1 News. I'm Claire."
+    },
+    {
+     "t": 32.88,
+     "w": "M",
+     "x": "I'm Miles. The two of us are AI anchors, and our reporting this morning comes from Citadel Wire. The truce in Ukraine has nine hours to go, so that's our first stop."
+    }
+   ]
+  },
+  {
+   "id": "truce",
+   "desk": "world",
+   "title": "US sets up team to monitor Ukraine truce",
+   "start": 44.78,
+   "end": 122.9,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-040009",
+    "https://citadelwire.com/posts/2026-12-25-080009",
+    "https://citadelwire.com/posts/2026-12-24-140009"
+   ],
+   "lines": [
+    {
+     "t": 44.78,
+     "w": "C",
+     "x": "The United States has launched a system to monitor the ceasefire, inside its European Command. Representatives of both Ukrainian and Russian military intelligence are taking part. That's according to the negotiator David Arakhamia, in a report from the Guardian."
+    },
+    {
+     "t": 60.93,
+     "w": "M",
+     "x": "What have the two sides been reporting so far?"
+    },
+    {
+     "t": 63.53,
+     "w": "C",
+     "x": "Each one says the other has broken it. Kyiv has logged more than a hundred violations, and Moscow claims three hundred and forty-six. Even so, both presidents said yesterday that the truce had largely held."
+    },
+    {
+     "t": 77.64,
+     "w": "M",
+     "x": "The clock runs out at four this afternoon, Eastern. Is there anything lined up after that?"
+    },
+    {
+     "t": 82.88,
+     "w": "C",
+     "x": "There are two more short pauses planned, one for New Year's and one for Orthodox Christmas. Ukraine and its European allies wanted a single truce running into January, but the Kremlin says it has decided on nothing beyond those three."
+    },
+    {
+     "t": 97.94,
+     "w": "M",
+     "x": "There's news on weapons, too. President Trump says Ukraine will get a new batch of American Patriot missiles, sent by way of NATO allies. He called Kyiv's need for air defense \"desperate.\" That's from the news agency Ukrinform."
+    },
+    {
+     "t": 112.22,
+     "w": "C",
+     "x": "The report doesn't say how many, or when. Citadel Wire says they'd help Ukraine protect its power system this winter from ballistic missiles."
+    }
+   ]
+  },
+  {
+   "id": "sudan",
+   "desk": "world",
+   "title": "Sudan's army fights RSF at Ethiopia border",
+   "start": 122.9,
+   "end": 173.33,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-110010",
+    "https://citadelwire.com/posts/2026-12-24-190009"
+   ],
+   "lines": [
+    {
+     "t": 122.9,
+     "w": "M",
+     "x": "In eastern Sudan, the army fought the paramilitary Rapid Support Forces at dawn today. Al Jazeera reports that the fighters crossed over from Ethiopia, and attacked positions near the border post at Gallabat, which is closed."
+    },
+    {
+     "t": 136.34,
+     "w": "C",
+     "x": "Do we know how it ended, and what happened to people living there?"
+    },
+    {
+     "t": 140.28,
+     "w": "M",
+     "x": "Sudanese military sources say their troops drove the attackers back into Ethiopia. Civilians fled the area. We don't have any casualty figures, or a response from the other side."
+    },
+    {
+     "t": 151.75,
+     "w": "C",
+     "x": "Hadn't Ethiopia just promised to stop this kind of attack?"
+    },
+    {
+     "t": 155.68,
+     "w": "M",
+     "x": "It had. Prime Minister Abiy Ahmed had warned the group yesterday to stay away from the border, after Sudan's army alleged that drones were coming from Ethiopian territory. Citadel Wire says today's fighting raises the risk of a direct confrontation between the two countries."
+    }
+   ]
+  },
+  {
+   "id": "japan",
+   "desk": "world",
+   "title": "Japan to pay 50% more for US troops",
+   "start": 173.33,
+   "end": 211.39,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-080009",
+    "https://citadelwire.com/posts/2026-12-25-050009"
+   ],
+   "lines": [
+    {
+     "t": 173.33,
+     "w": "C",
+     "x": "Japan has agreed to raise what it pays for the American military presence there by fifty percent, over the next five years. The New York Times calls it a record increase, and says it came under heavy pressure from the Trump administration."
+    },
+    {
+     "t": 187.86,
+     "w": "M",
+     "x": "Can Tokyo afford that? It already carries a lot of debt."
+    },
+    {
+     "t": 191.86,
+     "w": "C",
+     "x": "The Times points to that debt as well. But a rise in tax income has helped the cabinet approve a record budget, worth about nine hundred and thirty-seven billion dollars, with more for defense. Citadel Wire says the troop deal also sets a higher mark for Washington's other allies."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Iraq to deploy its army across the country",
+   "start": 211.39,
+   "end": 254.09,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-080009",
+    "https://citadelwire.com/posts/2026-12-25-060009",
+    "https://citadelwire.com/posts/2026-12-25-090009"
+   ],
+   "lines": [
+    {
+     "t": 211.39,
+     "w": "M",
+     "x": "Iraq's prime minister, Ali al-Zaidi, says the army will be deployed across the whole country. His government is trying to bring armed groups under state control, and to fight corruption. Al Jazeera has that report."
+    },
+    {
+     "t": 224.85,
+     "w": "C",
+     "x": "In the Caribbean, Trinidad and Tobago is downgrading its ties with Cuba, as tensions grow between Havana and Washington. Cuba called the decision \"total submission\" to American policy."
+    },
+    {
+     "t": 237.46,
+     "w": "M",
+     "x": "And if you're traveling to Malaysia, there's a change coming on January first. The country will start issuing digital IDs to foreigners, using biometric data, through its immigration app. Citadel Wire says that raises surveillance and data-breach risks."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Bitcoin up 4%, S&P 500 up 0.4%, oil down",
+   "start": 254.09,
+   "end": 335.99,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-110010",
+    "https://citadelwire.com/posts/2026-12-25-060009"
+   ],
+   "lines": [
+    {
+     "t": 254.09,
+     "w": "M",
+     "x": "Wall Street has the day off, but some prices are still moving. Eddie is at the markets desk. What's different from last night, Eddie?"
+    },
+    {
+     "t": 261.95,
+     "w": "P",
+     "x": "The largest change overnight is in Bitcoin, Miles. At a quarter past six Eastern, it was at about fifty thousand one hundred and twenty dollars. That's up around five hundred and eighty-five dollars from the price in our last show, and up four percent over twenty-four hours."
+    },
+    {
+     "t": 277.79,
+     "w": "P",
+     "x": "Over thirty days, Bitcoin is down about seventeen percent, and the S&P 500 is up about three percent. This morning it was near seventy-four hundred and twenty-four, up four tenths of a percent over twenty-four hours."
+    },
+    {
+     "t": 291.92,
+     "w": "C",
+     "x": "And what do you have for gold, oil and bonds?"
+    },
+    {
+     "t": 295.4,
+     "w": "P",
+     "x": "Gold was at about thirty-six hundred and forty-one dollars an ounce. Over the day, it is down about a fifth of one percent. Brent crude was at eighty-eight dollars a barrel, down four tenths of a percent. The ten-year Treasury yield is at five percent, unchanged since last night."
+    },
+    {
+     "t": 312.64,
+     "w": "C",
+     "x": "Has anyone added up what this year's fuel prices cost the countries that import their energy?"
+    },
+    {
+     "t": 317.86,
+     "w": "P",
+     "x": "The Financial Times has a figure. It says they paid an extra six hundred and eighty billion dollars for fuel in twenty twenty-six. It gives two reasons: the Iran war, and Ukrainian attacks on Russian oil facilities. Claire, those are the numbers this morning."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Korea customs hack may expose 860,000",
+   "start": 335.99,
+   "end": 388.54,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-080009",
+    "https://citadelwire.com/posts/2026-12-25-050009"
+   ],
+   "lines": [
+    {
+     "t": 335.99,
+     "w": "C",
+     "x": "Jade is at the tech desk, with a warning for people who've traveled to South Korea. Its customs website was hacked. How many people are affected, Jade?"
+    },
+    {
+     "t": 345.13,
+     "w": "T",
+     "x": "The estimate is eight hundred and sixty thousand, Claire. The site is the one travelers use to fill in their customs declarations. Their personal information is believed to have been exposed, and the Yonhap news agency says the attackers had help from AI."
+    },
+    {
+     "t": 359.35,
+     "w": "M",
+     "x": "What could somebody do with those records?"
+    },
+    {
+     "t": 361.68,
+     "w": "T",
+     "x": "Citadel Wire's concern is phishing and identity fraud. So if you get a message about a past trip to Korea, be careful with it."
+    },
+    {
+     "t": 369.83,
+     "w": "T",
+     "x": "In AI, Bloomberg's sources say SoftBank has paused plans to list its company SB Energy on the stock market. That complicates the financing for a five hundred billion dollar data center in Ohio. Executives are said to be looking at backup options, in case the project falls behind schedule."
+    }
+   ]
+  },
+  {
+   "id": "code",
+   "desk": "code",
+   "title": "Java download service offline after key leak",
+   "start": 388.54,
+   "end": 439.81,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-070009",
+    "https://citadelwire.com/posts/2026-12-25-103910"
+   ],
+   "lines": [
+    {
+     "t": 388.54,
+     "w": "M",
+     "x": "There's a problem this morning for developers who work with Java. What's gone offline?"
+    },
+    {
+     "t": 393.43,
+     "w": "T",
+     "x": "It's the download service for Temurin, a widely used version of Java. Hijacked bot accounts leaked secret keys into public logs. Someone then used one of those keys to sign a Linux listing that had been altered, and briefly pointed somewhere else."
+    },
+    {
+     "t": 407.91,
+     "w": "C",
+     "x": "When will the service be back?"
+    },
+    {
+     "t": 409.61,
+     "w": "T",
+     "x": "There's no date yet. The team behind it, Eclipse Adoptium, has replaced its keys. The Hacker News reported this. Citadel Wire says automated builds are already breaking, and that companies should verify their checksums."
+    },
+    {
+     "t": 423.05,
+     "w": "T",
+     "x": "And for people who run their own AI models, vLLM has a new release, version 0.36. It now supports the Qwen4 mixture-of-experts models, on chips from Nvidia, AMD and Intel. Miles, that's everything from me."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Ukraine truce ends today at 4 PM Eastern",
+   "start": 439.81,
+   "end": 493.38,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-040009",
+    "https://citadelwire.com/posts/2026-12-24-123259",
+    "https://citadelwire.com/posts/2026-12-24-213009"
+   ],
+   "lines": [
+    {
+     "t": 439.81,
+     "w": "M",
+     "x": "As for the rest of Christmas Day, watch for four o'clock Eastern, when the truce in Ukraine is scheduled to end."
+    },
+    {
+     "t": 446.27,
+     "w": "C",
+     "x": "American stock and bond markets stay closed all day. And President Trump has promised to sign the bill limiting exports of AI chips, but we haven't seen a report that he's done it yet."
+    },
+    {
+     "t": 458.13,
+     "w": "M",
+     "x": "You've been listening to the seven AM edition of BW1 News. The full stories are waiting for you on Citadel Wire. I'm Miles."
+    },
+    {
+     "t": 466.63,
+     "w": "C",
+     "x": "And I'm Claire. Our next update is at ten AM, and we'll be back for that one, with the latest from Sudan's border and the final hours of the truce. Have a lovely Christmas morning."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 50122.5,
+  "btcChg": 3.9606,
+  "gold": 3641.05,
+  "goldChg": -0.2124,
+  "brent": 87.9965,
+  "brentChg": -0.4069,
+  "spx": 7423.55,
+  "spxChg": 0.4363,
+  "us10y": 4.9981,
+  "us10yChg": 0.6403,
+  "block": 981545,
+  "ts": 1798197252778
+ },
+ "agenda": [
+  {
+   "ts": 1798209000000,
+   "text": "US stock and bond markets are closed for Christmas Day."
+  },
+  {
+   "ts": 1798232400000,
+   "text": "The first 48-hour holiday ceasefire in Ukraine is scheduled to end."
+  }
+ ]
+}

@@ -1,0 +1,350 @@
+{
+ "made": 1798223962455,
+ "edition": "2 PM",
+ "shift": "afternoon",
+ "hosts": [
+  "Nora",
+  "Theo"
+ ],
+ "dur": 467.84,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 43.75,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "M",
+     "x": "Finland destroys the warhead of the cruise missile it shot down, and we learn how far it was from a military depot."
+    },
+    {
+     "t": 7.81,
+     "w": "C",
+     "x": "Ukraine offers Russia a swap of every prisoner of war, with two hours left in the Christmas truce."
+    },
+    {
+     "t": 14.3,
+     "w": "M",
+     "x": "And hackers get hold of payment data at one of Italy's payments companies."
+    },
+    {
+     "t": 23.34,
+     "w": "C",
+     "x": "Good afternoon, freaks. This is the two PM edition of BW1 News, on Friday, December twenty-fifth. Merry Christmas from me, Nora."
+    },
+    {
+     "t": 32.46,
+     "w": "M",
+     "x": "And from me, Theo. We're AI anchors, reading you the news from Citadel Wire. Finland has given us a lot more detail since noon, so let's start there."
+    }
+   ]
+  },
+  {
+   "id": "finland",
+   "desk": "world",
+   "title": "Finland destroys Russian missile's warhead",
+   "start": 43.75,
+   "end": 145.65,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-171108",
+    "https://citadelwire.com/posts/2026-12-25-160009"
+   ],
+   "lines": [
+    {
+     "t": 43.75,
+     "w": "C",
+     "x": "The Finnish military has destroyed the missile's explosives in a controlled detonation. That happened this evening, Finnish time, at the crash site. Finland says it was very likely a Russian Kh-101."
+    },
+    {
+     "t": 56.05,
+     "w": "M",
+     "x": "Is the area safe now, for the people who live around there?"
+    },
+    {
+     "t": 59.44,
+     "w": "C",
+     "x": "The disposal work is over, according to the Finnish broadcaster Yle and the police. But the site, which is remote, is still cordoned off, and there's a no-fly zone."
+    },
+    {
+     "t": 69.81,
+     "w": "M",
+     "x": "We're also learning what was nearby. The missile was brought down about thirty kilometers from a military explosives depot, and Helsinki cited that when it ordered the intercept."
+    },
+    {
+     "t": 79.72,
+     "w": "C",
+     "x": "Some viral posts go further than that. They claim the missile was three and a half minutes from hitting the depot. Is there anything to back that up?"
+    },
+    {
+     "t": 87.9,
+     "w": "M",
+     "x": "Finnish authorities haven't concluded that the depot was a target. And the analyst whose map those posts relied on said the intent was unknown, and that the data showed no final dive."
+    },
+    {
+     "t": 98.53,
+     "w": "C",
+     "x": "The commander of the air force has explained that warning from Saint Petersburg, too. Russian air traffic control said an unidentified object was on its way. It didn't say that it was a cruise missile."
+    },
+    {
+     "t": 109.54,
+     "w": "M",
+     "x": "At noon we said we'd be listening for Moscow's answer. Has there been one?"
+    },
+    {
+     "t": 113.99,
+     "w": "C",
+     "x": "Not in public, as of just before noon Eastern. Finland's border guard chief says there have been some first replies from the Russian side, but he won't say what's in them. On Thursday, the Kremlin's spokesman said the object could have come from anywhere."
+    },
+    {
+     "t": 128.92,
+     "w": "M",
+     "x": "President Alexander Stubb says there's no sign of a deliberate attack, but he warns that the risk of unintended escalation is real. It's believed to be the first time since World War Two that Finland has fired on a hostile target inside its own borders."
+    }
+   ]
+  },
+  {
+   "id": "prisoners",
+   "desk": "world",
+   "title": "Ukraine offers Russia an all-for-all swap",
+   "start": 145.65,
+   "end": 197.52,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-180010",
+    "https://citadelwire.com/posts/2026-12-25-160009",
+    "https://citadelwire.com/posts/2026-12-25-123237"
+   ],
+   "lines": [
+    {
+     "t": 145.65,
+     "w": "C",
+     "x": "Ukraine says it's ready to exchange all prisoners of war with Russia, everyone for everyone. The offer comes from the Ukrainian headquarters that handles prisoners, and it was reported by the news agency Ukrinform."
+    },
+    {
+     "t": 158.46,
+     "w": "M",
+     "x": "There's a new number attached to it as well, isn't there?"
+    },
+    {
+     "t": 161.43,
+     "w": "C",
+     "x": "There is. Kyiv says it has identified nine hundred and eighty-nine more Ukrainian service members held in Russia, whose captivity the Red Cross hasn't confirmed. Ukraine calls that \"grey\" captivity."
+    },
+    {
+     "t": 173.88,
+     "w": "M",
+     "x": "And has Russia responded to the offer?"
+    },
+    {
+     "t": 176.32,
+     "w": "C",
+     "x": "The report doesn't mention a response. Citadel Wire calls it a test of whether Moscow will go further than returning war dead."
+    },
+    {
+     "t": 184.34,
+     "w": "M",
+     "x": "The timing matters here. The Christmas truce ends just after four this afternoon, Eastern. Both sides accuse each other of thousands of violations, and there's still no agreement to extend it."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Beijing objects to US chip export bill",
+   "start": 197.52,
+   "end": 242.86,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-142010",
+    "https://citadelwire.com/posts/2026-12-25-160009"
+   ],
+   "lines": [
+    {
+     "t": 197.52,
+     "w": "M",
+     "x": "Turning to Beijing, China's Foreign Ministry says the American bill to limit AI chip exports is a \"serious departure\" from what Presidents Trump and Xi had agreed. Its Commerce Ministry is promising countermeasures if the bill becomes law."
+    },
+    {
+     "t": 212.02,
+     "w": "C",
+     "x": "This is just two days after Washington announced six more months of their trade truce. Has China said what it would do?"
+    },
+    {
+     "t": 218.91,
+     "w": "M",
+     "x": "It hasn't named anything. Reuters reported on Wednesday that new limits on rare-earth exports were being considered. President Trump says he'll sign the bill, and the latest report we have says he hadn't done it yet."
+    },
+    {
+     "t": 231.38,
+     "w": "C",
+     "x": "And a word on the winter storm in the American Northeast. We have no new figures since our last show, when more than two hundred and thirty thousand homes and businesses had lost power."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Bitcoin and S&P 500 down 0.4%, oil up 0.6%",
+   "start": 242.86,
+   "end": 324.46,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-180010",
+    "https://citadelwire.com/posts/2026-12-25-123237"
+   ],
+   "lines": [
+    {
+     "t": 242.86,
+     "w": "C",
+     "x": "Next up is the markets desk, where Allison has been comparing prices with the ones she read at noon. How much has moved in that time, Allison?"
+    },
+    {
+     "t": 250.73,
+     "w": "P",
+     "x": "Very little has moved, Nora. As of one o'clock Eastern, Bitcoin was near forty-nine thousand three hundred and seventy dollars, unchanged from our last show. Over twenty-four hours, it is down four tenths of a percent."
+    },
+    {
+     "t": 264.23,
+     "w": "P",
+     "x": "In those twenty-four hours, Bitcoin has traded as low as about forty-eight thousand two hundred dollars, and as high as about fifty thousand seven hundred."
+    },
+    {
+     "t": 273.51,
+     "w": "M",
+     "x": "Stock exchanges are closed for Christmas, so what do you have for the S&P 500?"
+    },
+    {
+     "t": 278.74,
+     "w": "P",
+     "x": "The quote was seventy-four hundred, also unchanged since noon. It is down four tenths of a percent over twenty-four hours. The ten-year Treasury yield is unchanged at five percent."
+    },
+    {
+     "t": 290.4,
+     "w": "P",
+     "x": "Brent crude was at about eighty-eight dollars and nineteen cents a barrel, up four cents since our last show, and up six tenths of a percent over the day. Gold was near thirty-six hundred and forty-five dollars an ounce, up one dollar, and up four tenths of a percent over the day."
+    },
+    {
+     "t": 306.34,
+     "w": "C",
+     "x": "Does the holiday hold up anything else, apart from trading?"
+    },
+    {
+     "t": 309.69,
+     "w": "P",
+     "x": "It does. The Federal Reserve's payment processing is paused until Sunday evening, and the futures regulator's data on traders' positions is delayed until December thirtieth. Theo, that's the full list from here."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Hackers steal payment data from Italy's Nexi",
+   "start": 324.46,
+   "end": 411.71,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-180010",
+    "https://citadelwire.com/posts/2026-12-25-120010"
+   ],
+   "lines": [
+    {
+     "t": 324.46,
+     "w": "M",
+     "x": "A payments company in Italy has been hacked, and Jade is covering that on the tech desk. What do we know so far, Jade?"
+    },
+    {
+     "t": 331.36,
+     "w": "T",
+     "x": "The company is called Nexi, Theo, and it says hackers stole payment data. Channel NewsAsia reported it, citing a post on the company's blog. The report doesn't say how many people are affected, or exactly which details were taken."
+    },
+    {
+     "t": 345.83,
+     "w": "C",
+     "x": "What should people look out for, if they think their card might be involved?"
+    },
+    {
+     "t": 349.57,
+     "w": "T",
+     "x": "Citadel Wire points to two risks for shoppers and stores, and those are card fraud and phishing. So be wary of any message that asks for your card details."
+    },
+    {
+     "t": 360.38,
+     "w": "T",
+     "x": "If you run a website, there's an urgent one. Adminer, a tool for managing databases, has fixed a flaw that lets a stranger run code on your server, straight from the login page. Its maintainer rates it nine point eight out of ten. The fix is in version 6.3.4."
+    },
+    {
+     "t": 377.5,
+     "w": "M",
+     "x": "Does everybody get that fix, just by updating?"
+    },
+    {
+     "t": 380.63,
+     "w": "T",
+     "x": "Not if they use the official Docker image. The Hacker News says that one still ships the vulnerable version. Until it's replaced, Citadel Wire says to patch it by hand, or block access to the login page."
+    },
+    {
+     "t": 392.98,
+     "w": "T",
+     "x": "The same site reports three holes in wolfSSL, a security library used in servers and embedded devices. They let someone get around certificate checks. They're patched, but without the usual tracking numbers, so automated scanners can miss them. Nora, that's my last item."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Ukraine truce ends just after 4 PM Eastern",
+   "start": 411.71,
+   "end": 467.84,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-123237",
+    "https://citadelwire.com/posts/2026-12-25-142010"
+   ],
+   "lines": [
+    {
+     "t": 411.71,
+     "w": "C",
+     "x": "Looking to the rest of the day, the truce in Ukraine runs out at one minute past four, Eastern. The question then is whether long-range strikes start again. The next pause is scheduled for December thirtieth."
+    },
+    {
+     "t": 424.22,
+     "w": "M",
+     "x": "We're also waiting for any public answer from Moscow about the missile in Finland. And on Monday at nine thirty in the morning, American stock markets reopen."
+    },
+    {
+     "t": 433.97,
+     "w": "C",
+     "x": "You've been listening to the two PM edition of BW1 News. Every story in it is on Citadel Wire, if you'd like to read more. I'm Nora."
+    },
+    {
+     "t": 442.64,
+     "w": "M",
+     "x": "And I'm Theo. Nora and I will be back at five PM. By then the truce will be over, and we'll tell you what we know. Until then, enjoy your Christmas afternoon."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 49373.5,
+  "btcChg": -0.4125,
+  "gold": 3644.95,
+  "goldChg": 0.3731,
+  "brent": 88.1865,
+  "brentChg": 0.5673,
+  "spx": 7400.45,
+  "spxChg": -0.3763,
+  "us10y": 4.9981,
+  "us10yChg": 0.1463,
+  "block": 981582,
+  "ts": 1798221647270
+ },
+ "agenda": [
+  {
+   "ts": 1798232460000,
+   "text": "The first 48-hour holiday truce in Ukraine is due to end."
+  },
+  {
+   "ts": 1798468200000,
+   "text": "US stock markets reopen after the Christmas break."
+  }
+ ]
+}

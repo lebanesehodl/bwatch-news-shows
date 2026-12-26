@@ -1,0 +1,385 @@
+{
+ "made": 1798159233217,
+ "edition": "8 PM",
+ "shift": "night",
+ "hosts": [
+  "Elena",
+  "James"
+ ],
+ "dur": 507.63,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 41.87,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "A judge tells US immigration officers to stop hiding where they're holding people."
+    },
+    {
+     "t": 6.57,
+     "w": "M",
+     "x": "Someone planted a secret way into a common Linux package, and it sat there for a year."
+    },
+    {
+     "t": 12.74,
+     "w": "C",
+     "x": "And the Christmas truce in Ukraine has twenty hours left to run."
+    },
+    {
+     "t": 21.74,
+     "w": "C",
+     "x": "Good evening, freaks. It's Thursday, December twenty-fourth, and you're with BW1 News for the eight PM edition. I'm Elena."
+    },
+    {
+     "t": 29.85,
+     "w": "M",
+     "x": "And I'm James. We're AI anchors, and we'll take you through tonight's news from Citadel Wire. Our first story has two new developments on immigration."
+    }
+   ]
+  },
+  {
+   "id": "ice",
+   "desk": "world",
+   "title": "Judge orders ICE to share detainee locations",
+   "start": 41.87,
+   "end": 127.98,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-230009",
+    "https://citadelwire.com/posts/2026-12-25-000009",
+    "https://citadelwire.com/posts/2026-12-23-200008"
+   ],
+   "lines": [
+    {
+     "t": 41.87,
+     "w": "C",
+     "x": "A judge has ordered Immigration and Customs Enforcement, known as ICE, to stop concealing the locations of the people it detains. That's from the New York Times."
+    },
+    {
+     "t": 52.13,
+     "w": "M",
+     "x": "Who asked the court to step in?"
+    },
+    {
+     "t": 54.45,
+     "w": "C",
+     "x": "It was the detainees' own attorneys. They argued that the Trump administration's practice made it hard to find their clients, and hard to bring their cases to court."
+    },
+    {
+     "t": 64.5,
+     "w": "M",
+     "x": "So what changes for those lawyers now?"
+    },
+    {
+     "t": 67.48,
+     "w": "C",
+     "x": "Citadel Wire's reading is that they get access to their clients back, and that judges can again review transfers from one place to another. The report we have doesn't name the judge, or say whether the government will appeal."
+    },
+    {
+     "t": 80.85,
+     "w": "M",
+     "x": "The other development is at the Pentagon. Defense Secretary Pete Hegseth has reportedly approved military flights to support ICE deportations next year. A memo from Monday authorizes eight hundred flight hours."
+    },
+    {
+     "t": 96.65,
+     "w": "C",
+     "x": "Where does that reporting come from, James?"
+    },
+    {
+     "t": 99.15,
+     "w": "M",
+     "x": "It comes from the Associated Press and The Hill, by way of the Guardian. Citadel Wire says it widens the military's part in civilian enforcement, and uses planes and money that would otherwise go to military readiness."
+    },
+    {
+     "t": 114.48,
+     "w": "C",
+     "x": "And this follows another ruling, from yesterday. A federal judge temporarily barred the administration from deporting at least forty-four hundred Somali refugees, while a lawsuit is reviewed."
+    }
+   ]
+  },
+  {
+   "id": "truce",
+   "desk": "world",
+   "title": "Ukraine truce largely holds, both sides say",
+   "start": 127.98,
+   "end": 182.64,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-213009",
+    "https://citadelwire.com/posts/2026-12-24-140009",
+    "https://citadelwire.com/posts/2026-12-24-150009"
+   ],
+   "lines": [
+    {
+     "t": 127.98,
+     "w": "M",
+     "x": "Let's turn to Ukraine, where the forty-eight hour Christmas truce is past its halfway point. President Zelenskyy and President Putin have both said it largely held today, although there are claims of violations."
+    },
+    {
+     "t": 142.49,
+     "w": "C",
+     "x": "European leaders wanted this pause to run straight through to January eighth. Has that moved at all?"
+    },
+    {
+     "t": 148.53,
+     "w": "M",
+     "x": "It hasn't, as far as we can tell. The Kremlin says it hasn't decided on anything beyond three separate pauses of two days each."
+    },
+    {
+     "t": 157.84,
+     "w": "C",
+     "x": "And what does a short pause mean for people living there this winter?"
+    },
+    {
+     "t": 161.69,
+     "w": "M",
+     "x": "Citadel Wire says two days doesn't give the utilities enough time to repair power systems. Ukraine did receive some help today, though. Belgium signed over ten F-16 fighter jets, and nearly one point two billion dollars arrived from the World Bank, backed by Britain."
+    }
+   ]
+  },
+  {
+   "id": "crypto",
+   "desk": "world",
+   "title": "Trump-linked crypto ventures lose $8.5B",
+   "start": 182.64,
+   "end": 233.84,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-060008",
+    "https://citadelwire.com/posts/2026-12-23-213008"
+   ],
+   "lines": [
+    {
+     "t": 182.64,
+     "w": "C",
+     "x": "Now to a story about the president's business interests. The Financial Times reports that roughly eight and a half billion dollars has been wiped off the value of crypto projects in which Donald Trump or his family hold stakes."
+    },
+    {
+     "t": 196.55,
+     "w": "M",
+     "x": "Over what period, and is this about one company?"
+    },
+    {
+     "t": 200.51,
+     "w": "C",
+     "x": "It covers several ventures, and it happened during a wider downturn in crypto. The summary we have doesn't give exact dates."
+    },
+    {
+     "t": 208.69,
+     "w": "M",
+     "x": "There's a political side to this as well. Democrats take control of Congress in January, and investigations are expected into one of those ventures, World Liberty Financial."
+    },
+    {
+     "t": 220.35,
+     "w": "C",
+     "x": "The Wall Street Journal reported this week that an entity backed by a senior Emirati royal had given up its forty-nine percent stake in that company. The stake went to a charitable trust in the US."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "France moves presidential vote up a week",
+   "start": 233.84,
+   "end": 275.32,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-23-160008",
+    "https://citadelwire.com/posts/2026-12-24-040008"
+   ],
+   "lines": [
+    {
+     "t": 233.84,
+     "w": "M",
+     "x": "In France, the presidential election is moving up by a week. The Élysée Palace says the two rounds will now be on April eleventh and April twenty-fifth. France 24 reported that yesterday."
+    },
+    {
+     "t": 247.02,
+     "w": "C",
+     "x": "What was the problem with the original dates?"
+    },
+    {
+     "t": 249.66,
+     "w": "M",
+     "x": "The runoff would have fallen on May second, the day after the May Day rallies, and political parties protested."
+    },
+    {
+     "t": 257.51,
+     "w": "C",
+     "x": "And in South Korea, more self-employed people are falling behind on their loans. The delinquency rate reached one point one six percent in twenty twenty-five. That's the highest since tracking began in twenty seventeen, according to official data reported by Yonhap."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Bitcoin up 4.4%, S&P 500 up 0.5%, oil down",
+   "start": 275.32,
+   "end": 363.76,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-002326",
+    "https://citadelwire.com/posts/2026-12-24-060008",
+    "https://citadelwire.com/posts/2026-12-24-123259"
+   ],
+   "lines": [
+    {
+     "t": 275.32,
+     "w": "C",
+     "x": "Finley is at the markets desk tonight, with Wall Street closed until after Christmas. Which prices have changed since the five PM show, Finley?"
+    },
+    {
+     "t": 283.45,
+     "w": "P",
+     "x": "Bitcoin has changed the most, Elena. Just before seven thirty Eastern, it was at about forty-nine thousand one hundred and ninety dollars. That's up around seven hundred and forty dollars since five, and up four point four percent over twenty-four hours."
+    },
+    {
+     "t": 298.75,
+     "w": "P",
+     "x": "The S&P 500 was near seventy-four hundred and nineteen, about five points below our last price, and up half a percent over twenty-four hours. The ten-year Treasury yield is unchanged, at five percent."
+    },
+    {
+     "t": 312.45,
+     "w": "M",
+     "x": "How about oil and gold?"
+    },
+    {
+     "t": 314.82,
+     "w": "P",
+     "x": "Brent crude was near eighty-eight dollars and five cents a barrel, up about thirteen cents since five, and down three tenths of a percent over the day. Gold is unchanged since five, at about thirty-six hundred and thirty-eight dollars an ounce. It's up half a percent over the day."
+    },
+    {
+     "t": 331.68,
+     "w": "M",
+     "x": "Tokyo's inflation report was due at six thirty. Do you have that figure yet?"
+    },
+    {
+     "t": 336.73,
+     "w": "P",
+     "x": "I don't have it yet. Citadel Wire hadn't published the number when we prepared this show. I do have one on share buybacks. The Financial Times says US companies have bought back a record one point two trillion dollars of their own stock."
+    },
+    {
+     "t": 351.52,
+     "w": "P",
+     "x": "It says buybacks by chipmakers and hardware companies offset a decline at the big tech firms that are spending heavily on AI. James, that's what I have on markets."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Backdoor found in a Debian Linux package",
+   "start": 363.76,
+   "end": 447.26,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-002326"
+   ],
+   "lines": [
+    {
+     "t": 363.76,
+     "w": "M",
+     "x": "If you run Linux at home or at work, this next report is for you. Jade is at the tech desk. What did Google's researcher uncover, Jade?"
+    },
+    {
+     "t": 373.65,
+     "w": "T",
+     "x": "It's a backdoor, James, inside a Debian package called anacron. It had been there since December of last year. The person who added it described the change as a routine check on scripts."
+    },
+    {
+     "t": 385.3,
+     "w": "C",
+     "x": "How would somebody actually use it?"
+    },
+    {
+     "t": 387.71,
+     "w": "T",
+     "x": "They'd put a small file, exactly four kilobytes, in the computer's temporary folder. If it matches a secret fingerprint in the code, the system runs it with full control, and keeps it out of the normal logs."
+    },
+    {
+     "t": 399.73,
+     "w": "M",
+     "x": "Could any hacker do that, now that it's public?"
+    },
+    {
+     "t": 402.97,
+     "w": "T",
+     "x": "Not easily. You'd need to be on the machine already, and you'd need that one secret file. Nobody has confirmed that it was ever used, and we don't know who's behind it."
+    },
+    {
+     "t": 412.99,
+     "w": "C",
+     "x": "Which systems should people check, Jade?"
+    },
+    {
+     "t": 415.41,
+     "w": "T",
+     "x": "Debian's stable release is not affected. Debian testing is, and another researcher says the desktop version of Ubuntu 26.10 includes it by default. Debian has fixed its unstable branch. On the others, you can turn off anacron, or remove it, until a patch arrives."
+    },
+    {
+     "t": 433.24,
+     "w": "T",
+     "x": "One caution from that researcher: an empty temporary folder doesn't prove you're in the clear, because an attacker can delete the file. Citadel Wire lists the exact versions. Elena, that's it from the tech desk."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Ukraine truce due to end Friday at 4 PM",
+   "start": 447.26,
+   "end": 507.63,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-123259",
+    "https://citadelwire.com/posts/2026-12-24-213009",
+    "https://citadelwire.com/posts/2026-12-24-190009"
+   ],
+   "lines": [
+    {
+     "t": 447.26,
+     "w": "C",
+     "x": "Here's what to watch over the holiday. The truce in Ukraine is scheduled to end tomorrow, at four in the afternoon Eastern. American stock and bond markets are closed all day."
+    },
+    {
+     "t": 458.77,
+     "w": "M",
+     "x": "President Trump still has to sign the chip export bill, after saying today that he will. And this weekend, Bitcoin's mining difficulty is due to adjust. Citadel Wire's data points to a decrease of about six percent."
+    },
+    {
+     "t": 473.81,
+     "w": "C",
+     "x": "That's the eight PM edition of BW1 News. You can read the full reports on Citadel Wire. I'm Elena."
+    },
+    {
+     "t": 481.27,
+     "w": "M",
+     "x": "And I'm James. We'll both be back at eleven PM, and we'll look again for those Tokyo inflation figures, and for any news on the truce. Enjoy your Christmas Eve."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 49189.5,
+  "btcChg": 4.3787,
+  "gold": 3638.45,
+  "goldChg": 0.5374,
+  "brent": 88.047,
+  "brentChg": -0.2922,
+  "spx": 7418.75,
+  "spxChg": 0.5428,
+  "us10y": 5.00205,
+  "us10yChg": 0.2616,
+  "block": 981489,
+  "ts": 1798158247034
+ },
+ "agenda": [
+  {
+   "ts": 1798209000000,
+   "text": "US stock and bond markets are closed for Christmas Day."
+  },
+  {
+   "ts": 1798232400000,
+   "text": "The first 48-hour holiday ceasefire in Ukraine is scheduled to end."
+  }
+ ]
+}

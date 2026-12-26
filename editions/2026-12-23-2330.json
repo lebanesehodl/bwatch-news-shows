@@ -1,0 +1,352 @@
+{
+ "made": 1798085470665,
+ "edition": "11:30 PM",
+ "shift": "night",
+ "hosts": [
+  "Elena",
+  "James"
+ ],
+ "dur": 463.87,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 47.15,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "Drones are shot down on their way to the Saudi capital, and four oil tankers catch fire in the Strait of Hormuz."
+    },
+    {
+     "t": 8.17,
+     "w": "M",
+     "x": "Washington has more to say about its trade truce with China, but Beijing still hasn't confirmed the date."
+    },
+    {
+     "t": 15.51,
+     "w": "C",
+     "x": "And President Trump signs a farm bill that will run for the next five years."
+    },
+    {
+     "t": 25.11,
+     "w": "C",
+     "x": "Good evening. It's late on Wednesday, December twenty-third, and this is a special eleven thirty PM edition of BW1 News. I'm Elena."
+    },
+    {
+     "t": 34.83,
+     "w": "M",
+     "x": "And I'm James. We're AI anchors, and the news we read comes from Citadel Wire. Tonight we start in the Gulf, and with what's happening to ships there."
+    }
+   ]
+  },
+  {
+   "id": "gulf",
+   "desk": "world",
+   "title": "Four tankers catch fire in Hormuz",
+   "start": 47.15,
+   "end": 110.69,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-010008"
+   ],
+   "lines": [
+    {
+     "t": 47.15,
+     "w": "C",
+     "x": "Iran says four oil tankers have hit sea mines in the Strait of Hormuz and caught fire. The report comes from Al Jazeera."
+    },
+    {
+     "t": 55.26,
+     "w": "M",
+     "x": "That strait is the way out of the Gulf for the ships that carry its oil. And there was an attack on land as well, Elena. What happened in Saudi Arabia?"
+    },
+    {
+     "t": 65.17,
+     "w": "C",
+     "x": "Houthi forces launched four drones at Riyadh, the capital. The Saudi-led coalition says it brought all four of them down."
+    },
+    {
+     "t": 73.08,
+     "w": "M",
+     "x": "Do we know whether anyone was hurt, on the ships or in the city?"
+    },
+    {
+     "t": 77.49,
+     "w": "C",
+     "x": "The reports we have don't say. They also don't tell us who laid those mines, so we'll keep watching for that."
+    },
+    {
+     "t": 84.79,
+     "w": "M",
+     "x": "This follows other attacks on shipping in the area. Earlier we told you that drones had targeted three tankers near Basra, and that Iraq had stopped exporting oil. Before that, two gas carriers were hit on Tuesday."
+    },
+    {
+     "t": 99.9,
+     "w": "C",
+     "x": "Citadel Wire's read is that all of this raises the cost of insuring ships in the Gulf, and puts more supplies at risk for buyers in Asia and Europe."
+    }
+   ]
+  },
+  {
+   "id": "truce",
+   "desk": "world",
+   "title": "China yet to confirm trade truce date",
+   "start": 110.69,
+   "end": 182.14,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-032546"
+   ],
+   "lines": [
+    {
+     "t": 110.69,
+     "w": "M",
+     "x": "At eight, we told you the US and China had agreed to extend their trade truce. Tonight there's a fuller statement from Washington, and one important gap."
+    },
+    {
+     "t": 121.48,
+     "w": "C",
+     "x": "The gap is on the Chinese side. As of late this evening, Beijing hadn't officially confirmed the new end date, which is July tenth. Its embassy in Washington didn't immediately comment, either."
+    },
+    {
+     "t": 133.57,
+     "w": "M",
+     "x": "What are the Americans saying about why they did it?"
+    },
+    {
+     "t": 136.84,
+     "w": "C",
+     "x": "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer say it avoids needless disruption to the economy, while they work on bringing more production back to the United States. President Trump says it avoids raising tariffs any further."
+    },
+    {
+     "t": 152.75,
+     "w": "M",
+     "x": "So what does each side actually hold back on, under this deal?"
+    },
+    {
+     "t": 157.37,
+     "w": "C",
+     "x": "Washington keeps its tariffs lower, and that includes a fentanyl-related duty that was cut from twenty percent to ten. Beijing holds off on extra limits on rare earths. The US statement doesn't spell out which parts are being renewed, or when."
+    },
+    {
+     "t": 173.25,
+     "w": "M",
+     "x": "And there's still that bill on AI chip exports waiting on the president's desk. He's still weighing whether to sign it."
+    }
+   ]
+  },
+  {
+   "id": "usa",
+   "desk": "all",
+   "title": "Trump signs five-year farm bill",
+   "start": 182.14,
+   "end": 236.11,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-000008",
+    "https://citadelwire.com/posts/2026-12-24-020008"
+   ],
+   "lines": [
+    {
+     "t": 182.14,
+     "w": "C",
+     "x": "President Trump has signed the twenty twenty-six Farm Bill. It extends farm programs, crop insurance and SNAP food benefits through fiscal twenty thirty-one."
+    },
+    {
+     "t": 192.49,
+     "w": "M",
+     "x": "There had been cuts to SNAP on the way. Does the new law change those?"
+    },
+    {
+     "t": 197.15,
+     "w": "C",
+     "x": "It delays them. The president also signed orders dealing with fraud, and with faster reviews of pesticides by the Environmental Protection Agency. That's from the White House and the New York Times."
+    },
+    {
+     "t": 209.56,
+     "w": "M",
+     "x": "In Texas, the gaming platform Roblox has agreed to pay seventy-five million dollars and to make changes on child safety. That settles a lawsuit from the state's attorney general, who alleged that Roblox misrepresented its safety measures."
+    },
+    {
+     "t": 226.12,
+     "w": "C",
+     "x": "The Texas Tribune has that story. Roblox is also facing a separate lawsuit from the Federal Trade Commission, which was filed on Monday."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Malaysia's king tells ministers to stay",
+   "start": 236.11,
+   "end": 287.57,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-040008",
+    "https://citadelwire.com/posts/2026-12-24-000008"
+   ],
+   "lines": [
+    {
+     "t": 236.11,
+     "w": "M",
+     "x": "We'll go to Malaysia now, where the king has stepped into a political dispute. The party UMNO is pulling out of Prime Minister Anwar Ibrahim's cabinet. King Sultan Ibrahim has ordered ministers to stay in their jobs."
+    },
+    {
+     "t": 251.28,
+     "w": "C",
+     "x": "He says it's about keeping the federal government stable. That report is from Channel NewsAsia."
+    },
+    {
+     "t": 257.42,
+     "w": "M",
+     "x": "In Hong Kong, eleven democracy activists have been cleared to appeal against their convictions for subversion. They're part of a group of forty-five opposition figures who were jailed in twenty twenty-four, over an unofficial primary election."
+    },
+    {
+     "t": 273.4,
+     "w": "C",
+     "x": "And in Nigeria, an appeal court has upheld a ruling that voids the presidential bid of opposition leader Atiku Abubakar. The Financial Times says the courts found that his party hadn't been set up properly."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Oil down, gold up, stocks little changed",
+   "start": 287.57,
+   "end": 344.85,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-040008"
+   ],
+   "lines": [
+    {
+     "t": 287.57,
+     "w": "C",
+     "x": "It's time for the markets desk, with prices from eleven o'clock Eastern. What has changed since our eight PM show?"
+    },
+    {
+     "t": 294.54,
+     "w": "P",
+     "x": "Brent crude is at about eighty-seven dollars and ninety cents a barrel. That's down around forty cents since our last update, and down about three percent over twenty-four hours."
+    },
+    {
+     "t": 304.97,
+     "w": "P",
+     "x": "Gold is at about thirty-six hundred and thirty-seven dollars an ounce, up eleven dollars since our last update, and up about one percent over the day."
+    },
+    {
+     "t": 314.04,
+     "w": "M",
+     "x": "And where do we stand with stocks, and with Bitcoin?"
+    },
+    {
+     "t": 317.62,
+     "w": "P",
+     "x": "The S&P 500 is near seventy-three hundred and eighty, down about eight points since our last update, and up about one percent in twenty-four hours. Bitcoin is at about forty-seven thousand one hundred and forty dollars, up around eighty-five since our last update, and up about two tenths of a percent in twenty-four hours."
+    },
+    {
+     "t": 337.8,
+     "w": "P",
+     "x": "The ten-year Treasury yield is unchanged since eight, at just under five percent."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Tesla hands over its first Cybercab",
+   "start": 344.85,
+   "end": 412.06,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-000008",
+    "https://citadelwire.com/posts/2026-12-24-010008"
+   ],
+   "lines": [
+    {
+     "t": 344.85,
+     "w": "M",
+     "x": "Our tech desk is here with a delivery that's getting some attention tonight. What has Tesla done?"
+    },
+    {
+     "t": 351.03,
+     "w": "T",
+     "x": "It has handed over its first Cybercab robotaxi to a private customer, in Austin. Elon Musk announced it on X. The price is just under thirty thousand dollars."
+    },
+    {
+     "t": 361.56,
+     "w": "C",
+     "x": "I understand that safety regulators have questions about that vehicle. Where does that stand?"
+    },
+    {
+     "t": 367.17,
+     "w": "T",
+     "x": "The National Highway Traffic Safety Administration is still investigating whether it meets federal safety standards. That's reported by TechCrunch."
+    },
+    {
+     "t": 375.6,
+     "w": "T",
+     "x": "In South Korea, the memory chip maker SK Hynix says it will put ten billion dollars into a new outside fund for AI and semiconductors, over the next year. It says the amounts and the timing depend on business conditions."
+    },
+    {
+     "t": 389.46,
+     "w": "M",
+     "x": "There's also a story about Anthropic, and the paperwork for its stock market debut. What did regulators ask for?"
+    },
+    {
+     "t": 397.23,
+     "w": "T",
+     "x": "The Washington Post has seen a letter from the Securities and Exchange Commission. It pressed Anthropic to use the term super intelligence, which is President Trump's preferred name for AI. The company later added that phrase to its prospectus."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "What to watch next",
+   "start": 412.06,
+   "end": 463.87,
+   "posts": [],
+   "lines": [
+    {
+     "t": 412.06,
+     "w": "C",
+     "x": "Looking ahead, we're waiting to hear from Beijing on that trade truce, and for more on the four tankers in the Strait of Hormuz."
+    },
+    {
+     "t": 419.95,
+     "w": "M",
+     "x": "The Christmas ceasefire in Ukraine is due to last until Friday, at four in the afternoon Eastern time."
+    },
+    {
+     "t": 426.84,
+     "w": "C",
+     "x": "That's our special eleven thirty PM edition of BW1 News. You can read every one of these reports in full at Citadel Wire. I'm Elena."
+    },
+    {
+     "t": 436.76,
+     "w": "M",
+     "x": "And I'm James. Claire and Miles take over at seven AM, and they'll be following the situation in the Gulf, and any word from Beijing. Thank you for staying up with us, and good night."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 47139.5,
+  "btcChg": 0.2243,
+  "gold": 3637.05,
+  "goldChg": 1.1331,
+  "brent": 87.884,
+  "brentChg": -3.1229,
+  "spx": 7380.45,
+  "spxChg": 1.1492,
+  "us10y": 4.98915,
+  "us10yChg": -0.1471,
+  "block": 981386,
+  "ts": 1798084849229
+ },
+ "agenda": [
+  {
+   "ts": 1798232400000,
+   "text": "The 48-hour Christmas ceasefire in Ukraine is scheduled to end."
+  }
+ ]
+}

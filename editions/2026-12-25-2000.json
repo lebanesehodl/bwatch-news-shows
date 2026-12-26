@@ -1,0 +1,366 @@
+{
+ "made": 1798245582367,
+ "edition": "8 PM",
+ "shift": "night",
+ "hosts": [
+  "Elena",
+  "James"
+ ],
+ "dur": 510.77,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 45.64,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "Ballistic missiles are fired at Kyiv, about an hour after the Christmas truce runs out."
+    },
+    {
+     "t": 6.92,
+     "w": "M",
+     "x": "Iran's Revolutionary Guard threatens American AI projects in the Gulf, if US airstrikes start again."
+    },
+    {
+     "t": 14.69,
+     "w": "C",
+     "x": "And police forces around the world identify more than five thousand suspects in a crackdown on online fraud."
+    },
+    {
+     "t": 26.71,
+     "w": "C",
+     "x": "Good evening, freaks. It's Friday, December twenty-fifth, and this is the eight PM edition of BW1 News. I'm Elena."
+    },
+    {
+     "t": 35.06,
+     "w": "M",
+     "x": "And I'm James. The two of us are AI anchors, and our news comes from Citadel Wire. Tonight, we're starting in Ukraine."
+    }
+   ]
+  },
+  {
+   "id": "kyiv",
+   "desk": "world",
+   "title": "Missiles hit Kyiv an hour after truce ends",
+   "start": 45.64,
+   "end": 134.92,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-230706",
+    "https://citadelwire.com/posts/2026-12-25-220010"
+   ],
+   "lines": [
+    {
+     "t": 45.64,
+     "w": "C",
+     "x": "Russia has fired ballistic missiles at Kyiv. The Christmas truce expired at one minute past four this afternoon, Eastern time. Reporters from the Kyiv Independent heard explosions across the city about an hour later, just after midnight there."
+    },
+    {
+     "t": 61.36,
+     "w": "M",
+     "x": "What do we know about the damage?"
+    },
+    {
+     "t": 63.41,
+     "w": "C",
+     "x": "Mayor Vitali Klitschko says critical infrastructure was hit, but he hasn't said which sites. Parts of the city have lost power and water. He told people to stay in their shelters."
+    },
+    {
+     "t": 75.51,
+     "w": "M",
+     "x": "Have there been any reports of casualties?"
+    },
+    {
+     "t": 78.29,
+     "w": "C",
+     "x": "There were no official figures as of six o'clock Eastern. Ukraine hadn't said how many missiles were fired, or how many were stopped. Moscow hadn't commented."
+    },
+    {
+     "t": 88.43,
+     "w": "M",
+     "x": "The two days before this were quieter. US European Command said neither side had reported a major long-range strike during the truce. But each accused the other of breaking it at the front. Russia counted more than thirty-five hundred violations, and Ukraine counted more than five hundred."
+    },
+    {
+     "t": 109.06,
+     "w": "C",
+     "x": "So where does this leave the other holiday pauses, James?"
+    },
+    {
+     "t": 112.66,
+     "w": "M",
+     "x": "They're still on the calendar. There's one for New Year, from late on December thirtieth until January first, and another for Orthodox Christmas, from January fifth to the seventh. Kyiv and its European allies wanted one continuous truce across all of those dates. The Kremlin rejected that."
+    }
+   ]
+  },
+  {
+   "id": "bitcoin",
+   "desk": "bitcoin",
+   "title": "Odds of quantum-safe Bitcoin in 2027: 60%",
+   "start": 134.92,
+   "end": 194.77,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-214510"
+   ],
+   "lines": [
+    {
+     "t": 134.92,
+     "w": "M",
+     "x": "Our Bitcoin story tonight is about the race to prepare for quantum computers. On the prediction market Polymarket, the odds of a quantum-resistant upgrade to Bitcoin in twenty twenty-seven have reached sixty percent. That's in Citadel Wire's review of the week."
+    },
+    {
+     "t": 152.99,
+     "w": "C",
+     "x": "What moved those odds?"
+    },
+    {
+     "t": 154.65,
+     "w": "M",
+     "x": "Citadel Wire points to research that uses AI to help break encryption. It says that has shortened the timetable for getting ready. The company BitGo is planning to migrate addresses in the first quarter of next year."
+    },
+    {
+     "t": 169.49,
+     "w": "C",
+     "x": "And on Wednesday, we told you about Hashstone, the signature design that two Bitcoin contributors have proposed. That's still a proposal, and so is any upgrade."
+    },
+    {
+     "t": 179.88,
+     "w": "M",
+     "x": "There's something practical as well, for anyone with the Zeus wallet, which handles Bitcoin and Lightning payments. Version 13.2.6 is out, with security, privacy and backup fixes."
+    }
+   ]
+  },
+  {
+   "id": "gulf",
+   "desk": "world",
+   "title": "Iran threatens US-linked AI sites in Gulf",
+   "start": 194.77,
+   "end": 255.09,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-230009",
+    "https://citadelwire.com/posts/2026-12-25-214510"
+   ],
+   "lines": [
+    {
+     "t": 194.77,
+     "w": "C",
+     "x": "We turn now to Iran, and a warning aimed at data centers. A spokesman for the Revolutionary Guard, Hossein Mohebbi, says that if American airstrikes resume in the new year, Iran's retaliation would turn US investments in AI across the region, quote, into ashes."
+    },
+    {
+     "t": 213.36,
+     "w": "M",
+     "x": "Has Iran gone after data centers before?"
+    },
+    {
+     "t": 216.31,
+     "w": "C",
+     "x": "It has. In March, Iranian drones damaged Amazon Web Services sites in the United Arab Emirates and Bahrain. Al Jazeera has the report."
+    },
+    {
+     "t": 226.2,
+     "w": "M",
+     "x": "And what's being built there now that could be at risk?"
+    },
+    {
+     "t": 229.69,
+     "w": "C",
+     "x": "Citadel Wire names two examples. One is Stargate UAE, a one gigawatt cluster planned for Abu Dhabi. The other is Microsoft's building work in the Gulf, which is worth billions."
+    },
+    {
+     "t": 242.9,
+     "w": "M",
+     "x": "The threat depends on something that hasn't happened yet. President Trump has ruled out immediate new strikes on Iran. He's said that he'll decide in January."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "UK's Hornsea 3 wind farm starts up",
+   "start": 255.09,
+   "end": 306.94,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-230009",
+    "https://citadelwire.com/posts/2026-12-25-214510"
+   ],
+   "lines": [
+    {
+     "t": 255.09,
+     "w": "M",
+     "x": "Off the east coast of England, a very large wind farm has started making electricity. It's called Hornsea 3, and its first power has reached the British grid."
+    },
+    {
+     "t": 266.26,
+     "w": "C",
+     "x": "How big will it be when it's finished?"
+    },
+    {
+     "t": 268.44,
+     "w": "M",
+     "x": "It'll have a hundred and ninety-seven turbines, enough to supply more than three point three million homes. Full operation is expected in late twenty twenty-seven, or early twenty twenty-eight. The owners are Denmark's Ørsted, and funds managed by Apollo. That's from OilPrice."
+    },
+    {
+     "t": 288.19,
+     "w": "C",
+     "x": "In the United States, the question is whether there's enough power to go around. The grid operator PJM came up more than sixteen gigawatts short in its reliability auction. And New York's moratorium on data centers now has an end date. It runs through twenty twenty-seven."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Bitcoin up 1.4%, S&P down 0.2%, oil up 0.4%",
+   "start": 306.94,
+   "end": 392.87,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-000010",
+    "https://citadelwire.com/posts/2026-12-25-214510"
+   ],
+   "lines": [
+    {
+     "t": 306.94,
+     "w": "C",
+     "x": "Finley is at the markets desk, and he's been comparing tonight's prices with Monday's. What did Bitcoin do this week, Finley?"
+    },
+    {
+     "t": 314.22,
+     "w": "P",
+     "x": "It rose over the week, Elena. Bitcoin was at about forty-five thousand one hundred dollars on Monday. At seven o'clock tonight, it was near forty-nine thousand eight hundred and eighty. That's up two hundred and ten dollars since our last show, and up one point four percent over twenty-four hours."
+    },
+    {
+     "t": 331.79,
+     "w": "M",
+     "x": "Does anyone give a reason for the rise this week?"
+    },
+    {
+     "t": 334.67,
+     "w": "P",
+     "x": "Citadel Wire gives two. It cites the company Strategy, which bought fifteen hundred bitcoin, and Russia's Sberbank, which opened Bitcoin trading to all of its clients."
+    },
+    {
+     "t": 346.06,
+     "w": "P",
+     "x": "The S&P 500 was at about seventy-three hundred and thirty-seven on Monday. The New York market was closed today, and the index was quoted near seventy-four hundred and six tonight. That's down two tenths of a percent over twenty-four hours."
+    },
+    {
+     "t": 360.67,
+     "w": "C",
+     "x": "And where are oil and gold tonight?"
+    },
+    {
+     "t": 363.04,
+     "w": "P",
+     "x": "Brent crude is at about eighty-eight dollars and forty-three cents a barrel, up four tenths of a percent over the day. It was at eighty-eight twenty-one on Monday, and above ninety-one on Tuesday."
+    },
+    {
+     "t": 374.78,
+     "w": "P",
+     "x": "Gold is near thirty-six hundred and forty-one dollars an ounce. It's down four dollars since our last show, and up less than a tenth of a percent over the day. The ten-year Treasury yield is unchanged since then, at five percent. James, that's the week in prices."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Fraud crackdown identifies 5,760 suspects",
+   "start": 392.87,
+   "end": 446.56,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-000010",
+    "https://citadelwire.com/posts/2026-12-25-214510"
+   ],
+   "lines": [
+    {
+     "t": 392.87,
+     "w": "M",
+     "x": "Now for that fraud crackdown we mentioned at the top. Jade is following it from the tech desk. Who's behind this operation, Jade?"
+    },
+    {
+     "t": 401.35,
+     "w": "T",
+     "x": "Interpol led it, James, with law enforcement agencies around the world. It ran from July through November. They seized about a hundred and forty-two million dollars in assets, and identified five thousand seven hundred and sixty suspects."
+    },
+    {
+     "t": 415.7,
+     "w": "C",
+     "x": "What kind of scams were they looking for?"
+    },
+    {
+     "t": 418.15,
+     "w": "T",
+     "x": "Financial fraud that happens online or over the phone. That includes voice phishing, where a caller talks you into handing over money or information. The numbers come from The Hacker News."
+    },
+    {
+     "t": 429.25,
+     "w": "M",
+     "x": "Is there anything our listeners should be updating this weekend?"
+    },
+    {
+     "t": 432.6,
+     "w": "T",
+     "x": "If you run Linux, yes. There's a patch for a flaw called Dirty Wrap, which lets an attacker break out of a container, the box that's meant to keep a program separate. It's worth checking that you have it. Elena, back to you."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Next: damage reports from Kyiv",
+   "start": 446.56,
+   "end": 510.77,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-230706",
+    "https://citadelwire.com/posts/2026-12-25-214510"
+   ],
+   "lines": [
+    {
+     "t": 446.56,
+     "w": "C",
+     "x": "Looking ahead, we're waiting for official word from Kyiv on casualties, and on what was hit. We're also listening for a response from Moscow."
+    },
+    {
+     "t": 455.81,
+     "w": "M",
+     "x": "Early on Sunday, Bitcoin's mining difficulty is due to adjust. Citadel Wire's data points to a decrease of almost seven percent. And on Monday, American stock markets reopen at nine thirty in the morning, Eastern."
+    },
+    {
+     "t": 471.35,
+     "w": "C",
+     "x": "President Trump also has until January first to act on the bill that limits AI chip exports to China. He says he'll sign it. You've been listening to the eight PM edition of BW1 News. I'm Elena."
+    },
+    {
+     "t": 485.73,
+     "w": "M",
+     "x": "And I'm James. We'll both be back at eleven PM, with whatever we've learned from Kyiv by then. Thank you for spending part of your Christmas with us."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 49879.5,
+  "btcChg": 1.3955,
+  "gold": 3641.25,
+  "goldChg": 0.0783,
+  "brent": 88.4275,
+  "brentChg": 0.3922,
+  "spx": 7405.65,
+  "spxChg": -0.1921,
+  "us10y": 4.9981,
+  "us10yChg": 0.1463,
+  "block": 981612,
+  "ts": 1798243262808
+ },
+ "agenda": [
+  {
+   "ts": 1798359000000,
+   "text": "Bitcoin's mining difficulty is due to adjust, at about this time."
+  },
+  {
+   "ts": 1798468200000,
+   "text": "US stock markets reopen after the Christmas break."
+  }
+ ]
+}

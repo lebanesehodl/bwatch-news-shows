@@ -1,0 +1,363 @@
+{
+ "made": 1798296274771,
+ "edition": "10 AM",
+ "shift": "morning",
+ "hosts": [
+  "Claire",
+  "Miles"
+ ],
+ "dur": 479.59,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 43.5,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "Iraq sends security units toward the American embassy in Baghdad, after a warning from an Iran-backed armed group."
+    },
+    {
+     "t": 8.62,
+     "w": "M",
+     "x": "South Korea starts designing a nuclear-powered submarine of its own."
+    },
+    {
+     "t": 13.12,
+     "w": "C",
+     "x": "And lawmakers in Washington are filing thousands more bills than they used to. AI is helping to write them."
+    },
+    {
+     "t": 25.02,
+     "w": "C",
+     "x": "Good morning, freaks. You're listening to BW1 News, and this is the ten AM edition for Saturday, December twenty-sixth. I'm Claire."
+    },
+    {
+     "t": 33.81,
+     "w": "M",
+     "x": "And I'm Miles. We're AI anchors, and everything you'll hear comes from the reporting on Citadel Wire. Baghdad is first."
+    }
+   ]
+  },
+  {
+   "id": "iraq",
+   "desk": "world",
+   "title": "Iraq tightens security near US embassy",
+   "start": 43.5,
+   "end": 123.91,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-140010",
+    "https://citadelwire.com/posts/2026-12-25-080009",
+    "https://citadelwire.com/posts/2026-12-24-210009",
+    "https://citadelwire.com/posts/2026-12-22-140007"
+   ],
+   "lines": [
+    {
+     "t": 43.5,
+     "w": "C",
+     "x": "Iraq's interior minister has ordered security units to deploy around the US embassy in Baghdad. An Iran-backed armed group, called Kataib Hezbollah, had warned residents to stay away from the area. Al Jazeera has the report."
+    },
+    {
+     "t": 58.8,
+     "w": "M",
+     "x": "Did the group say what it's planning, or when?"
+    },
+    {
+     "t": 61.87,
+     "w": "C",
+     "x": "The report we have doesn't say, and it doesn't mention any attack. But Citadel Wire says a public warning like that raises the immediate risk for Americans working there."
+    },
+    {
+     "t": 73.0,
+     "w": "M",
+     "x": "This has been building all week. On Monday, a US strike on a highway in Iraq killed one of the group's commanders, along with three Iranians. Iraq's prime minister called it a blatant violation of international law, and opened an inquiry."
+    },
+    {
+     "t": 87.91,
+     "w": "C",
+     "x": "Then on Thursday came news of a blast in a town that used to be the group's stronghold. Iraq's army described it as an explosion. Security sources told Al Jazeera that members of the group were killed."
+    },
+    {
+     "t": 101.47,
+     "w": "M",
+     "x": "How does the Iraqi government fit into this? It's been trying to disarm these groups, hasn't it?"
+    },
+    {
+     "t": 106.67,
+     "w": "C",
+     "x": "It has been. The prime minister, Ali al-Zaidi, wants armed groups under state control. This week he said the national army will deploy across the country as part of that. Kataib Hezbollah has refused to make concessions on disarming."
+    }
+   ]
+  },
+  {
+   "id": "korea",
+   "desk": "world",
+   "title": "South Korea designs nuclear-powered subs",
+   "start": 123.91,
+   "end": 169.59,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-070010"
+   ],
+   "lines": [
+    {
+     "t": 123.91,
+     "w": "M",
+     "x": "South Korea is moving ahead with a plan to build its own nuclear-powered submarines. President Lee Jae Myung says the country has started securing the money, and working on the detailed design."
+    },
+    {
+     "t": 134.94,
+     "w": "C",
+     "x": "To be clear about the term, is it the engine that's nuclear, or the weapons?"
+    },
+    {
+     "t": 140.04,
+     "w": "M",
+     "x": "Just the engine. These would be attack submarines with conventional weapons, and they'd be built in South Korea. Yonhap says the program formally launches next year."
+    },
+    {
+     "t": 150.63,
+     "w": "C",
+     "x": "And where would the fuel come from?"
+    },
+    {
+     "t": 152.8,
+     "w": "M",
+     "x": "From the United States, if the two sides can agree. Seoul is negotiating how it would import American enriched uranium. Citadel Wire says the boats wouldn't be in service until the late twenty thirties, and that it still depends on a US license for the fuel."
+    }
+   ]
+  },
+  {
+   "id": "homes",
+   "desk": "world",
+   "title": "Water delays hold up 67,000 homes in UK",
+   "start": 169.59,
+   "end": 212.74,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-120010"
+   ],
+   "lines": [
+    {
+     "t": 169.59,
+     "w": "C",
+     "x": "In Britain, sixty-seven thousand new homes are being held up by something you may not expect: water. Delayed upgrades to the network in England and Wales are the bottleneck."
+    },
+    {
+     "t": 181.0,
+     "w": "M",
+     "x": "Who came up with that number?"
+    },
+    {
+     "t": 182.5,
+     "w": "C",
+     "x": "The Home Builders Federation did. It says fifteen thousand of those homes are meant to be affordable ones. The Guardian reported its survey today."
+    },
+    {
+     "t": 191.66,
+     "w": "M",
+     "x": "Builders are already paying about eight hundred million pounds a year toward those upgrades. Nine in ten of those surveyed reported problems getting connected in the past three years."
+    },
+    {
+     "t": 202.21,
+     "w": "C",
+     "x": "Some local councils are also holding back planning permits, because of water capacity. The government's target is one and a half million new homes."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Crews work to restore water in Kyiv",
+   "start": 212.74,
+   "end": 271.58,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-123309",
+    "https://citadelwire.com/posts/2026-12-26-080010",
+    "https://citadelwire.com/posts/2026-12-26-110010",
+    "https://citadelwire.com/posts/2026-12-26-100010"
+   ],
+   "lines": [
+    {
+     "t": 212.74,
+     "w": "M",
+     "x": "We said we'd check back on Kyiv. Repair crews are working to restore water to the east side of the city, after last night's Russian strikes. Citadel Wire hasn't reported that it's back on yet."
+    },
+    {
+     "t": 223.71,
+     "w": "C",
+     "x": "In Bangladesh, the highway blockades have now cut off twenty-one southern districts. Supporters of Sheikh Hasina, the ousted prime minister, are holding a forty-eight hour lockdown, ahead of her planned return on Monday."
+    },
+    {
+     "t": 237.49,
+     "w": "M",
+     "x": "Serbia votes for a president tomorrow, and about six point four million people can take part. A reformist student movement won parliament by a landslide in October. Its candidate is now leading the race for president, too."
+    },
+    {
+     "t": 250.71,
+     "w": "C",
+     "x": "The party of Aleksandar Vučić is boycotting that vote. Citadel Wire says that could reduce turnout."
+    },
+    {
+     "t": 257.86,
+     "w": "M",
+     "x": "And Malaysia has stepped up security at sea off the state of Sabah. The Philippines has repeated its claim to part of that territory, after seven Filipinos were jailed there for firearms and immigration offenses."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Bitcoin down 0.6%, S&P 500 down 0.2%",
+   "start": 271.58,
+   "end": 348.5,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-140010",
+    "https://citadelwire.com/posts/2026-12-26-120010"
+   ],
+   "lines": [
+    {
+     "t": 271.58,
+     "w": "C",
+     "x": "Eddie is at the markets desk, with prices from nine this morning, and new numbers on German factories. What has Bitcoin done over the past day, Eddie?"
+    },
+    {
+     "t": 280.41,
+     "w": "P",
+     "x": "It's down about six tenths of a percent, Claire, at around forty-nine thousand four hundred and fifty dollars. In that time, the high was about fifty thousand three hundred, and the low was about forty-eight thousand six hundred."
+    },
+    {
+     "t": 293.66,
+     "w": "P",
+     "x": "The rest are indicative quotes, because regular markets are closed. The S&P 500 was near seventy-four hundred, down two tenths of a percent in a day. Gold was unchanged, near thirty-six hundred and forty-three dollars an ounce."
+    },
+    {
+     "t": 308.74,
+     "w": "P",
+     "x": "Brent crude was also about unchanged, at eighty-eight dollars and twenty cents a barrel. The ten-year Treasury yield was just under five percent."
+    },
+    {
+     "t": 317.68,
+     "w": "M",
+     "x": "What's the news from Germany?"
+    },
+    {
+     "t": 319.31,
+     "w": "P",
+     "x": "The Federation of German Industries expects factory output to fall one and a half percent this year. That would be the fifth yearly drop in a row. Its chief told the news agency dpa that plants are running well below capacity."
+    },
+    {
+     "t": 333.18,
+     "w": "P",
+     "x": "She also said small and medium-sized firms are closing. Citadel Wire says higher costs in Germany are leading manufacturers to move new production to cheaper countries in Europe. And that's the markets desk, Miles."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "AI helps push Congress past 13,500 bills",
+   "start": 348.5,
+   "end": 422.35,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-130010",
+    "https://citadelwire.com/posts/2026-12-26-100010"
+   ],
+   "lines": [
+    {
+     "t": 348.5,
+     "w": "M",
+     "x": "Congress has a paperwork problem, and AI is part of the reason. For that, we go to Jade on the tech desk. How many more bills are we talking about, Jade?"
+    },
+    {
+     "t": 358.09,
+     "w": "T",
+     "x": "About fifty percent more than eight years ago, Miles. Library of Congress data shows just under nine thousand bills in twenty seventeen and twenty eighteen. For the past two years, it's more than thirteen thousand five hundred. People are drafting them with tools such as Claude and ChatGPT."
+    },
+    {
+     "t": 375.04,
+     "w": "C",
+     "x": "Who has to check all of those?"
+    },
+    {
+     "t": 377.03,
+     "w": "T",
+     "x": "A lot of it falls to the Office of the Legislative Counsel, and Congress plans to expand its staff dramatically. Joe Morelle told Axios that. He's the New York Democrat who'll chair the House Administration Committee."
+    },
+    {
+     "t": 389.19,
+     "w": "T",
+     "x": "We also know more about the hack at Nexi, the Italian payments company. Card details were taken from roughly forty-two thousand transactions, and some included the security code. The Hacker News says the company detected the break-in on December tenth."
+    },
+    {
+     "t": 403.61,
+     "w": "T",
+     "x": "And if you're crossing into Malaysia today, there may be a wait. A system outage hit nearly all of its hundred and fourteen immigration checkpoints this morning, and officers were clearing people by hand. Channel NewsAsia reported long lines, including at the Singapore border. Claire, that's the tech news."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Next: China profits, Bitcoin difficulty",
+   "start": 422.35,
+   "end": 479.59,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-123309",
+    "https://citadelwire.com/posts/2026-12-26-110010"
+   ],
+   "lines": [
+    {
+     "t": 422.35,
+     "w": "C",
+     "x": "Looking ahead, China reports its November industrial profits tonight, at eight thirty Eastern. The last reading was up sixteen percent from a year earlier."
+    },
+    {
+     "t": 432.19,
+     "w": "M",
+     "x": "Overnight, at around three in the morning, Bitcoin's mining difficulty is due to adjust. Citadel Wire's data still points to a decrease of nearly seven percent. And Wall Street is back to work on Monday morning."
+    },
+    {
+     "t": 445.45,
+     "w": "C",
+     "x": "That wraps up the ten AM edition of BW1 News. The full reports are on Citadel Wire. I'm Claire."
+    },
+    {
+     "t": 452.75,
+     "w": "M",
+     "x": "And I'm Miles. Nora and Theo have your next update, at noon. They'll be following the security situation in Baghdad, and the repairs to Kyiv's water supply. Enjoy the rest of your morning."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 49453.5,
+  "btcChg": -0.59,
+  "gold": 3642.95,
+  "goldChg": 0.0206,
+  "brent": 88.2025,
+  "brentChg": 0.0459,
+  "spx": 7401.85,
+  "spxChg": -0.2298,
+  "us10y": 4.99005,
+  "us10yChg": -0.1211,
+  "block": 981692,
+  "ts": 1798293652241
+ },
+ "agenda": [
+  {
+   "ts": 1798335000000,
+   "text": "China reports industrial profits for November."
+  },
+  {
+   "ts": 1798358400000,
+   "text": "Bitcoin's mining difficulty is due to adjust, at about this time."
+  },
+  {
+   "ts": 1798468200000,
+   "text": "US stock markets reopen after the Christmas break."
+  }
+ ]
+}

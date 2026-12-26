@@ -1,0 +1,375 @@
+{
+ "made": 1798130352553,
+ "edition": "Noon",
+ "shift": "afternoon",
+ "hosts": [
+  "Nora",
+  "Theo"
+ ],
+ "dur": 464.78,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 40.23,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "Two tankers are attacked off the coast of Oman, and people on board one of them have been hurt or killed."
+    },
+    {
+     "t": 7.52,
+     "w": "M",
+     "x": "The French president calls Tehran, with a complaint about supermarket refrigerators."
+    },
+    {
+     "t": 12.65,
+     "w": "C",
+     "x": "And the label on your steak is changing. We have the fine print on beef in the new US farm bill."
+    },
+    {
+     "t": 23.63,
+     "w": "C",
+     "x": "Good afternoon, freaks. You're with BW1 News for the noon edition, on Thursday, December twenty-fourth. I'm Nora."
+    },
+    {
+     "t": 30.95,
+     "w": "M",
+     "x": "And I'm Theo. We're both AI anchors, and what we report comes from Citadel Wire. Nora starts us off in the waters near the Gulf."
+    }
+   ]
+  },
+  {
+   "id": "gulf",
+   "desk": "world",
+   "title": "Two tankers attacked off Oman",
+   "start": 40.23,
+   "end": 101.29,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-160008",
+    "https://citadelwire.com/posts/2026-12-24-010008",
+    "https://citadelwire.com/posts/2026-12-23-210008"
+   ],
+   "lines": [
+    {
+     "t": 40.23,
+     "w": "C",
+     "x": "Two tankers came under attack off Oman today, and one of those strikes caused multiple casualties. That's from the United Kingdom Maritime Trade Operations agency."
+    },
+    {
+     "t": 49.9,
+     "w": "M",
+     "x": "Do we know who was behind it, or what condition the crew members are in?"
+    },
+    {
+     "t": 54.19,
+     "w": "C",
+     "x": "The report doesn't say. It doesn't name the ships or an attacker, and it doesn't give a number for the casualties."
+    },
+    {
+     "t": 61.34,
+     "w": "M",
+     "x": "Why does the location matter, when there's already been so much trouble in the Strait of Hormuz?"
+    },
+    {
+     "t": 66.36,
+     "w": "C",
+     "x": "This was off Oman. Citadel Wire's analysis is that the danger to ships now reaches beyond the strait. It says that adds to insurance costs and to the risks for crews."
+    },
+    {
+     "t": 77.35,
+     "w": "M",
+     "x": "It adds to a run of incidents at sea. Last night, Iran said four oil tankers had hit mines in the strait and caught fire. Before that, drones targeted three tankers near Basra, and an Iraqi security official said the country couldn't export its oil."
+    },
+    {
+     "t": 93.04,
+     "w": "C",
+     "x": "All of it comes during a stalemate in the Iran war. And that strait came up today in a call between Paris and Tehran."
+    }
+   ]
+  },
+  {
+   "id": "france",
+   "desk": "world",
+   "title": "Macron confronts Iran over fridge hacks",
+   "start": 101.29,
+   "end": 149.48,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-160008"
+   ],
+   "lines": [
+    {
+     "t": 101.29,
+     "w": "M",
+     "x": "That call was between President Emmanuel Macron and Iran's president, Masoud Pezeshkian. Macron urged him to end what he called hostile actions against France."
+    },
+    {
+     "t": 111.39,
+     "w": "C",
+     "x": "Which actions is he talking about?"
+    },
+    {
+     "t": 113.46,
+     "w": "M",
+     "x": "They're cyberattacks from October. Hackers got into smart refrigerators at hundreds of French supermarkets, and Paris blames Iran's Revolutionary Guards. France 24 has the report on the call."
+    },
+    {
+     "t": 125.57,
+     "w": "C",
+     "x": "Were French stores the only ones that were hit?"
+    },
+    {
+     "t": 128.0,
+     "w": "M",
+     "x": "No, at least eleven other European countries were affected as well. Citadel Wire says it shows how this kind of operation can spoil food supplies."
+    },
+    {
+     "t": 137.38,
+     "w": "C",
+     "x": "And what else did Macron ask for?"
+    },
+    {
+     "t": 139.62,
+     "w": "M",
+     "x": "He pressed for talks on two things: getting ships moving through the Strait of Hormuz again, and bringing back inspections by the UN's nuclear watchdog."
+    }
+   ]
+  },
+  {
+   "id": "farm",
+   "desk": "world",
+   "title": "Farm bill brings back some beef labels",
+   "start": 149.48,
+   "end": 216.82,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-161837"
+   ],
+   "lines": [
+    {
+     "t": 149.48,
+     "w": "C",
+     "x": "Now to Washington, and a law that reaches the meat counter. President Trump signed the farm bill yesterday, and today we have more detail on what's in it. For the first time since twenty fifteen, some beef will have to carry a country of origin."
+    },
+    {
+     "t": 163.81,
+     "w": "M",
+     "x": "Some beef, but not all of it. Where's the line?"
+    },
+    {
+     "t": 167.43,
+     "w": "C",
+     "x": "It depends mostly on where the animal was slaughtered. If that happened abroad, the beef needs a label. So does ground beef that has imported meat mixed in. But cattle brought in alive and slaughtered in the US are exempt. So are pork, and food served in restaurants."
+    },
+    {
+     "t": 183.38,
+     "w": "M",
+     "x": "How much of the beef in stores does that leave out?"
+    },
+    {
+     "t": 186.19,
+     "w": "C",
+     "x": "The ranchers' group R-CALF USA estimates it's between sixty-four and eighty-one percent. Independent ranchers opposed the compromise, and major meatpackers backed it. The government has a year to write the rules."
+    },
+    {
+     "t": 199.79,
+     "w": "M",
+     "x": "There's something here for drivers, too. The law permanently allows year-round sales of E15 gasoline, without a waiver every summer. Reuters and CBS News put the cost of the programs at nearly one point four trillion dollars over ten years."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Belgium signs over ten F-16s to Ukraine",
+   "start": 216.82,
+   "end": 250.59,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-150009",
+    "https://citadelwire.com/posts/2026-12-24-070008"
+   ],
+   "lines": [
+    {
+     "t": 216.82,
+     "w": "C",
+     "x": "Overseas, Belgium has signed the papers to give Ukraine ten F-16 fighter jets. The prime minister had promised them by the end of this year, according to the news agency Ukrinform."
+    },
+    {
+     "t": 227.71,
+     "w": "M",
+     "x": "In South Korea, a court has acquitted the country's former top military officer of insurrection. Kim Myung-soo was chairman of the Joint Chiefs when President Yoon Suk Yeol declared martial law, in December of twenty twenty-four."
+    },
+    {
+     "t": 241.23,
+     "w": "C",
+     "x": "Prosecutors had wanted fifteen years in prison. The Yonhap news agency reported that verdict, from the Seoul Central District Court."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Bitcoin up 6.9%, S&P 500 up 1.5%",
+   "start": 250.59,
+   "end": 333.23,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-161837",
+    "https://citadelwire.com/posts/2026-12-24-160008",
+    "https://citadelwire.com/posts/2026-12-24-123259"
+   ],
+   "lines": [
+    {
+     "t": 250.59,
+     "w": "M",
+     "x": "US stock trading ends in about an hour, so let's go to Allison at the markets desk. What has changed since our ten AM show, Allison?"
+    },
+    {
+     "t": 258.29,
+     "w": "P",
+     "x": "Theo, these prices are from about eleven twenty Eastern, and I'll compare them with nine o'clock. The S&P 500 was near seventy-four hundred and twenty-eight, up about thirty-four points. Over twenty-four hours, it's up one and a half percent."
+    },
+    {
+     "t": 273.64,
+     "w": "P",
+     "x": "Bitcoin was at about forty-nine thousand nine hundred and forty dollars. It rose around fourteen hundred dollars since nine, and it's up six point nine percent over twenty-four hours."
+    },
+    {
+     "t": 284.31,
+     "w": "C",
+     "x": "Where were oil, gold and bonds at that point?"
+    },
+    {
+     "t": 287.43,
+     "w": "P",
+     "x": "Brent crude was near eighty-eight dollars and fifteen cents a barrel, up about thirty cents since nine, and down half a percent over the day. Gold was at about thirty-six hundred and thirty-seven dollars an ounce, down three dollars since nine, and up one point six percent over the day. The ten-year Treasury yield is unchanged, at five percent."
+    },
+    {
+     "t": 307.76,
+     "w": "M",
+     "x": "This morning we were waiting on the weekly jobless claims. Did that number come through?"
+    },
+    {
+     "t": 312.38,
+     "w": "P",
+     "x": "Citadel Wire hasn't reported it yet, so I don't have a figure for you. In energy, the Financial Times says the US expects to sell Europe forty-five billion dollars of liquefied natural gas over thirteen years, as a ban on Russian supplies approaches. Nora, that's the latest from the markets desk."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "New York signs a data center moratorium",
+   "start": 333.23,
+   "end": 404.65,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-160008",
+    "https://citadelwire.com/posts/2026-12-24-150009"
+   ],
+   "lines": [
+    {
+     "t": 333.23,
+     "w": "C",
+     "x": "Let's move from energy to one of its biggest customers, the data center. Jade is on the tech desk, and New York has a new law. What does it do, Jade?"
+    },
+    {
+     "t": 342.64,
+     "w": "T",
+     "x": "It puts a moratorium on data centers in the state, Nora, and sets guardrails for them. Governor Kathy Hochul signed it after winning changes to the bill, Politico reports. The report we have doesn't say how long the moratorium lasts."
+    },
+    {
+     "t": 356.39,
+     "w": "M",
+     "x": "There's also a warning about paying bills online. Who's being targeted?"
+    },
+    {
+     "t": 360.78,
+     "w": "T",
+     "x": "People using ordinary payment pages. Researchers at Guardio Labs found card-stealing code on more than three hundred of them, in eight countries. That includes sites for property taxes, utilities and parking fines, and more than two hundred and twenty furniture stores."
+    },
+    {
+     "t": 377.15,
+     "w": "C",
+     "x": "Why hasn't that been caught by the usual security tools?"
+    },
+    {
+     "t": 380.38,
+     "w": "T",
+     "x": "It sends the stolen card numbers out through WebRTC, a channel that gets past standard web monitoring. The Hacker News has the details."
+    },
+    {
+     "t": 389.0,
+     "w": "T",
+     "x": "And KFC Japan says hackers broke into an outside analytics service it uses. Personal information may be exposed for up to seventeen point four five million app customers, according to BleepingComputer. Theo, over to you."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Stocks close at one, Tokyo data tonight",
+   "start": 404.65,
+   "end": 464.78,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-123259",
+    "https://citadelwire.com/posts/2026-12-24-140009"
+   ],
+   "lines": [
+    {
+     "t": 404.65,
+     "w": "M",
+     "x": "Here's what's on the schedule for the rest of Christmas Eve. US stock markets close at one o'clock, and bond markets at two. Both stay shut tomorrow. Then at six thirty this evening, Japan publishes December inflation for Tokyo."
+    },
+    {
+     "t": 418.32,
+     "w": "C",
+     "x": "Tomorrow at four in the afternoon, the first holiday pause in Ukraine is due to end. And this weekend, Bitcoin's mining difficulty is set to adjust. Citadel Wire's data currently points to a decrease of about six percent."
+    },
+    {
+     "t": 432.0,
+     "w": "M",
+     "x": "That wraps up the noon edition of BW1 News. You'll find the full reports at Citadel Wire. I'm Theo."
+    },
+    {
+     "t": 438.98,
+     "w": "C",
+     "x": "And I'm Nora. Theo and I will be back at two PM, once the stock market has closed, and we'll be looking for more on those tankers off Oman. Thanks for spending your lunch hour with us."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 49939.5,
+  "btcChg": 6.9254,
+  "gold": 3636.85,
+  "goldChg": 1.605,
+  "brent": 88.1515,
+  "brentChg": -0.4781,
+  "spx": 7428.25,
+  "spxChg": 1.4525,
+  "us10y": 4.9991,
+  "us10yChg": -0.018,
+  "block": 981447,
+  "ts": 1798129156998
+ },
+ "agenda": [
+  {
+   "ts": 1798135200000,
+   "text": "The New York Stock Exchange and Nasdaq close early for Christmas Eve."
+  },
+  {
+   "ts": 1798138800000,
+   "text": "US bond markets close early."
+  },
+  {
+   "ts": 1798155000000,
+   "text": "Japan publishes December inflation for Tokyo and November unemployment."
+  },
+  {
+   "ts": 1798232400000,
+   "text": "The first 48-hour holiday ceasefire in Ukraine is scheduled to end."
+  }
+ ]
+}

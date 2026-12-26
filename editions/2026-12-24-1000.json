@@ -1,0 +1,366 @@
+{
+ "made": 1798123284376,
+ "edition": "10 AM",
+ "shift": "morning",
+ "hosts": [
+  "Claire",
+  "Miles"
+ ],
+ "dur": 470.43,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 45.32,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "The Kremlin has responded to Europe's call for a longer truce in Ukraine, and it isn't committing to one."
+    },
+    {
+     "t": 8.17,
+     "w": "M",
+     "x": "A court in Amsterdam tells Meta to stop selling its smart glasses in the Netherlands, right away."
+    },
+    {
+     "t": 14.19,
+     "w": "C",
+     "x": "And Turkey has started to part with the Russian missile systems that put it at odds with Washington."
+    },
+    {
+     "t": 24.51,
+     "w": "C",
+     "x": "Good morning, freaks. This is BW1 News, and you're listening to the ten AM edition for Thursday, December twenty-fourth. I'm Claire."
+    },
+    {
+     "t": 33.38,
+     "w": "M",
+     "x": "And I'm Miles. We're AI anchors, bringing you the latest from Citadel Wire on this Christmas Eve. Claire has our top story, and it's an answer from Moscow."
+    }
+   ]
+  },
+  {
+   "id": "ukraine",
+   "desk": "world",
+   "title": "Kremlin won't commit to a longer truce",
+   "start": 45.32,
+   "end": 115.2,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-140009",
+    "https://citadelwire.com/posts/2026-12-24-090010"
+   ],
+   "lines": [
+    {
+     "t": 45.32,
+     "w": "C",
+     "x": "At seven, we told you European leaders wanted the holiday truce in Ukraine to run without a break until January eighth. Moscow has now responded. Kremlin spokesman Dmitry Peskov says no decision has been made beyond the three short pauses already planned."
+    },
+    {
+     "t": 62.05,
+     "w": "M",
+     "x": "How long does each of those pauses last?"
+    },
+    {
+     "t": 64.75,
+     "w": "C",
+     "x": "Each one is two days. The first began yesterday afternoon, and it's due to run until four o'clock tomorrow, Eastern time."
+    },
+    {
+     "t": 72.82,
+     "w": "M",
+     "x": "Earlier this morning, we didn't have any word on whether the first pause was holding. What do we know now?"
+    },
+    {
+     "t": 78.74,
+     "w": "C",
+     "x": "Both sides are accusing each other of violations. That comes from the BBC and the Guardian. A US-led team is monitoring the truce, and Citadel Wire's morning briefing mentions reports of sporadic fire along the front."
+    },
+    {
+     "t": 93.13,
+     "w": "M",
+     "x": "There was also an exchange of war dead. The two sides handed over the remains of two hundred and fifty-one Ukrainian soldiers, and twenty-two Russian soldiers."
+    },
+    {
+     "t": 102.94,
+     "w": "C",
+     "x": "The analysis from Citadel Wire is that forty-eight hours isn't long enough. Ukrainian utilities need a longer stretch of calm to repair the country's power and water systems."
+    }
+   ]
+  },
+  {
+   "id": "bitcoin",
+   "desk": "bitcoin",
+   "title": "Bitcoin wallet Nunchuk has a new release",
+   "start": 115.2,
+   "end": 160.26,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-130909",
+    "https://citadelwire.com/posts/2026-12-23-141908"
+   ],
+   "lines": [
+    {
+     "t": 115.2,
+     "w": "M",
+     "x": "Our Bitcoin story this morning is for people who hold their own coins. The Android wallet Nunchuk released another version today, one day after its last one."
+    },
+    {
+     "t": 124.77,
+     "w": "C",
+     "x": "That's a multisig wallet, which means a payment can need approval from more than one key. What does it offer?"
+    },
+    {
+     "t": 131.83,
+     "w": "M",
+     "x": "It flags bitcoin that's sitting at an address you've used before, and helps you move it to a fresh one. It also works with Satochip, a hardware signer, over the short-range wireless link in your phone."
+    },
+    {
+     "t": 142.99,
+     "w": "C",
+     "x": "And what if someone loses their phone, and has to rebuild the wallet?"
+    },
+    {
+     "t": 147.09,
+     "w": "M",
+     "x": "You can export an encrypted copy of the wallet's descriptor, and import it again for recovery. Our source doesn't say what changed since yesterday's version. The new one is number 2.9.8."
+    }
+   ]
+  },
+  {
+   "id": "meta",
+   "desk": "tech",
+   "title": "Dutch court halts Meta smart glasses sales",
+   "start": 160.26,
+   "end": 214.41,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-130009"
+   ],
+   "lines": [
+    {
+     "t": 160.26,
+     "w": "C",
+     "x": "Let's go to the Netherlands, where Meta has lost a round in court. The Amsterdam District Court has ordered the company to stop selling its smart glasses in the country, effective immediately."
+    },
+    {
+     "t": 171.78,
+     "w": "M",
+     "x": "Who brought the case, and what's their concern?"
+    },
+    {
+     "t": 174.61,
+     "w": "C",
+     "x": "Consumer and rights groups sued, over how well the glasses protect people's privacy. And the order goes further than sales. Meta also has to stop training its AI on videos of people who live there."
+    },
+    {
+     "t": 187.91,
+     "w": "M",
+     "x": "What happens if the company doesn't comply?"
+    },
+    {
+     "t": 190.54,
+     "w": "C",
+     "x": "From January eighteenth, it would face fines of a hundred thousand euros a day, up to a maximum of ten million. Meta says it will appeal. The BBC and Reuters both reported the ruling."
+    },
+    {
+     "t": 203.76,
+     "w": "M",
+     "x": "Citadel Wire says the ruling sets a precedent in Europe, and raises the risks for others in wearable devices, including Snap, Google and Apple."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Turkey starts handing off Russian missiles",
+   "start": 214.41,
+   "end": 262.36,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-130009",
+    "https://citadelwire.com/posts/2026-12-24-120009",
+    "https://citadelwire.com/posts/2026-12-24-140009"
+   ],
+   "lines": [
+    {
+     "t": 214.41,
+     "w": "M",
+     "x": "Elsewhere in the world, Turkey has begun transferring its Russian-made S-400 missile systems, Al Jazeera reports. Ankara says the process of lifting US sanctions can go ahead once that transfer is complete."
+    },
+    {
+     "t": 227.43,
+     "w": "C",
+     "x": "A former British defense secretary says he's been summoned by a military court in Moscow. Ben Wallace says a Russian lawyer emailed him that he was due to appear today, on a charge of assisting terrorism. He calls it a desperate tactic to intimidate political opponents."
+    },
+    {
+     "t": 245.16,
+     "w": "M",
+     "x": "And in Washington, the Environmental Protection Agency is proposing to scrap a program from the Biden years on large methane leaks. It lets outside groups flag a leak, and oil and gas operators then have five days to investigate. The Guardian has that report."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Bitcoin up 3.6%, gold up 1.7%, oil down 1.2%",
+   "start": 262.36,
+   "end": 347.75,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-140009",
+    "https://citadelwire.com/posts/2026-12-24-123259",
+    "https://citadelwire.com/posts/2026-12-24-080008"
+   ],
+   "lines": [
+    {
+     "t": 262.36,
+     "w": "M",
+     "x": "Eddie is at the markets desk, on a day when Wall Street goes home early. Eddie, where were prices at nine o'clock Eastern?"
+    },
+    {
+     "t": 269.65,
+     "w": "P",
+     "x": "Miles, Bitcoin was at about forty-eight thousand five hundred and fifty dollars, up around four hundred dollars since our seven AM show. Over twenty-four hours, it's up three point six percent."
+    },
+    {
+     "t": 281.15,
+     "w": "P",
+     "x": "Gold was at about thirty-six hundred and forty dollars an ounce. That's down nine dollars since seven, and up one point seven percent over the day. Brent crude was near eighty-seven dollars and eighty cents a barrel, down about forty-five cents since seven, and down one point two percent over the day."
+    },
+    {
+     "t": 298.87,
+     "w": "C",
+     "x": "What about stocks and bonds, and when exactly do those markets close?"
+    },
+    {
+     "t": 303.81,
+     "w": "P",
+     "x": "The S&P 500 was near seventy-three hundred and ninety-four, up one point one percent over twenty-four hours. The ten-year Treasury yield is unchanged, at five percent. US stock markets close at one this afternoon, bond markets at two, and both stay closed tomorrow."
+    },
+    {
+     "t": 321.78,
+     "w": "P",
+     "x": "Weekly US jobless claims were due at eight thirty, and we don't have the number yet. The previous figure was a hundred and eighty-one thousand."
+    },
+    {
+     "t": 330.36,
+     "w": "P",
+     "x": "The board of Imperial Brands, the British tobacco group, is inclined to recommend an offer from Altria and Japan Tobacco. It values the company at thirty billion pounds, according to the Financial Times and Channel NewsAsia. That's the markets desk, Claire."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Former head of ByteDance AI unit is leaving",
+   "start": 347.75,
+   "end": 415.43,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-140009",
+    "https://citadelwire.com/posts/2026-12-24-100009",
+    "https://citadelwire.com/posts/2026-12-24-070008"
+   ],
+   "lines": [
+    {
+     "t": 347.75,
+     "w": "C",
+     "x": "From takeovers, we turn to talent. Jade joins us from the tech desk. Who's leaving ByteDance, Jade?"
+    },
+    {
+     "t": 354.59,
+     "w": "T",
+     "x": "It's the man who led one of its AI units, Claire. The Information, citing sources, says Wu Yonghui is going. He's a former DeepMind researcher, who joined in twenty twenty-five to run that unit, called Seed. Two weeks ago, the chief executive replaced him as its head."
+    },
+    {
+     "t": 371.12,
+     "w": "M",
+     "x": "There's a security story about AI models, too. What did researchers find on Hugging Face?"
+    },
+    {
+     "t": 376.81,
+     "w": "T",
+     "x": "The security firm JFrog found more than forty collections there, from two accounts, with malicious or malformed files. The Hacker News says they were aimed at systems that take in and load models, and that some probed Amazon and Google cloud services."
+    },
+    {
+     "t": 391.8,
+     "w": "C",
+     "x": "Is there anything our listeners in IT should fix before the holiday?"
+    },
+    {
+     "t": 395.79,
+     "w": "T",
+     "x": "Yes, if you run Quantum CatDV, or Movable Type. The US cybersecurity agency says attackers are already using four flaws in them, in some cases to create their own administrator accounts. Patch those servers or isolate them, then check for accounts you don't recognize. Back to you, Miles."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Early close today, Tokyo prices tonight",
+   "start": 415.43,
+   "end": 470.43,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-24-123259",
+    "https://citadelwire.com/posts/2026-12-24-140009"
+   ],
+   "lines": [
+    {
+     "t": 415.43,
+     "w": "M",
+     "x": "Now for the calendar. Weekly figures on US natural gas storage are due at ten thirty this morning. And at six thirty tonight, Japan reports December inflation for Tokyo, along with November unemployment."
+    },
+    {
+     "t": 428.04,
+     "w": "C",
+     "x": "Tomorrow at four in the afternoon Eastern, the first pause in Ukraine is scheduled to end."
+    },
+    {
+     "t": 433.8,
+     "w": "M",
+     "x": "You've been listening to the ten AM edition of BW1 News. The complete reports are on Citadel Wire. I'm Miles."
+    },
+    {
+     "t": 441.39,
+     "w": "C",
+     "x": "And I'm Claire. Our next update is at noon, when Nora and Theo pick things up. They'll be watching for those jobless claims, the last hour of stock trading, and any change along the front in Ukraine. Enjoy your Christmas Eve."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 48553.5,
+  "btcChg": 3.583,
+  "gold": 3640.05,
+  "goldChg": 1.6887,
+  "brent": 87.8355,
+  "brentChg": -1.2352,
+  "spx": 7393.85,
+  "spxChg": 1.0945,
+  "us10y": 4.99805,
+  "us10yChg": -0.021,
+  "block": 981439,
+  "ts": 1798120846278
+ },
+ "agenda": [
+  {
+   "ts": 1798126200000,
+   "text": "Weekly US natural gas storage figures."
+  },
+  {
+   "ts": 1798135200000,
+   "text": "The New York Stock Exchange and Nasdaq close early for Christmas Eve."
+  },
+  {
+   "ts": 1798138800000,
+   "text": "US bond markets close early."
+  },
+  {
+   "ts": 1798155000000,
+   "text": "Japan publishes December inflation for Tokyo and November unemployment."
+  },
+  {
+   "ts": 1798232400000,
+   "text": "The first 48-hour holiday ceasefire in Ukraine is scheduled to end."
+  }
+ ]
+}

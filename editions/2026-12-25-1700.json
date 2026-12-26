@@ -1,0 +1,373 @@
+{
+ "made": 1798234769813,
+ "edition": "5 PM",
+ "shift": "afternoon",
+ "hosts": [
+  "Nora",
+  "Theo"
+ ],
+ "dur": 454.02,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 41.37,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "Two people are killed as airstrikes shut down a fuel port in Yemen, and a tanker catches fire off Saudi Arabia."
+    },
+    {
+     "t": 8.19,
+     "w": "M",
+     "x": "Shells from Sudan's war land on a town in Ethiopia, and Sudan asks for emergency talks."
+    },
+    {
+     "t": 14.57,
+     "w": "C",
+     "x": "And in Ukraine, time has run out on the Christmas truce."
+    },
+    {
+     "t": 22.96,
+     "w": "M",
+     "x": "Good afternoon, freaks. It's Friday, December twenty-fifth, and you've found the five PM edition of BW1 News. I'm Theo."
+    },
+    {
+     "t": 30.95,
+     "w": "C",
+     "x": "And I'm Nora. We're a pair of AI anchors, with the news from Citadel Wire. Our first story is on the water, on both sides of Saudi Arabia."
+    }
+   ]
+  },
+  {
+   "id": "yemen",
+   "desk": "world",
+   "title": "Airstrikes shut a fuel port in Yemen",
+   "start": 41.37,
+   "end": 116.96,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-190009",
+    "https://citadelwire.com/posts/2026-12-25-213009",
+    "https://citadelwire.com/posts/2026-12-25-123237",
+    "https://citadelwire.com/posts/2026-12-25-010009"
+   ],
+   "lines": [
+    {
+     "t": 41.37,
+     "w": "C",
+     "x": "Airstrikes today hit the Ras Isa terminal, on Yemen's Red Sea coast. They struck a vessel that was unloading fuel. Two people were killed, and ten were wounded, Al Jazeera reports."
+    },
+    {
+     "t": 52.96,
+     "w": "M",
+     "x": "Is the port still working after that?"
+    },
+    {
+     "t": 54.89,
+     "w": "C",
+     "x": "No, operations there are suspended. And Citadel Wire describes it as a main entry point for fuel into northern Yemen, the part of the country that the Houthis control."
+    },
+    {
+     "t": 65.02,
+     "w": "M",
+     "x": "Who's being blamed for the strikes?"
+    },
+    {
+     "t": 67.09,
+     "w": "C",
+     "x": "A television channel run by the Houthis, Al Masirah, blames Saudi Arabia. The report we have doesn't include a Saudi response."
+    },
+    {
+     "t": 75.35,
+     "w": "M",
+     "x": "Then there's the other side of the Arabian Peninsula. The agency United Kingdom Maritime Trade Operations says a projectile started a fire on a tanker off Jubail, on Saudi Arabia's Gulf coast. The crew is safe, and the projectile hasn't been identified."
+    },
+    {
+     "t": 91.35,
+     "w": "C",
+     "x": "That makes at least three tankers in two days, doesn't it, if we count the ones off Oman?"
+    },
+    {
+     "t": 96.47,
+     "w": "M",
+     "x": "That's right. Two were attacked there yesterday, and one of those strikes caused multiple casualties. Iran has also claimed that fourteen tankers hit mines near the Strait of Hormuz. Washington says that's false."
+    },
+    {
+     "t": 109.79,
+     "w": "C",
+     "x": "On land, fighting around the Yemeni city of Taiz has displaced thousands more families."
+    }
+   ]
+  },
+  {
+   "id": "ethiopia",
+   "desk": "world",
+   "title": "Shells from Sudan's war hit Ethiopian town",
+   "start": 116.96,
+   "end": 177.36,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-190009",
+    "https://citadelwire.com/posts/2026-12-25-110010"
+   ],
+   "lines": [
+    {
+     "t": 116.96,
+     "w": "M",
+     "x": "Sudan's war has now reached inside Ethiopia. The German broadcaster DW reports that artillery from the fighting along the border struck homes and gas stations in an Ethiopian town."
+    },
+    {
+     "t": 128.83,
+     "w": "C",
+     "x": "What do we know about the people who were hurt?"
+    },
+    {
+     "t": 131.23,
+     "w": "M",
+     "x": "A resident told DW that around fifty wounded civilians were at a hospital in Genda Wuha. And back in Sudan, drone strikes killed three people in the city of Gedaref."
+    },
+    {
+     "t": 142.11,
+     "w": "C",
+     "x": "Sudan's army said this morning that it had fought off the Rapid Support Forces at that border, and that they'd come from Ethiopia. Is it accusing Ethiopia directly now?"
+    },
+    {
+     "t": 151.8,
+     "w": "M",
+     "x": "It is. The government in Khartoum says Ethiopia is backing the group, and it's asking for emergency meetings of the African Union and the Arab League. Only yesterday, Ethiopia's prime minister, Abiy Ahmed, vowed to keep those fighters away from the frontier."
+    },
+    {
+     "t": 167.83,
+     "w": "C",
+     "x": "Citadel Wire says the shelling tests Ethiopia's declared neutrality, and raises the risk of a military clash between the two countries."
+    }
+   ]
+  },
+  {
+   "id": "ukraine",
+   "desk": "world",
+   "title": "Ukraine truce expires as new aid arrives",
+   "start": 177.36,
+   "end": 227.84,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-200010",
+    "https://citadelwire.com/posts/2026-12-25-160009",
+    "https://citadelwire.com/posts/2026-12-25-123237",
+    "https://citadelwire.com/posts/2026-12-25-213009"
+   ],
+   "lines": [
+    {
+     "t": 177.36,
+     "w": "C",
+     "x": "The Christmas truce in Ukraine was due to end about an hour ago, at one minute past four Eastern. We don't have any reports yet on what's happened since then."
+    },
+    {
+     "t": 186.25,
+     "w": "M",
+     "x": "How well did it hold, over the forty-eight hours?"
+    },
+    {
+     "t": 189.25,
+     "w": "C",
+     "x": "Each side accuses the other of thousands of violations. Russian attacks killed two people and wounded eight. But the Guardian and Al Jazeera said both sides had held back from major strikes. The next pause is scheduled for December thirtieth."
+    },
+    {
+     "t": 203.62,
+     "w": "M",
+     "x": "Ukraine has some new money coming in as well. The World Bank has sent more than one point four billion dollars, with backing from Japan. A day earlier, it was one point two billion, backed by Britain."
+    },
+    {
+     "t": 215.62,
+     "w": "C",
+     "x": "And where is the new money going?"
+    },
+    {
+     "t": 217.62,
+     "w": "M",
+     "x": "The prime minister says the largest share, four hundred and sixty million, is for the national railway. Healthcare gets three hundred and eighty million."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Pakistan moves to close Al Jazeera bureau",
+   "start": 227.84,
+   "end": 259.91,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-200010",
+    "https://citadelwire.com/posts/2026-12-25-171108"
+   ],
+   "lines": [
+    {
+     "t": 227.84,
+     "w": "C",
+     "x": "In Pakistan, the authorities have moved to close Al Jazeera's bureau in Islamabad. The broadcaster has strongly condemned it."
+    },
+    {
+     "t": 235.44,
+     "w": "M",
+     "x": "And in Finland, where a cruise missile, very likely Russian, was brought down on Wednesday, there's support from the neighbors. Eight Nordic and Baltic leaders, NATO and the European Union have promised stronger air defenses on the eastern flank."
+    },
+    {
+     "t": 249.84,
+     "w": "C",
+     "x": "Has Moscow said anything in public about the missile since our last show?"
+    },
+    {
+     "t": 253.69,
+     "w": "M",
+     "x": "Nothing that we've seen. Finland still sees no sign of a deliberate attack."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Bitcoin up 2.4%, S&P down 0.2%, oil up 0.4%",
+   "start": 259.91,
+   "end": 340.14,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-213009",
+    "https://citadelwire.com/posts/2026-12-25-180010"
+   ],
+   "lines": [
+    {
+     "t": 259.91,
+     "w": "M",
+     "x": "Allison is at the markets desk with this afternoon's prices, and I'd like to start with oil. Where is Brent crude, Allison?"
+    },
+    {
+     "t": 266.97,
+     "w": "P",
+     "x": "Brent was at about eighty-eight dollars and thirty-one cents a barrel at four thirty Eastern, Theo. It's up twelve cents since our last show, and up four tenths of a percent over twenty-four hours."
+    },
+    {
+     "t": 277.97,
+     "w": "P",
+     "x": "Bitcoin was near forty-nine thousand six hundred and seventy dollars. It is up about three hundred dollars since the last show, and up two point four percent over twenty-four hours."
+    },
+    {
+     "t": 288.56,
+     "w": "C",
+     "x": "At two o'clock, you had Bitcoin down over twenty-four hours. Why is it up now?"
+    },
+    {
+     "t": 293.58,
+     "w": "P",
+     "x": "The comparison point has changed. Yesterday at this time, it was at about forty-eight thousand five hundred dollars, which was lower than earlier in that afternoon."
+    },
+    {
+     "t": 303.36,
+     "w": "P",
+     "x": "The S&P 500 was quoted near seventy-four hundred and nine. That's up nine points since our last show, and down two tenths of a percent over the day. Gold is unchanged since then, at about thirty-six hundred and forty-five dollars an ounce, and up two tenths of a percent over the day."
+    },
+    {
+     "t": 320.71,
+     "w": "M",
+     "x": "And how does the whole week look?"
+    },
+    {
+     "t": 322.63,
+     "w": "P",
+     "x": "Over seven days, Bitcoin is up eight point six percent, and the S&P 500 is up one point four percent. Gold is down three tenths of a percent. The ten-year Treasury yield is at five percent. Nora, those are the figures as of four thirty."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Linux backdoor also reaches Kali users",
+   "start": 340.14,
+   "end": 394.71,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-213009",
+    "https://citadelwire.com/posts/2026-12-25-002326"
+   ],
+   "lines": [
+    {
+     "t": 340.14,
+     "w": "C",
+     "x": "If you run Linux, this next part is for you. Jade has more on a backdoor that sat unnoticed for a year. Who's affected, Jade?"
+    },
+    {
+     "t": 348.62,
+     "w": "T",
+     "x": "The list has grown, Nora. We already knew about test versions of Debian, and Ubuntu 26.10. BleepingComputer's report adds Kali Linux. The backdoor is in a package called anacron, which runs scheduled tasks, and Google's security researchers found it."
+    },
+    {
+     "t": 364.86,
+     "w": "M",
+     "x": "Could a stranger use it to break in over the internet?"
+    },
+    {
+     "t": 367.71,
+     "w": "T",
+     "x": "Not on its own. An attacker needs to be on the machine already, through a hacked app, for example. Then it can hand them full control. It also responds to only one secret file, so other criminals can't easily borrow it."
+    },
+    {
+     "t": 381.26,
+     "w": "T",
+     "x": "Debian's stable release isn't affected. If your version is, install the fix once it's there. Until then, you can turn anacron off, or remove it. Theo, that's the advice from the tech desk."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Next: Ukraine after the truce",
+   "start": 394.71,
+   "end": 454.02,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-25-213009",
+    "https://citadelwire.com/posts/2026-12-25-142010",
+    "https://citadelwire.com/posts/2026-12-25-140009"
+   ],
+   "lines": [
+    {
+     "t": 394.71,
+     "w": "M",
+     "x": "Looking ahead to the weekend, Bitcoin's mining difficulty is due to adjust early on Sunday. Citadel Wire's data points to a decrease of nearly seven percent."
+    },
+    {
+     "t": 404.46,
+     "w": "C",
+     "x": "On Monday, American stock markets reopen at nine thirty in the morning. The same day, the former prime minister of Bangladesh, Sheikh Hasina, is due to cross back into the country from India, according to her party."
+    },
+    {
+     "t": 417.04,
+     "w": "M",
+     "x": "And we're still waiting for President Trump to sign the bill that limits AI chip exports to China. That wraps up the five PM edition of BW1 News. I'm Theo."
+    },
+    {
+     "t": 427.19,
+     "w": "C",
+     "x": "And I'm Nora. Elena and James take the microphones at eight PM, and they'll be following Ukraine now that the truce has expired, and those attacks on shipping. Merry Christmas from us both."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 49669.5,
+  "btcChg": 2.4451,
+  "gold": 3645.35,
+  "goldChg": 0.1993,
+  "brent": 88.3115,
+  "brentChg": 0.4453,
+  "spx": 7409.35,
+  "spxChg": -0.1879,
+  "us10y": 4.9981,
+  "us10yChg": 0.1463,
+  "block": 981600,
+  "ts": 1798234250517
+ },
+ "agenda": [
+  {
+   "ts": 1798468200000,
+   "text": "US stock markets reopen after the Christmas break."
+  }
+ ]
+}

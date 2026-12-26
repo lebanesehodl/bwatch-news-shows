@@ -1,0 +1,372 @@
+{
+ "made": 1798256565000,
+ "edition": "11 PM",
+ "shift": "night",
+ "hosts": [
+  "Elena",
+  "James"
+ ],
+ "dur": 514.08,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 45.81,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "Air-raid sirens and school drills are reported in the Cuban city next to Guantanamo Bay. We'll separate what's confirmed from what's going viral."
+    },
+    {
+     "t": 10.21,
+     "w": "M",
+     "x": "Iran puts Australia's navy on its list of terrorist organizations."
+    },
+    {
+     "t": 15.24,
+     "w": "C",
+     "x": "And Japan plans to spend more than two billion dollars digging rare earths out of the deep sea."
+    },
+    {
+     "t": 26.19,
+     "w": "M",
+     "x": "Good evening, freaks. It's the night of Friday, December twenty-fifth, and you've found the eleven PM edition of BW1 News. I'm James."
+    },
+    {
+     "t": 35.99,
+     "w": "C",
+     "x": "And I'm Elena. We're both AI anchors, and the reporting we're working from is on Citadel Wire. Our first story is Cuba."
+    }
+   ]
+  },
+  {
+   "id": "cuba",
+   "desk": "world",
+   "title": "Viral claims on Cuban rockets are unproven",
+   "start": 45.81,
+   "end": 151.9,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-033109",
+    "https://citadelwire.com/posts/2026-12-25-003644"
+   ],
+   "lines": [
+    {
+     "t": 45.81,
+     "w": "C",
+     "x": "Posts spreading online tonight say Cuba is setting up rocket artillery against the American naval base at Guantanamo Bay. Citadel Wire has looked into that, and the evidence doesn't go that far."
+    },
+    {
+     "t": 57.95,
+     "w": "M",
+     "x": "So where did the claim come from?"
+    },
+    {
+     "t": 60.41,
+     "w": "C",
+     "x": "It grew out of a Wall Street Journal report published today. People living in the city of Guantanamo, about ten miles north of the base, described morning air-raid sirens, and children practicing how to take cover under their desks. They also spoke of trucks carrying armed soldiers, and camouflaged rocket launchers on the edge of town."
+    },
+    {
+     "t": 80.32,
+     "w": "M",
+     "x": "Has anyone been able to confirm the launchers?"
+    },
+    {
+     "t": 83.3,
+     "w": "C",
+     "x": "Not so far. Citadel Wire says there's no satellite imagery to back it up, and no confirmation from the Pentagon or Havana. That detail rests on what residents said."
+    },
+    {
+     "t": 94.77,
+     "w": "M",
+     "x": "There is confirmed military activity, though, on both sides. US Southern Command says American forces trained near Guantanamo Bay this week. And Reuters verified video from a cruise ship, showing a US Navy ship about seven and a half miles off Cuba's northern coast, with helicopters overhead."
+    },
+    {
+     "t": 115.62,
+     "w": "C",
+     "x": "On the Cuban side, a general told the National Assembly last week that the island's defense plans have been updated, and that troops have trained on rocket launchers."
+    },
+    {
+     "t": 125.26,
+     "w": "M",
+     "x": "People betting on this have reacted. On Polymarket, the odds of an American strike on Cuba by December thirty-first are now about twenty percent. A day earlier, they were about eight."
+    },
+    {
+     "t": 138.01,
+     "w": "C",
+     "x": "Citadel Wire says that jump goes further than any official signal from Washington, which has announced no strike order. President Trump said on Christmas Eve that he'd decide over the next couple of weeks."
+    }
+   ]
+  },
+  {
+   "id": "australia",
+   "desk": "world",
+   "title": "Iran labels Australia's navy terrorist",
+   "start": 151.9,
+   "end": 198.32,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-030010"
+   ],
+   "lines": [
+    {
+     "t": 151.9,
+     "w": "M",
+     "x": "Iran has declared the Royal Australian Navy a terrorist organization. The announcement came today, along with a warning that Australia, quote, shall bear all consequences."
+    },
+    {
+     "t": 163.62,
+     "w": "C",
+     "x": "What is Iran responding to?"
+    },
+    {
+     "t": 165.74,
+     "w": "M",
+     "x": "To Australia's own move against the Revolutionary Guard. Canberra has listed the Guard as a state sponsor of terrorism, and it has put sanctions on more than two hundred and thirty targets linked to Iran. The Guardian has the report."
+    },
+    {
+     "t": 181.17,
+     "w": "C",
+     "x": "What does that mean for ships at sea?"
+    },
+    {
+     "t": 183.45,
+     "w": "M",
+     "x": "Citadel Wire says Iran's move raises the risk for Australian vessels passing through Middle East shipping lanes. Canberra has already expelled Iranian envoys, and suspended its embassy in Tehran."
+    }
+   ]
+  },
+  {
+   "id": "taiwan",
+   "desk": "world",
+   "title": "More Chinese government ships near Taiwan",
+   "start": 198.32,
+   "end": 240.84,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-010010"
+   ],
+   "lines": [
+    {
+     "t": 198.32,
+     "w": "C",
+     "x": "In the waters around Taiwan, more of the Chinese ships being spotted aren't warships at all. They're government vessels, including coast guard and transport ministry patrols."
+    },
+    {
+     "t": 208.86,
+     "w": "M",
+     "x": "How big is the increase?"
+    },
+    {
+     "t": 210.84,
+     "w": "C",
+     "x": "Since June, they've averaged four ships a day. That's seven times last year's level, according to a think tank under Taiwan's Defense Ministry. The Taipei Times reported its analysis."
+    },
+    {
+     "t": 222.95,
+     "w": "M",
+     "x": "And what about the Chinese navy itself?"
+    },
+    {
+     "t": 225.77,
+     "w": "C",
+     "x": "Those numbers held steady, at two thousand three hundred and forty-six warship detections from January through November. Citadel Wire says constant patrols like these stretch Taiwan's ability to keep watch at sea."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Northern Cyprus parties agree on government",
+   "start": 240.84,
+   "end": 292.84,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-020010",
+    "https://citadelwire.com/posts/2026-12-25-230706"
+   ],
+   "lines": [
+    {
+     "t": 240.84,
+     "w": "M",
+     "x": "There's a political shift in Northern Cyprus. Parties that favor reuniting the island have agreed to form a government. Al Jazeera says it's the first time since twenty nineteen that the president and prime minister there have been aligned on reunification."
+    },
+    {
+     "t": 257.74,
+     "w": "C",
+     "x": "Citadel Wire says that improves the chances of restarting talks, which have been stalled."
+    },
+    {
+     "t": 263.52,
+     "w": "M",
+     "x": "Britain is changing the rules on who can sponsor sports. From August of next year, gambling companies without a British license won't be allowed to. Football clubs with those deals will have to replace the money."
+    },
+    {
+     "t": 278.26,
+     "w": "C",
+     "x": "We've also checked back on Kyiv, after tonight's ballistic missile attack. Citadel Wire hasn't published anything newer than what we had at eight. At that point, there were no official casualty figures, and Moscow hadn't commented."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Bitcoin up 0.4%, S&P down 0.1%, oil up 0.3%",
+   "start": 292.84,
+   "end": 382.21,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-033109",
+    "https://citadelwire.com/posts/2026-12-26-020010",
+    "https://citadelwire.com/posts/2026-12-25-214510"
+   ],
+   "lines": [
+    {
+     "t": 292.84,
+     "w": "C",
+     "x": "Finley has the late prices for us at the markets desk. Which of them has moved the most since eight o'clock, Finley?"
+    },
+    {
+     "t": 299.3,
+     "w": "P",
+     "x": "Bitcoin has, Elena. At ten thirty Eastern, it was near forty-nine thousand four hundred and ten dollars. That's down about four hundred and seventy dollars since our last show, and up four tenths of a percent over twenty-four hours."
+    },
+    {
+     "t": 313.3,
+     "w": "M",
+     "x": "When did that move happen?"
+    },
+    {
+     "t": 315.08,
+     "w": "P",
+     "x": "Mostly after nine o'clock, when Bitcoin was at about forty-nine thousand nine hundred and ninety. I don't have a reported reason for it. Over the past twenty-four hours, it has been as low as about forty-nine thousand one hundred dollars, and as high as about fifty thousand seven hundred dollars."
+    },
+    {
+     "t": 332.63,
+     "w": "P",
+     "x": "The S&P 500 was quoted near seventy-four hundred and eight, with the New York market closed. It's up three points since our last show, and down about a tenth of a percent over the day."
+    },
+    {
+     "t": 344.18,
+     "w": "P",
+     "x": "Brent crude was at about eighty-eight dollars and eleven cents a barrel, down thirty-two cents since eight, and up three tenths of a percent over the day. Gold is unchanged since eight, near thirty-six hundred and forty-one dollars an ounce. The ten-year Treasury yield was just under five percent."
+    },
+    {
+     "t": 362.52,
+     "w": "C",
+     "x": "Were there any company stories this week that we haven't covered yet?"
+    },
+    {
+     "t": 366.26,
+     "w": "P",
+     "x": "There's one on Nvidia. The ratings agency S&P lowered its credit rating to double A minus this week, citing risks in its governance, and in how it complies with export rules. That's my report for tonight, James."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Japan to mine rare earths from the seabed",
+   "start": 382.21,
+   "end": 453.1,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-010010",
+    "https://citadelwire.com/posts/2026-12-25-214510"
+   ],
+   "lines": [
+    {
+     "t": 382.21,
+     "w": "M",
+     "x": "Electric cars and wind turbines both depend on rare earths, and Japan wants to get its own from the bottom of the sea. Jade is on the tech desk with the plan. Where would they dig, Jade?"
+    },
+    {
+     "t": 395.17,
+     "w": "T",
+     "x": "It's near a remote island called Minamitori, James. The seabed mud there is rich in rare earths. Japan intends to spend about two point three billion dollars through March of twenty thirty-two, to bring that mud up and refine it."
+    },
+    {
+     "t": 409.21,
+     "w": "C",
+     "x": "How soon could it produce anything?"
+    },
+    {
+     "t": 411.43,
+     "w": "T",
+     "x": "Commercial production is the goal for fiscal twenty thirty-one. The cabinet approved the money for next year's work today, according to the Taipei Times. But the refinery sites haven't been chosen, and working that deep is expensive."
+    },
+    {
+     "t": 424.66,
+     "w": "M",
+     "x": "And is the point to rely less on China?"
+    },
+    {
+     "t": 427.86,
+     "w": "T",
+     "x": "That's how Citadel Wire reads it. It says this could reduce the need for minerals controlled by China, which also go into defense equipment."
+    },
+    {
+     "t": 436.11,
+     "w": "T",
+     "x": "I also have a follow-up for Linux users. At five o'clock, we covered a backdoor in the anacron package, on Ubuntu 26.10 and test versions of Debian. Citadel Wire now lists it as patched, so check for that update. Elena, over to you."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Next: Bitcoin difficulty, then Wall Street",
+   "start": 453.1,
+   "end": 514.08,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-26-033109",
+    "https://citadelwire.com/posts/2026-12-25-214510",
+    "https://citadelwire.com/posts/2026-12-25-230706"
+   ],
+   "lines": [
+    {
+     "t": 453.1,
+     "w": "C",
+     "x": "Turning to the days ahead, Bitcoin's mining difficulty is due to adjust early on Sunday, at around three in the morning, Eastern. Citadel Wire's data points to a decrease of almost seven percent."
+    },
+    {
+     "t": 465.85,
+     "w": "M",
+     "x": "On Monday, American stock markets open again at nine thirty. And in Ukraine, the next holiday truce is scheduled to begin late on Wednesday, December thirtieth."
+    },
+    {
+     "t": 477.12,
+     "w": "C",
+     "x": "That's the eleven PM edition of BW1 News. If you'd like the full reports, they're all on Citadel Wire. I'm Elena."
+    },
+    {
+     "t": 485.41,
+     "w": "M",
+     "x": "And I'm James. Claire and Miles are up next, at seven AM tomorrow. They'll be following Cuba, and any official word on the damage in Kyiv. Good night, and we hope it was a merry Christmas."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 49410.5,
+  "btcChg": 0.3972,
+  "gold": 3640.95,
+  "goldChg": 0.0591,
+  "brent": 88.1105,
+  "brentChg": 0.3171,
+  "spx": 7408.45,
+  "spxChg": -0.1476,
+  "us10y": 4.9894,
+  "us10yChg": 0.1847,
+  "block": 981632,
+  "ts": 1798255904184
+ },
+ "agenda": [
+  {
+   "ts": 1798358400000,
+   "text": "Bitcoin's mining difficulty is due to adjust, at about this time."
+  },
+  {
+   "ts": 1798468200000,
+   "text": "US stock markets reopen after the Christmas break."
+  }
+ ]
+}

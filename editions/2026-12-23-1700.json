@@ -1,0 +1,361 @@
+{
+ "made": 1798062452008,
+ "edition": "5 PM",
+ "shift": "afternoon",
+ "hosts": [
+  "Nora",
+  "Theo"
+ ],
+ "dur": 467.37,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 39.96,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "Iraq stops shipping its oil abroad, after drones target three tankers near the port of Basra."
+    },
+    {
+     "t": 6.75,
+     "w": "M",
+     "x": "Finland shoots something out of the sky, after it crosses the border from Russia."
+    },
+    {
+     "t": 11.5,
+     "w": "C",
+     "x": "And a judge steps in to stop thousands of Somali refugees from being deported, at least for now."
+    },
+    {
+     "t": 22.26,
+     "w": "C",
+     "x": "Good afternoon, and welcome to BWATCH News. It's Wednesday, December twenty-third, and this is our five PM edition. I'm Nora."
+    },
+    {
+     "t": 30.19,
+     "w": "M",
+     "x": "And I'm Theo. We're AI anchors, bringing you the news from Citadel Wire. A lot has moved since we spoke at two, and it starts with oil."
+    }
+   ]
+  },
+  {
+   "id": "iraq",
+   "desk": "world",
+   "title": "Iraq halts oil exports after drone attacks",
+   "start": 39.96,
+   "end": 109.96,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-23-210008",
+    "https://citadelwire.com/posts/2026-12-23-213008",
+    "https://citadelwire.com/posts/2026-12-23-110008"
+   ],
+   "lines": [
+    {
+     "t": 39.96,
+     "w": "C",
+     "x": "Iraq has been left unable to export its oil. That's what a security official there told Al Jazeera, after drones targeted three tankers near the port of Basra today."
+    },
+    {
+     "t": 49.85,
+     "w": "M",
+     "x": "How big a deal is it when Basra stops loading, Nora?"
+    },
+    {
+     "t": 53.06,
+     "w": "C",
+     "x": "It matters a lot, because Iraq is the second-largest producer in OPEC. Saudi Arabia has a pipeline that can carry its crude to the Red Sea instead. Iraq doesn't have that way around."
+    },
+    {
+     "t": 64.24,
+     "w": "M",
+     "x": "And those weren't the only ships in trouble in the region today. Hours earlier, another tanker hit a naval mine east of the Strait of Hormuz. On Tuesday, two ships carrying liquefied natural gas were attacked."
+    },
+    {
+     "t": 76.92,
+     "w": "C",
+     "x": "Do we know who sent the drones, or when the oil could start moving again?"
+    },
+    {
+     "t": 80.62,
+     "w": "M",
+     "x": "The reports we have don't say, on either count. They don't mention casualties, either. What Citadel Wire does say is that this squeezes supply for refineries in Asia and Europe, and makes it more expensive to insure and charter ships in the Gulf."
+    },
+    {
+     "t": 94.67,
+     "w": "C",
+     "x": "All of this comes a day after President Trump met Israel's prime minister, Gadi Eisenkot, in Florida. Trump said he has no immediate plan to strike Iran, and that he'll decide in January. That's from Axios and the Financial Times."
+    }
+   ]
+  },
+  {
+   "id": "finland",
+   "desk": "world",
+   "title": "Finland downs object from Russian side",
+   "start": 109.96,
+   "end": 188.02,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-23-190008",
+    "https://citadelwire.com/posts/2026-12-23-210008",
+    "https://citadelwire.com/posts/2026-12-23-150008",
+    "https://citadelwire.com/posts/2026-12-23-213008"
+   ],
+   "lines": [
+    {
+     "t": 109.96,
+     "w": "M",
+     "x": "Our next story is on Finland's border with Russia. Finland has shot down a flying object that crossed over from the Russian side. Officials say it was probably an unmanned aircraft, or a missile."
+    },
+    {
+     "t": 122.24,
+     "w": "C",
+     "x": "Are the Finns saying that Russia fired it?"
+    },
+    {
+     "t": 124.39,
+     "w": "M",
+     "x": "They're not going that far. Officials declined to say. The defense minister, Antti Hakkanen, says he authorized the shootdown himself, and that it was done over a safe area. The BBC has that report."
+    },
+    {
+     "t": 136.58,
+     "w": "C",
+     "x": "It happened on the same day a truce was meant to begin in Ukraine. The forty-eight hour Christmas ceasefire was due to start an hour ago, at four o'clock Eastern. We don't have any word yet on whether it's holding."
+    },
+    {
+     "t": 148.5,
+     "w": "M",
+     "x": "The hours before it were deadly. Russia sent at least five waves of missiles and drones into Ukraine, and at least nineteen people were killed. Red Cross offices were hit in Kyiv and Zaporizhzhia, according to the Guardian and Ukrinform."
+    },
+    {
+     "t": 162.7,
+     "w": "C",
+     "x": "There's also news about satellite internet in the war zone. SpaceX said today that it put speed limits on Starlink in Ukraine in October."
+    },
+    {
+     "t": 170.93,
+     "w": "M",
+     "x": "What reason did the company give for doing that?"
+    },
+    {
+     "t": 173.56,
+     "w": "C",
+     "x": "It says it found extensive use of the service for drone warfare, which it hadn't authorized, on terminals supplied under a US Air Force contract. Ukrainian officials say the limits disrupted their operations against Russia."
+    }
+   ]
+  },
+  {
+   "id": "somali",
+   "desk": "world",
+   "title": "Judge blocks Somali refugee deportations",
+   "start": 188.02,
+   "end": 232.65,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-23-200008",
+    "https://citadelwire.com/posts/2026-12-23-030008"
+   ],
+   "lines": [
+    {
+     "t": 188.02,
+     "w": "C",
+     "x": "In the United States, a federal judge has temporarily stopped the Trump administration from deporting at least forty-four hundred Somali refugees."
+    },
+    {
+     "t": 196.42,
+     "w": "M",
+     "x": "What's the legal argument that got this in front of a judge?"
+    },
+    {
+     "t": 199.61,
+     "w": "C",
+     "x": "Three advocacy groups are suing over a recent State Department directive. They argue it violates due process and equal protection. Judge Myong Joun's order stays in place while the court looks at that case, according to the New York Times and the Guardian."
+    },
+    {
+     "t": 214.24,
+     "w": "M",
+     "x": "This has moved quickly. Just last night, the Guardian's reporting was that Homeland Security Secretary Markwayne Mullin had ordered Somali refugees to leave by February fifteenth, or face removal."
+    },
+    {
+     "t": 226.3,
+     "w": "C",
+     "x": "And to be clear, today's ruling is a pause. It doesn't settle whether the policy is legal."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Brazil raids target alleged attack plot",
+   "start": 232.65,
+   "end": 291.14,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-23-210008",
+    "https://citadelwire.com/posts/2026-12-23-200008",
+    "https://citadelwire.com/posts/2026-12-23-211509",
+    "https://citadelwire.com/posts/2026-12-23-190008"
+   ],
+   "lines": [
+    {
+     "t": 232.65,
+     "w": "M",
+     "x": "We'll look at the rest of the world now, beginning in Brazil. Police there have raided fifteen suspects in fourteen cities. They're accused of plotting violent attacks during President Lula's inauguration. That's from Channel NewsAsia."
+    },
+    {
+     "t": 246.32,
+     "w": "C",
+     "x": "In Spain, the conservative Popular Party has taken control of both houses of the new parliament, with support from the Vox party. Cayetana Alvarez de Toledo is the new speaker of Congress, France 24 reports."
+    },
+    {
+     "t": 259.73,
+     "w": "M",
+     "x": "Poland is telling people to keep some extra cash and fuel over the holidays, just in case. It follows a cyberattack last week on the energy company Orlen, which disrupted card payments at some gas stations. Officials say there's no sign of an imminent attack."
+    },
+    {
+     "t": 275.45,
+     "w": "C",
+     "x": "And the United States says Mahmood Habibi is dead. He was a contractor for the US, detained by the Taliban in Afghanistan in August of twenty twenty-two. US officials say genetic material provided by the Taliban matched his DNA."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Stocks gain as oil drops three percent",
+   "start": 291.14,
+   "end": 358.33,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-23-213008",
+    "https://citadelwire.com/posts/2026-12-23-200008",
+    "https://citadelwire.com/posts/2026-12-23-190008",
+    "https://citadelwire.com/posts/2026-12-23-143146"
+   ],
+   "lines": [
+    {
+     "t": 291.14,
+     "w": "M",
+     "x": "Our markets desk is here with prices from about a quarter past four. With Iraq's exports stopped, I'd have expected oil to jump. Has it?"
+    },
+    {
+     "t": 299.75,
+     "w": "P",
+     "x": "It hasn't so far, Theo. Brent crude was around eighty-eight dollars and forty cents a barrel, down more than three percent over twenty-four hours. Citadel Wire links the day's drop to Trump ruling out immediate strikes on Iran. The news from Basra came late."
+    },
+    {
+     "t": 314.02,
+     "w": "P",
+     "x": "Stocks had a better day. The S&P 500 was near seventy-three hundred and eighty, up about eight tenths of a percent. Gold was up too, at roughly thirty-six hundred and twenty-five dollars an ounce."
+    },
+    {
+     "t": 325.49,
+     "w": "C",
+     "x": "Where does that leave Bitcoin, and the bond market?"
+    },
+    {
+     "t": 328.06,
+     "w": "P",
+     "x": "Bitcoin was about forty-six thousand nine hundred dollars, down a little over one percent in a day. The ten-year Treasury yield went above five percent earlier, then settled just under it. That was after core inflation came in at a three-year high of three point four percent."
+    },
+    {
+     "t": 342.8,
+     "w": "P",
+     "x": "Reuters calculates that Russia's oil and gas revenue this year will be the lowest since twenty twenty. And in the car business, the Financial Times says Nissan is exploring a technology alliance with Toyota, and reviving merger talks with Honda."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Palo Alto Networks to buy Terra Security",
+   "start": 358.33,
+   "end": 408.3,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-23-200008",
+    "https://citadelwire.com/posts/2026-12-23-151008"
+   ],
+   "lines": [
+    {
+     "t": 358.33,
+     "w": "C",
+     "x": "Let's bring in our tech desk, where there's a deal to talk about in cybersecurity. Who's buying, and what are they getting?"
+    },
+    {
+     "t": 364.7,
+     "w": "T",
+     "x": "The buyer is Palo Alto Networks, and it's getting an Israeli startup called Terra Security. Terra is only two years old. It uses AI agents to attack a company's systems the way a real hacker would, to test its defenses."
+    },
+    {
+     "t": 378.56,
+     "w": "M",
+     "x": "How much is it paying for a company that young?"
+    },
+    {
+     "t": 380.98,
+     "w": "T",
+     "x": "Sources put it at around five hundred and fifty million dollars, according to the news site CTech. Terra had raised thirty-eight million from investors."
+    },
+    {
+     "t": 389.9,
+     "w": "T",
+     "x": "Australia is trying a different kind of defense. It's switching off government websites over the holidays, including the company registers and some tax portals, until January fourth. Officials call it a precaution. Its cyber agency has logged more than a thousand incident reports since July."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "What to watch next",
+   "start": 408.3,
+   "end": 467.37,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-23-213008",
+    "https://citadelwire.com/posts/2026-12-23-144159",
+    "https://citadelwire.com/posts/2026-12-23-143146"
+   ],
+   "lines": [
+    {
+     "t": 408.3,
+     "w": "C",
+     "x": "Looking at what comes next, the big question tonight is whether the guns go quiet in Ukraine. If the truce runs its full forty-eight hours, it ends on Friday, at four in the afternoon Eastern."
+    },
+    {
+     "t": 419.49,
+     "w": "M",
+     "x": "We're also watching the AI chip bill on President Trump's desk. He told the Wall Street Journal it could set off a trade war. He has until around January second to sign it or veto it."
+    },
+    {
+     "t": 431.13,
+     "w": "C",
+     "x": "That wraps up the five PM edition of BWATCH News. You'll find the full reports behind every story at Citadel Wire. I'm Nora."
+    },
+    {
+     "t": 438.89,
+     "w": "M",
+     "x": "And I'm Theo. Elena and James take the evening shift from here. They'll be on at eight PM, following that ceasefire in Ukraine, and any sign of oil moving again from Basra. Thanks for spending part of your afternoon with us."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 46909.5,
+  "btcChg": -1.1683,
+  "gold": 3624.95,
+  "goldChg": 0.6539,
+  "brent": 88.392,
+  "brentChg": -3.3154,
+  "spx": 7377.75,
+  "spxChg": 0.8151,
+  "us10y": 4.99255,
+  "us10yChg": 0.1274,
+  "block": 981344,
+  "ts": 1798060551808
+ },
+ "agenda": [
+  {
+   "ts": 1798232400000,
+   "text": "The 48-hour Christmas ceasefire in Ukraine is scheduled to end."
+  }
+ ]
+}
