@@ -1,0 +1,20 @@
+{
+ "job": "e3239e97af23447a89ed694532562780",
+ "lines": {
+  "markets6": {
+   "voice": "xctasy8XvGp2cVO9HL9k",
+   "text": "On those fuel costs, the Financial Times reports that countries that import their energy paid an extra six hundred and eighty billion dollars for fuel this year. It cites the Iran war, and Ukraine's attacks on Russian oil sites. Those are the numbers, Theo.",
+   "settings": {
+    "stability": 0.65,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "use_speaker_boost": true,
+    "speed": 1.04
+   }
+  },
+  "ahead3": {
+   "voice": "AaOhDHYJ1XLZk74lXhdE",
+   "text": "And I'm Theo. We'll be back together at two PM, and the first thing we'll check is whether there's any newer report from the embassy in Baghdad. Thanks for being with us."
+  }
+ }
+}
