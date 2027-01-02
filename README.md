@@ -1,0 +1,1 @@
+Voice recording for BW1 News. A show's lines go in `job.json`; pushing this branch runs the GitHub Action, which records them with ElevenLabs and puts the result on the `voice-out` branch. Both branches are always a single commit.

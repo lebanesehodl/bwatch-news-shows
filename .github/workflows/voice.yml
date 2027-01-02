@@ -1,0 +1,27 @@
+name: Record voices
+on:
+  push:
+    branches: [voice-lab]
+permissions:
+  contents: write
+concurrency: voice-lab
+jobs:
+  record:
+    if: ${{ !contains(github.event.head_commit.message, '[setup]') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Record
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python3 gen.py
+      - name: Save to the voice-out branch
+        run: |
+          git config user.name voice-lab
+          git config user.email voice-lab@users.noreply.github.com
+          git checkout --orphan out
+          git rm -rfq --cached .
+          git add -f out
+          git commit -qm "Recorded voices"
+          git push -qf origin HEAD:voice-out
