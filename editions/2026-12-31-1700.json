@@ -1,0 +1,375 @@
+{
+ "made": 1798753192664,
+ "edition": "5 PM",
+ "shift": "afternoon",
+ "hosts": [
+  "Nora",
+  "Theo"
+ ],
+ "dur": 475.99,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 38.07,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "M",
+     "x": "American refueling planes are heading back toward the Middle East, while President Trump says he hasn't decided on new strikes against Iran."
+    },
+    {
+     "t": 9.26,
+     "w": "C",
+     "x": "Washington works on getting thousands of Americans out of Cuba."
+    },
+    {
+     "t": 13.24,
+     "w": "M",
+     "x": "And Virginia declares an emergency over cyberattacks on its state systems."
+    },
+    {
+     "t": 22.55,
+     "w": "C",
+     "x": "Good afternoon, freaks. You're listening to BW1 News, and this is the five PM edition for Thursday, December thirty-first. I'm Nora."
+    },
+    {
+     "t": 31.39,
+     "w": "M",
+     "x": "And I'm Theo. Everything in this show comes from Citadel Wire, starting with those planes."
+    }
+   ]
+  },
+  {
+   "id": "iran",
+   "desk": "world",
+   "title": "US tankers head back toward the Mideast",
+   "start": 38.07,
+   "end": 90.58,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-210014",
+    "https://citadelwire.com/posts/2026-12-31-213013",
+    "https://citadelwire.com/posts/2026-12-31-110013",
+    "https://citadelwire.com/posts/2026-12-31-012213"
+   ],
+   "lines": [
+    {
+     "t": 38.07,
+     "w": "M",
+     "x": "Over the past day and a half, open-source flight trackers have shown American refueling tankers moving back to Europe and the Middle East. The defense site TWZ reports that some of them were flying with their transponders off."
+    },
+    {
+     "t": 51.14,
+     "w": "C",
+     "x": "Does that mean strikes on Iran are coming?"
+    },
+    {
+     "t": 53.56,
+     "w": "M",
+     "x": "Not necessarily. President Trump told Axios that he hasn't decided. And TWZ says that bombers and F-22 fighters haven't deployed at the levels seen before February."
+    },
+    {
+     "t": 65.04,
+     "w": "C",
+     "x": "This all follows last night's meeting at Mar-a-Lago, where the president and his national security advisers weighed going back to major strikes. What about Israel, Theo? Would it take part?"
+    },
+    {
+     "t": 75.71,
+     "w": "M",
+     "x": "A senior Israeli military official says it almost certainly would."
+    },
+    {
+     "t": 80.15,
+     "w": "C",
+     "x": "In Washington, the incoming Democratic leader in the House, Hakeem Jeffries, has promised a vote to limit further military action, as early as Tuesday."
+    }
+   ]
+  },
+  {
+   "id": "cuba",
+   "desk": "world",
+   "title": "US works to evacuate Americans from Cuba",
+   "start": 90.58,
+   "end": 143.63,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-210014",
+    "https://citadelwire.com/posts/2026-12-31-213013",
+    "https://citadelwire.com/posts/2026-12-31-153313"
+   ],
+   "lines": [
+    {
+     "t": 90.58,
+     "w": "C",
+     "x": "Let's go to Cuba, where a large number of Americans are stranded. President Trump told NBC News that the US is working to get them out. The estimate is between five thousand and twelve thousand people."
+    },
+    {
+     "t": 102.63,
+     "w": "M",
+     "x": "Why can't they just fly home?"
+    },
+    {
+     "t": 104.39,
+     "w": "C",
+     "x": "Monday's American strikes on a shipyard disrupted flights. American Airlines and Southwest have paused their Havana service, and they're aiming to start again on Saturday."
+    },
+    {
+     "t": 114.33,
+     "w": "M",
+     "x": "The Pentagon is also planning for what could come next. NBC reports that it ordered updated plans for two situations: Cuban retaliation against the US base at Guantanamo Bay, and a collapse of the Cuban government."
+    },
+    {
+     "t": 128.27,
+     "w": "C",
+     "x": "In Havana, there are now anti-aircraft guns in Revolution Square, and Cuba has cut diplomatic ties with Washington. But President Miguel Díaz-Canel also wrote on X that he wants dialogue, as long as it's \"respectful.\""
+    }
+   ]
+  },
+  {
+   "id": "ukraine",
+   "desk": "world",
+   "title": "Ukraine counts 3,940 truce violations",
+   "start": 143.63,
+   "end": 195.16,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-200014",
+    "https://citadelwire.com/posts/2026-12-31-213013"
+   ],
+   "lines": [
+    {
+     "t": 143.63,
+     "w": "M",
+     "x": "Ukraine says Russia has broken the New Year's truce almost four thousand times. The count comes from Ukraine's General Staff, and it runs to eight o'clock this evening, local time. It says three civilians were killed, and eleven were injured."
+    },
+    {
+     "t": 157.71,
+     "w": "C",
+     "x": "What kinds of attacks are they counting?"
+    },
+    {
+     "t": 159.89,
+     "w": "M",
+     "x": "Mostly drone strikes, more than three thousand of them, along with shelling and ground assaults. But Kyiv also says that Russia launched no missiles, no aerial bombs and no large waves of drones during the day."
+    },
+    {
+     "t": 173.31,
+     "w": "C",
+     "x": "The prisoner exchange went ahead. Another seven hundred people were freed today, half of them Ukrainian troops. That completes the largest swap of the war."
+    },
+    {
+     "t": 183.09,
+     "w": "M",
+     "x": "And there's an update for Ukrainians living in the US. Their temporary protected status now runs until April nineteenth. It covers an estimated hundred and four thousand people."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Gaza deaths since ceasefire pass 1,800",
+   "start": 195.16,
+   "end": 238.19,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-210014",
+    "https://citadelwire.com/posts/2026-12-31-190013"
+   ],
+   "lines": [
+    {
+     "t": 195.16,
+     "w": "C",
+     "x": "The UN Human Rights Office says more than eighteen hundred Palestinians have been killed in Gaza since the ceasefire of October 2025. The Health Ministry's count for the whole war is now seventy-five thousand."
+    },
+    {
+     "t": 208.05,
+     "w": "M",
+     "x": "South Korea's president, Lee Jae Myung, has given his New Year's address. Yonhap reports that he wants to speed up taking back wartime command from the United States. He'll also push for talks with Washington on fuel for nuclear-powered submarines."
+    },
+    {
+     "t": 222.65,
+     "w": "C",
+     "x": "The Pentagon says China's production of nuclear warheads slowed for a second year. Its annual report puts the stockpile in the six hundreds in 2025. Two reactors that could make weapons-grade plutonium still aren't online."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "In a year: oil up 48%, Bitcoin down 44%",
+   "start": 238.19,
+   "end": 316.52,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-213013",
+    "https://citadelwire.com/posts/2026-12-31-210014",
+    "https://citadelwire.com/posts/2026-12-31-200014"
+   ],
+   "lines": [
+    {
+     "t": 238.19,
+     "w": "C",
+     "x": "The last US stock session of 2026 ended an hour ago. Allison has the numbers at the markets desk, and I'd like to start with today. What moved?"
+    },
+    {
+     "t": 247.35,
+     "w": "P",
+     "x": "Here's how it looked at four thirty, Nora, compared with a day earlier. The S&P 500 is down one point one percent, at about seventy-two hundred and fifty. Brent crude is up five point six percent, at about ninety dollars a barrel. CNBC links that to fears of renewed conflict in the Gulf."
+    },
+    {
+     "t": 265.97,
+     "w": "P",
+     "x": "Bitcoin is up one and a half percent, at about forty-nine thousand, four hundred and fifty dollars. Gold is also up one and a half percent, at about thirty-five hundred and seventy-eight dollars an ounce."
+    },
+    {
+     "t": 277.88,
+     "w": "M",
+     "x": "And how does the whole year look, Allison?"
+    },
+    {
+     "t": 280.41,
+     "w": "P",
+     "x": "Compared with a year ago, Brent is up forty-eight percent, and the S&P 500 is up about six percent. Gold is down about eighteen percent, and Bitcoin is down forty-four percent. The ten-year Treasury yield is five point one nine percent, up about one percentage point."
+    },
+    {
+     "t": 298.34,
+     "w": "P",
+     "x": "In company news, the US government can now buy up to ten percent of Air Space Intelligence, which makes AI tools for air traffic control. The Wall Street Journal says that right is part of a deal with the Federal Aviation Administration. Theo, that's the year in prices."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Virginia declares a cyber emergency",
+   "start": 316.52,
+   "end": 373.14,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-213013",
+    "https://citadelwire.com/posts/2026-12-31-120014",
+    "https://citadelwire.com/posts/2026-12-31-200014"
+   ],
+   "lines": [
+    {
+     "t": 316.52,
+     "w": "M",
+     "x": "Cyberattacks have now pushed another state into emergency measures. Jade, at the tech desk, what is Virginia doing?"
+    },
+    {
+     "t": 323.76,
+     "w": "T",
+     "x": "The governor, Abigail Spanberger, has called in the National Guard, Theo, and set aside twelve million dollars. BleepingComputer reports that attacks driven by AI hit state systems. Virginia is the fifth state to use emergency powers this month."
+    },
+    {
+     "t": 339.11,
+     "w": "C",
+     "x": "Is it only the US that's dealing with this?"
+    },
+    {
+     "t": 341.67,
+     "w": "T",
+     "x": "No, Singapore is, too. Its prime minister, Lawrence Wong, says the country is putting all available resources into fighting a wave of attacks. It recorded more incidents in December than in the four months before that combined."
+    },
+    {
+     "t": 355.52,
+     "w": "T",
+     "x": "Now to space, where a startup called Starcloud wants to build data centers in orbit. US regulators have approved up to eighty-eight thousand satellites, starting in 2028. Astronomers warn that about seventeen thousand six hundred would need replacing every year."
+    }
+   ]
+  },
+  {
+   "id": "code",
+   "desk": "code",
+   "title": "OpenAI turns off a leaky Codex feature",
+   "start": 373.14,
+   "end": 407.95,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-200014",
+    "https://citadelwire.com/posts/2026-12-31-190013"
+   ],
+   "lines": [
+    {
+     "t": 373.14,
+     "w": "C",
+     "x": "There's something here for people who write code with AI, too. What did OpenAI find?"
+    },
+    {
+     "t": 378.22,
+     "w": "T",
+     "x": "A bug in its Codex app, going back to June. It sent people's local code changes to OpenAI's servers, even when they'd turned analytics off. The company has disabled that feature, and says it doesn't train on customer code when training is switched off."
+    },
+    {
+     "t": 392.93,
+     "w": "T",
+     "x": "There's also been a break-in at Datadog, which companies use to monitor their cloud systems. The Information reports that somebody got in earlier this week, and took sensitive data that includes API keys. That's everything from the tech desk, Nora."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Next: copper tariff starts after midnight",
+   "start": 407.95,
+   "end": 475.99,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-123238",
+    "https://citadelwire.com/posts/2026-12-31-090013",
+    "https://citadelwire.com/posts/2026-12-31-153313",
+    "https://citadelwire.com/posts/2026-12-31-010013"
+   ],
+   "lines": [
+    {
+     "t": 407.95,
+     "w": "C",
+     "x": "Several things change with the new year. The US tariff on refined copper begins just after midnight, Eastern time. California's limits on addictive social media features for under-sixteens take effect tomorrow. And in England, Scotland and Wales, household energy bills go up twenty-six percent."
+    },
+    {
+     "t": 426.32,
+     "w": "M",
+     "x": "Tomorrow afternoon, the US flight ban over eastern Cuba is due to end at two, and the truce in Ukraine at about four. As for those Polymarket bets on Cuba, Citadel Wire has nothing newer since our last show."
+    },
+    {
+     "t": 439.72,
+     "w": "M",
+     "x": "That's the five PM edition of BW1 News. Every story is there to read at Citadel Wire. I'm Theo. Have a safe night, everyone."
+    },
+    {
+     "t": 448.72,
+     "w": "C",
+     "x": "And I'm Nora. Elena and James take it from here, with the next update at eight PM. They'll be following those tanker flights, and the effort to bring Americans home from Cuba. Happy New Year, freaks."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 49454.5,
+  "btcChg": 1.5347,
+  "gold": 3577.85,
+  "goldChg": 1.4993,
+  "brent": 90.0915,
+  "brentChg": 5.6383,
+  "spx": 7248.85,
+  "spxChg": -1.0626,
+  "us10y": 5.19035,
+  "us10yChg": 2.6735,
+  "block": 982519,
+  "ts": 1798752649797
+ },
+ "agenda": [
+  {
+   "ts": 1798779660000,
+   "text": "A 15% US tariff on refined copper imports takes effect."
+  },
+  {
+   "ts": 1798830000000,
+   "text": "The US flight ban over eastern Cuba is due to expire."
+  },
+  {
+   "ts": 1798837200000,
+   "text": "The 48-hour New Year's truce between Russia and Ukraine is due to end."
+  },
+  {
+   "ts": 1798930800000,
+   "text": "Mizuho Bank's online and mobile banking is due back."
+  }
+ ]
+}

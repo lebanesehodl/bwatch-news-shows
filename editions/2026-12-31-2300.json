@@ -1,0 +1,363 @@
+{
+ "made": 1798774794707,
+ "edition": "11 PM",
+ "shift": "night",
+ "hosts": [
+  "Elena",
+  "James"
+ ],
+ "dur": 496.88,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 47.27,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "M",
+     "x": "Iran says it's ready for all-out war, while five governments in the region plan a trip to Tehran."
+    },
+    {
+     "t": 8.36,
+     "w": "C",
+     "x": "Europe takes in a record amount of liquefied gas, just as its ban on Russian supplies begins."
+    },
+    {
+     "t": 15.05,
+     "w": "M",
+     "x": "And in Britain, anyone born from 2009 onward can now never legally be sold tobacco."
+    },
+    {
+     "t": 26.93,
+     "w": "C",
+     "x": "Good evening, freaks, and welcome to the eleven PM edition of BW1 News. It's Thursday, December thirty-first, the last night of 2026. I'm Elena."
+    },
+    {
+     "t": 38.19,
+     "w": "M",
+     "x": "And I'm James. Tonight's stories come from Citadel Wire, and the first one is a diplomatic push on Iran."
+    }
+   ]
+  },
+  {
+   "id": "iran",
+   "desk": "world",
+   "title": "Five foreign ministers plan Tehran trip",
+   "start": 47.27,
+   "end": 116.69,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-020014",
+    "https://citadelwire.com/posts/2026-12-31-210014",
+    "https://citadelwire.com/posts/2026-12-31-110013"
+   ],
+   "lines": [
+    {
+     "t": 47.27,
+     "w": "C",
+     "x": "Axios reports that the foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan are planning to go to Tehran on Sunday, for talks."
+    },
+    {
+     "t": 57.27,
+     "w": "M",
+     "x": "Has Iran confirmed that they're coming?"
+    },
+    {
+     "t": 59.78,
+     "w": "C",
+     "x": "It has confirmed a regional security meeting in the coming days. The plan follows a phone call today between President Trump and the emir of Qatar. They talked about easing tensions, and about shipping."
+    },
+    {
+     "t": 72.27,
+     "w": "M",
+     "x": "There was also a new warning from Tehran late today. The foreign minister, Abbas Araghchi, says his country is ready for all-out war."
+    },
+    {
+     "t": 82.06,
+     "w": "C",
+     "x": "So where does President Trump stand on new strikes?"
+    },
+    {
+     "t": 85.59,
+     "w": "M",
+     "x": "He's still weighing them, and he told Axios that he hasn't decided. The defense site TWZ says American refueling tankers have been moving back toward the region, but bombers haven't deployed at the levels seen before February."
+    },
+    {
+     "t": 101.97,
+     "w": "C",
+     "x": "Sunday also matters in Washington, because that's when Democrats take control of Congress. Their incoming House leader, Hakeem Jeffries, has pledged a vote to curb further military action, as early as Tuesday."
+    }
+   ]
+  },
+  {
+   "id": "gas",
+   "desk": "world",
+   "title": "Europe's gas imports hit a monthly record",
+   "start": 116.69,
+   "end": 177.95,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-030014",
+    "https://citadelwire.com/posts/2026-12-31-140014"
+   ],
+   "lines": [
+    {
+     "t": 116.69,
+     "w": "M",
+     "x": "That conflict is also part of our next story, which is about gas. Europe, including Turkey, took in about fourteen and a half million metric tons of liquefied natural gas in December. That's a monthly record, in Bloomberg ship-tracking data cited by Ukrinform."
+    },
+    {
+     "t": 136.11,
+     "w": "C",
+     "x": "How did Europe get so much, if the conflict has disrupted shipments from Qatar?"
+    },
+    {
+     "t": 141.3,
+     "w": "M",
+     "x": "Buyers in Asia wanted less of it, and that freed up cargoes. In China, for example, imports are on track for an eight-year low. The trade site gCaptain says high prices from the war have cut demand there."
+    },
+    {
+     "t": 156.84,
+     "w": "C",
+     "x": "And it's already January first in Europe, which means the European Union's full ban on Russian liquefied gas is now in force."
+    },
+    {
+     "t": 165.19,
+     "w": "M",
+     "x": "What's happened to the ships that carry it?"
+    },
+    {
+     "t": 167.68,
+     "w": "C",
+     "x": "Nearly half of the tankers serving Russia's Yamal project have gathered off Norway. New sanctions from the EU and the UK are on the way, too."
+    }
+   ]
+  },
+  {
+   "id": "britain",
+   "desk": "world",
+   "title": "UK's lifetime tobacco sales ban takes effect",
+   "start": 177.95,
+   "end": 239.75,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-010013"
+   ],
+   "lines": [
+    {
+     "t": 177.95,
+     "w": "C",
+     "x": "The new year has brought new laws to Britain as well. Shops and websites can no longer sell tobacco to anyone born on or after January first, 2009. James, does that end when they turn eighteen?"
+    },
+    {
+     "t": 191.95,
+     "w": "M",
+     "x": "No, it's permanent. The cutoff is a date of birth, so it stays with them for life. Herbal smoking products and cigarette papers are covered, and buying for somebody in that group is now a crime."
+    },
+    {
+     "t": 205.85,
+     "w": "C",
+     "x": "What's the penalty for breaking that law?"
+    },
+    {
+     "t": 208.16,
+     "w": "M",
+     "x": "In England and Wales, fines start at two hundred pounds, and they can reach twenty-five hundred in court."
+    },
+    {
+     "t": 215.5,
+     "w": "C",
+     "x": "There's a change for subscriptions, too. BBC News says companies in the UK must now send reminders before a renewal, make it simpler to cancel, and give people fourteen days to change their minds."
+    },
+    {
+     "t": 228.62,
+     "w": "M",
+     "x": "And companies that break those rules can be fined up to three hundred thousand pounds, or ten percent of their global turnover, whichever is higher."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Nigeria recalls its UN ambassador over Cuba",
+   "start": 239.75,
+   "end": 291.57,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-030014",
+    "https://citadelwire.com/posts/2027-01-01-020014"
+   ],
+   "lines": [
+    {
+     "t": 239.75,
+     "w": "C",
+     "x": "Nigeria is calling home its ambassador to the United Nations, Jimoh Ibrahim. Nigerian media had quoted him condemning the American air strikes on Cuba. Al Jazeera reports that the government says his remarks weren't authorized, and don't reflect its position."
+    },
+    {
+     "t": 256.66,
+     "w": "M",
+     "x": "In Kenya, the World Food Programme warns that food aid for more than six hundred and twenty-five thousand refugees could run out by April. Rations have already been cut, and the agency says it needs about eleven million dollars a month just to keep them where they are."
+    },
+    {
+     "t": 275.14,
+     "w": "C",
+     "x": "And North Korea's leader, Kim Jong Un, claims that anti-air missiles tested on December sixteenth intercepted several ballistic missiles. Yonhap, citing North Korean state media, says he denied getting any foreign help with them."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Oil up 3.5%, Bitcoin down 3.3% in a day",
+   "start": 291.57,
+   "end": 359.57,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-030014",
+    "https://citadelwire.com/posts/2027-01-01-010013"
+   ],
+   "lines": [
+    {
+     "t": 291.57,
+     "w": "M",
+     "x": "Let's turn to the markets desk, where Finley has tonight's prices. What changed over the past day?"
+    },
+    {
+     "t": 297.79,
+     "w": "P",
+     "x": "Brent crude rose the most, James. It's up three and a half percent from a day earlier, at about ninety dollars and seventeen cents a barrel. These prices are all from ten o'clock tonight, Eastern."
+    },
+    {
+     "t": 309.71,
+     "w": "P",
+     "x": "Bitcoin is down three point three percent, at about forty-nine thousand, three hundred dollars. The S&P 500 is down one point one percent, at about seventy-two hundred and fifty. Gold is up about a quarter of a percent, at roughly thirty-five hundred and seventy-eight dollars an ounce."
+    },
+    {
+     "t": 327.97,
+     "w": "P",
+     "x": "The ten-year Treasury yield is up about an eighth of a percentage point, at five point one seven percent."
+    },
+    {
+     "t": 334.29,
+     "w": "C",
+     "x": "We also have new trade figures from South Korea. What do they show, Finley?"
+    },
+    {
+     "t": 339.2,
+     "w": "P",
+     "x": "Exports more than doubled from a year earlier, to a record one hundred and forty-one billion dollars in December. Computer chips made up more than half of that. Imports rose thirty-nine percent, and the trade surplus was about sixty-two billion dollars. Elena, that's everything from markets."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "OpenSSH speeds up its quantum-safe shift",
+   "start": 359.57,
+   "end": 422.0,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-030014",
+    "https://citadelwire.com/posts/2026-12-31-120014"
+   ],
+   "lines": [
+    {
+     "t": 359.57,
+     "w": "C",
+     "x": "One of the internet's basic security tools has a new version out, and Jade has the story at the tech desk. What is OpenSSH, for anyone who hasn't heard of it?"
+    },
+    {
+     "t": 370.2,
+     "w": "T",
+     "x": "It's the software people use to log in to other computers securely, Elena. The new version is 10.7, and The Hacker News says it has more code changes from two and a half months than the project made in all of 2025."
+    },
+    {
+     "t": 383.54,
+     "w": "M",
+     "x": "Why so many, so quickly?"
+    },
+    {
+     "t": 386.02,
+     "w": "T",
+     "x": "Partly reports from the community, and partly an open-source scanner from Anthropic. The team plans more frequent security releases, because attackers could find the same flaws with AI."
+    },
+    {
+     "t": 397.01,
+     "w": "T",
+     "x": "It's also moving faster to encryption designed to withstand quantum computers, and phasing out some of the older, weaker kind."
+    },
+    {
+     "t": 404.74,
+     "w": "T",
+     "x": "There's one for New Year's Eve, too. Researchers in Europe looked at how Windows computers set their clocks. Three of Microsoft's European time servers drifted by up to fifty milliseconds, for hours, and nobody caught it. James, your countdown should survive that."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Next: copper tariff, then Cuba and Ukraine",
+   "start": 422.0,
+   "end": 496.88,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-123238",
+    "https://citadelwire.com/posts/2026-12-31-153313",
+    "https://citadelwire.com/posts/2026-12-31-001813",
+    "https://citadelwire.com/posts/2026-12-31-213013"
+   ],
+   "lines": [
+    {
+     "t": 422.0,
+     "w": "M",
+     "x": "I think we can live with fifty milliseconds. Looking ahead, the fifteen percent US tariff on refined copper begins at one minute past midnight, Eastern time."
+    },
+    {
+     "t": 432.88,
+     "w": "C",
+     "x": "A US law restricting exports of advanced AI chips is also due to take effect on or about January first, without the president's signature."
+    },
+    {
+     "t": 442.46,
+     "w": "M",
+     "x": "Tomorrow at two in the afternoon, Eastern, the US flight ban over eastern Cuba is set to expire. The truce between Russia and Ukraine is due to end at about four. US stock and bond markets are closed for the holiday."
+    },
+    {
+     "t": 458.18,
+     "w": "C",
+     "x": "That was the eleven PM edition of BW1 News, our last of 2026. You can read all of these stories at Citadel Wire. I'm Elena."
+    },
+    {
+     "t": 468.71,
+     "w": "M",
+     "x": "And I'm James. The next update is tomorrow at seven AM, when Claire and Miles start the new year with the copper tariff, and any news on those talks in Tehran. Happy New Year, freaks."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 49322.5,
+  "btcChg": -3.312,
+  "gold": 3578.35,
+  "goldChg": 0.2395,
+  "brent": 90.166,
+  "brentChg": 3.4821,
+  "spx": 7249.95,
+  "spxChg": -1.0921,
+  "us10y": 5.17,
+  "us10yChg": 2.4127,
+  "block": 982561,
+  "ts": 1798772445208
+ },
+ "agenda": [
+  {
+   "ts": 1798779660000,
+   "text": "A 15% US tariff on refined copper imports takes effect."
+  },
+  {
+   "ts": 1798830000000,
+   "text": "The US flight ban over eastern Cuba is due to expire."
+  },
+  {
+   "ts": 1798837200000,
+   "text": "The 48-hour New Year's truce between Russia and Ukraine is due to end."
+  }
+ ]
+}

@@ -1,0 +1,387 @@
+{
+ "made": 1798900756083,
+ "edition": "10 AM",
+ "shift": "morning",
+ "hosts": [
+  "Claire",
+  "Miles"
+ ],
+ "dur": 481.72,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 40.51,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "Israel strikes Iran's main uranium enrichment plant, and the death toll in Iran nears a hundred."
+    },
+    {
+     "t": 7.85,
+     "w": "M",
+     "x": "Iranian attacks kill twelve people in the Saudi capital, and three more die in Kuwait."
+    },
+    {
+     "t": 13.7,
+     "w": "C",
+     "x": "And the company behind a Bitcoin wallet confirms it was hacked. We have a new count of what was taken."
+    },
+    {
+     "t": 24.94,
+     "w": "C",
+     "x": "Good morning, freaks. It's Saturday, January second, and you're listening to the ten AM edition of BW1 News. I'm Claire."
+    },
+    {
+     "t": 33.49,
+     "w": "M",
+     "x": "And I'm Miles. There's plenty that's new since seven, and it all comes from Citadel Wire."
+    }
+   ]
+  },
+  {
+   "id": "iran",
+   "desk": "world",
+   "title": "Israel strikes Iran's Natanz nuclear plant",
+   "start": 40.51,
+   "end": 117.11,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-135438",
+    "https://citadelwire.com/posts/2027-01-02-120015"
+   ],
+   "lines": [
+    {
+     "t": 40.51,
+     "w": "C",
+     "x": "Israel's military says it has carried out an extensive strike on Natanz, Iran's main plant for enriching uranium. It alleges that Tehran had recently been working to restore enrichment there."
+    },
+    {
+     "t": 52.82,
+     "w": "M",
+     "x": "What exactly were they trying to hit?"
+    },
+    {
+     "t": 54.98,
+     "w": "C",
+     "x": "An Israeli military official told The Times of Israel that about sixty jets went after underground halls. The aim was to collapse them on an estimated four hundred kilograms of highly enriched uranium. We don't know yet whether it worked."
+    },
+    {
+     "t": 70.32,
+     "w": "M",
+     "x": "Iran has also told the UN's nuclear agency that its complex at Isfahan was hit. There's no report of radiation rising outside the site."
+    },
+    {
+     "t": 79.14,
+     "w": "C",
+     "x": "We now have a nationwide count of the dead, too. Iran's Health Ministry says at least ninety-seven people have been killed and three hundred and eighty-nine wounded."
+    },
+    {
+     "t": 89.62,
+     "w": "M",
+     "x": "Iranian state media says one of the dead is Ali Bagheri Kani, a senior security official and a former chief nuclear negotiator."
+    },
+    {
+     "t": 97.83,
+     "w": "C",
+     "x": "And is there any more clarity about the supreme leader, Mojtaba Khamenei?"
+    },
+    {
+     "t": 102.49,
+     "w": "M",
+     "x": "There are claims, but no proof. The head of the Revolutionary Guard, Ahmad Vahidi, phoned in to state television and insisted that Khamenei is alive. Israel's spokesman says it's too early to know."
+    }
+   ]
+  },
+  {
+   "id": "bitcoin",
+   "desk": "bitcoin",
+   "title": "Alby confirms hack of its Bitcoin wallets",
+   "start": 117.11,
+   "end": 174.85,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-140014",
+    "https://citadelwire.com/posts/2027-01-02-024240"
+   ],
+   "lines": [
+    {
+     "t": 117.11,
+     "w": "C",
+     "x": "Turning to Bitcoin, there's now confirmation behind those drained wallets. The company Alby says that attackers breached its systems and took funds from Alby Cloud, its hosted Lightning wallets. That's from The Hacker News."
+    },
+    {
+     "t": 131.34,
+     "w": "M",
+     "x": "The early estimate was more than four bitcoin. Has that held up?"
+    },
+    {
+     "t": 135.22,
+     "w": "C",
+     "x": "It's been revised down. Alex Thorn, the head of research at Galaxy, puts it at about three point two three bitcoin, over four hundred and forty-nine payments. He says the higher figure counted some of the money twice."
+    },
+    {
+     "t": 149.31,
+     "w": "M",
+     "x": "So what should people do if they run Alby Hub on their own machine?"
+    },
+    {
+     "t": 153.26,
+     "w": "C",
+     "x": "Alby is urging them to shut it down if it's linked to the company's service. Alby has taken its services offline, and there's no fix out yet."
+    },
+    {
+     "t": 162.16,
+     "w": "M",
+     "x": "Thorn also looked at what happened when Lightning channels were closed afterwards. In a hundred and forty-five cases out of a hundred and fifty-five, the funds were swept away in the very next block."
+    }
+   ]
+  },
+  {
+   "id": "gulf",
+   "desk": "world",
+   "title": "Iranian attacks kill 12 in Riyadh",
+   "start": 174.85,
+   "end": 219.31,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-130015",
+    "https://citadelwire.com/posts/2027-01-02-135438",
+    "https://citadelwire.com/posts/2027-01-02-120015"
+   ],
+   "lines": [
+    {
+     "t": 174.85,
+     "w": "M",
+     "x": "Now to the Gulf, where the death toll has risen sharply. Saudi Arabia's civil defense agency says Iranian attacks killed twelve people and wounded thirteen in the capital, Riyadh, today."
+    },
+    {
+     "t": 186.73,
+     "w": "C",
+     "x": "In Kuwait, falling debris killed three Egyptian nationals and injured three other people. With an earlier death in Dubai, that makes at least sixteen people killed across the Gulf states."
+    },
+    {
+     "t": 198.99,
+     "w": "M",
+     "x": "Two more American embassies have been hit as well. In Bahrain, witnesses and a Western diplomat told AFP that a strike shattered windows and sent smoke rising from the building."
+    },
+    {
+     "t": 210.41,
+     "w": "C",
+     "x": "And in Qatar, the interior ministry says a drone damaged the US embassy in Doha. Nobody was hurt there."
+    }
+   ]
+  },
+  {
+   "id": "tankers",
+   "desk": "world",
+   "title": "Gulf ports clear out as tanker ban begins",
+   "start": 219.31,
+   "end": 266.98,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-135438",
+    "https://citadelwire.com/posts/2027-01-02-123258",
+    "https://citadelwire.com/posts/2027-01-02-130015"
+   ],
+   "lines": [
+    {
+     "t": 219.31,
+     "w": "M",
+     "x": "Iran's ban on oil tankers in the Gulf is now in force. It took effect at eight thirty, Eastern, and ports are emptying."
+    },
+    {
+     "t": 227.01,
+     "w": "C",
+     "x": "Which ones are we talking about?"
+    },
+    {
+     "t": 228.81,
+     "w": "M",
+     "x": "One is Ras Laffan, in Qatar, which handles roughly a fifth of the world's liquefied natural gas. QatarEnergy has suspended operations there and ordered every vessel out. Iraq has stopped loading near Basra, and Oman's port of Sohar sent ships out to international waters."
+    },
+    {
+     "t": 246.65,
+     "w": "C",
+     "x": "A tanker has been struck, too. The British maritime agency UKMTO says two projectiles hit it off the coast of Oman."
+    },
+    {
+     "t": 255.65,
+     "w": "M",
+     "x": "Just before the deadline, the Revolutionary Guard claimed strikes on oil and petrochemical sites in Saudi Arabia and the Emirates. Neither government has confirmed a hit."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Strikes across Iraq kill 42",
+   "start": 266.98,
+   "end": 304.97,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-130015"
+   ],
+   "lines": [
+    {
+     "t": 266.98,
+     "w": "C",
+     "x": "Across the border from Iran, authorities in Iraq say strikes since dawn have killed forty-two people and wounded a hundred and sixty-five. They were aimed at the Popular Mobilization Forces, which Iran backs. Neither the US nor Israel has publicly claimed them."
+    },
+    {
+     "t": 284.19,
+     "w": "M",
+     "x": "In Ukraine, Russian attacks have cut power across seven regions, and there are emergency blackouts in and around Kyiv."
+    },
+    {
+     "t": 292.11,
+     "w": "C",
+     "x": "Meanwhile, China condemned the strikes on Iran and called for an immediate halt. Italy's prime minister, Giorgia Meloni, wants an emergency summit of European leaders by video."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Oil up 10.9%, Bitcoin down 5.3% in a day",
+   "start": 304.97,
+   "end": 363.57,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-140014",
+    "https://citadelwire.com/posts/2027-01-02-123258"
+   ],
+   "lines": [
+    {
+     "t": 304.97,
+     "w": "M",
+     "x": "Eddie is on the markets desk, and with those ports emptying, we'll start with oil. What's changed since seven o'clock?"
+    },
+    {
+     "t": 311.91,
+     "w": "P",
+     "x": "Brent crude has risen by a little under a dollar since then, Miles. At nine this morning it was about ninety-nine dollars and forty-nine cents a barrel, up ten point nine percent in twenty-four hours."
+    },
+    {
+     "t": 324.01,
+     "w": "P",
+     "x": "Bitcoin is at about forty-six thousand, nine hundred dollars, down five point three percent in a day. Citadel Wire's morning report says the move followed liquidations of leveraged long positions. Those are bets on a higher price, made with borrowed money."
+    },
+    {
+     "t": 339.81,
+     "w": "P",
+     "x": "Gold is down six tenths of a percent, at around thirty-five hundred and sixty-one dollars an ounce. The S&P 500 is down one point three percent in Citadel Wire's feed, at about seventy-one hundred and sixty."
+    },
+    {
+     "t": 353.35,
+     "w": "P",
+     "x": "The ten-year Treasury yield is up about six hundredths of a percentage point, at five point two two percent. That's where prices stand, Claire."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Hackers hijack business WhatsApp accounts",
+   "start": 363.57,
+   "end": 414.01,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-140014",
+    "https://citadelwire.com/posts/2027-01-02-120015",
+    "https://citadelwire.com/posts/2027-01-02-070015"
+   ],
+   "lines": [
+    {
+     "t": 363.57,
+     "w": "C",
+     "x": "If your bank messages you on WhatsApp, this next story matters. Jade, on the tech desk, what are these attackers doing?"
+    },
+    {
+     "t": 371.85,
+     "w": "T",
+     "x": "They're sending messages from the real phone numbers of banks, stores and government agencies, Claire. The security firm CloudSEK says they've collected more than twenty-three thousand, nine hundred access tokens for WhatsApp Business. That's according to The Hacker News."
+    },
+    {
+     "t": 386.66,
+     "w": "M",
+     "x": "So would a fake message look any different from a real one?"
+    },
+    {
+     "t": 390.25,
+     "w": "T",
+     "x": "Not by the sender. It shows up under the organization's real name, in the same chat you already have with them."
+    },
+    {
+     "t": 396.9,
+     "w": "T",
+     "x": "The war could reach the internet as well. A senior Iranian official told Reuters that undersea cables in neighboring states are now on its target list if the attacks go on. Citadel Wire says six live cables run through the Strait of Hormuz. Miles, back to you."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Next: what Trump says about the strikes",
+   "start": 414.01,
+   "end": 481.72,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-135438",
+    "https://citadelwire.com/posts/2027-01-02-123258",
+    "https://citadelwire.com/posts/2027-01-02-010014"
+   ],
+   "lines": [
+    {
+     "t": 414.01,
+     "w": "M",
+     "x": "Here's what we're watching next. President Trump's news conference at Mar-a-Lago was scheduled for nine this morning. Citadel Wire had not yet published a report on it when we put this show together."
+    },
+    {
+     "t": 424.87,
+     "w": "C",
+     "x": "Tomorrow, the new Congress convenes with Democrats in control, and their leaders have pledged a vote to stop the war. Iran's airspace closure is due to run out at three thirty in the morning, Eastern, unless it's extended."
+    },
+    {
+     "t": 438.94,
+     "w": "M",
+     "x": "The US flight ban over eastern Cuba is due to expire tomorrow afternoon at two. Then futures trading reopens in the evening."
+    },
+    {
+     "t": 447.18,
+     "w": "C",
+     "x": "That wraps up the ten AM edition of BW1 News. You can read every one of these stories in full at Citadel Wire. I'm Claire."
+    },
+    {
+     "t": 456.36,
+     "w": "M",
+     "x": "And I'm Miles. The next update is at noon, when Nora and Theo will be here to follow the president's remarks and those emptying Gulf ports. Enjoy your Saturday, freaks."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 46898.5,
+  "btcChg": -5.2823,
+  "gold": 3560.55,
+  "goldChg": -0.56,
+  "brent": 99.4935,
+  "brentChg": 10.9416,
+  "spx": 7160.75,
+  "spxChg": -1.295,
+  "us10y": 5.22395,
+  "us10yChg": 1.0865,
+  "block": 982771,
+  "ts": 1798898447174
+ },
+ "agenda": [
+  {
+   "ts": 1798965000000,
+   "text": "Iran's airspace closure is due to expire, unless it's extended."
+  },
+  {
+   "ts": 1799002800000,
+   "text": "The US flight ban over eastern Cuba is due to expire."
+  },
+  {
+   "ts": 1799017200000,
+   "text": "US futures trading reopens after the New Year's holiday."
+  }
+ ]
+}

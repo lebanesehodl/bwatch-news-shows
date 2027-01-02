@@ -1,0 +1,385 @@
+{
+ "made": 1798728079210,
+ "edition": "10 AM",
+ "shift": "morning",
+ "hosts": [
+  "Claire",
+  "Miles"
+ ],
+ "dur": 477.76,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 40.14,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "M",
+     "x": "Iran accuses Israel of killing two of its scientists with a truck bomb near Tehran."
+    },
+    {
+     "t": 6.63,
+     "w": "C",
+     "x": "A new US law requires passenger planes to carry technology that shows other aircraft nearby."
+    },
+    {
+     "t": 13.15,
+     "w": "M",
+     "x": "And the US embassy in Cuba tells Americans to think about leaving."
+    },
+    {
+     "t": 22.13,
+     "w": "C",
+     "x": "Good morning, freaks, and welcome to the ten AM edition of BW1 News. It's Thursday, December thirty-first, New Year's Eve. I'm Claire."
+    },
+    {
+     "t": 31.81,
+     "w": "M",
+     "x": "I'm Miles. Our news comes from Citadel Wire, and the first story this hour is a new accusation from Iran."
+    }
+   ]
+  },
+  {
+   "id": "iran",
+   "desk": "world",
+   "title": "Iran accuses Israel of killing 2 scientists",
+   "start": 40.14,
+   "end": 100.22,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-130013",
+    "https://citadelwire.com/posts/2026-12-31-123238",
+    "https://citadelwire.com/posts/2026-12-31-110013"
+   ],
+   "lines": [
+    {
+     "t": 40.14,
+     "w": "M",
+     "x": "It concerns a bombing on December twentieth, in Safadasht, a town west of Tehran. Al Jazeera reports that a pick-up truck was used in the attack, and that Iran says Israel was behind it."
+    },
+    {
+     "t": 51.86,
+     "w": "C",
+     "x": "Who were the two men who died?"
+    },
+    {
+     "t": 53.92,
+     "w": "M",
+     "x": "One was a chemical engineer, Aliasghar Abhari. The other was a scientist named Reza Shahrabi Farahani, who was twenty-seven. Axios identifies Farahani as the head of a chemical company, and links him to Iran's chemical weapons program."
+    },
+    {
+     "t": 69.36,
+     "w": "C",
+     "x": "Has Israel said anything about it?"
+    },
+    {
+     "t": 71.57,
+     "w": "M",
+     "x": "It hasn't claimed responsibility. If Iran's account is confirmed, this would be the first targeted killing inside the country since the ceasefire in April."
+    },
+    {
+     "t": 80.92,
+     "w": "C",
+     "x": "The accusation arrives on a tense day. Israel's security cabinet is due to meet, with the country's forces on heightened alert, while President Trump considers new strikes on Iran. Citadel Wire still hasn't reported a decision from him, or any outcome from that cabinet meeting."
+    }
+   ]
+  },
+  {
+   "id": "planes",
+   "desk": "world",
+   "title": "New US law requires aircraft proximity tech",
+   "start": 100.22,
+   "end": 129.44,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-130013"
+   ],
+   "lines": [
+    {
+     "t": 100.22,
+     "w": "M",
+     "x": "President Trump has signed a new aviation safety law. Claire, what will airlines have to do?"
+    },
+    {
+     "t": 106.3,
+     "w": "C",
+     "x": "Passenger planes will need technology that displays other aircraft nearby. That's according to Channel News Asia."
+    },
+    {
+     "t": 113.22,
+     "w": "M",
+     "x": "And this goes back to the collision in January of last year?"
+    },
+    {
+     "t": 116.48,
+     "w": "C",
+     "x": "It does. An American Airlines regional jet and a US Army Black Hawk helicopter collided in midair, and people were killed. That crash prompted the new legislation."
+    }
+   ]
+  },
+  {
+   "id": "cuba",
+   "desk": "world",
+   "title": "US embassy: consider leaving Cuba",
+   "start": 129.44,
+   "end": 175.44,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-070013",
+    "https://citadelwire.com/posts/2026-12-31-020013"
+   ],
+   "lines": [
+    {
+     "t": 129.44,
+     "w": "M",
+     "x": "In Cuba, the US embassy is advising American citizens to consider leaving the island. The Guardian reports that the advice follows Monday's American military strikes."
+    },
+    {
+     "t": 139.71,
+     "w": "C",
+     "x": "Can people get a flight out at the moment?"
+    },
+    {
+     "t": 141.9,
+     "w": "M",
+     "x": "Several airlines suspended their flights after the attacks. Channel News Asia says some of those services have since started again."
+    },
+    {
+     "t": 149.75,
+     "w": "C",
+     "x": "Cuba's president, Miguel Díaz-Canel, vowed yesterday never to surrender. He called the bombing of a naval shipyard \"totally ridiculous,\" and denied that Cuba is a security threat to the United States."
+    },
+    {
+     "t": 162.89,
+     "w": "M",
+     "x": "A United Nations committee, meanwhile, has told Cuba to locate a missing opposition leader, Manuel Cuesta Morúa, by January thirteenth. He was seized after Monday's strikes."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Small-boat crossings to UK fall 38%",
+   "start": 175.44,
+   "end": 234.85,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-140014",
+    "https://citadelwire.com/posts/2026-12-31-120014",
+    "https://citadelwire.com/posts/2026-12-31-070013"
+   ],
+   "lines": [
+    {
+     "t": 175.44,
+     "w": "C",
+     "x": "Britain's Home Office says small-boat arrivals fell thirty-eight percent this year, to the lowest number in six years. Officials credit operations against smugglers, and say the weather doesn't explain it, because arrivals were also down on days with good conditions."
+    },
+    {
+     "t": 192.08,
+     "w": "M",
+     "x": "China detained about a hundred and sixty people this year in a crackdown on unregistered churches. That figure comes from a Guardian review of rights data, which also found that more than a dozen were formally arrested."
+    },
+    {
+     "t": 204.82,
+     "w": "C",
+     "x": "China's president, Xi Jinping, says the economy should grow by about four point six percent for the year. Channel News Asia reports that exports kept growth up, while spending at home was weak and the property downturn continued."
+    },
+    {
+     "t": 219.8,
+     "w": "M",
+     "x": "And in Greece, the government has barred cabinet ministers from testifying at an appeal trial over the Predator spyware. The Guardian says it cited national security laws. The opposition party Pasok has condemned the decision."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Bitcoin up 3.7%, oil 4.4%; S&P down 1.1%",
+   "start": 234.85,
+   "end": 310.72,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-140014",
+    "https://citadelwire.com/posts/2026-12-31-110013",
+    "https://citadelwire.com/posts/2026-12-31-080013",
+    "https://citadelwire.com/posts/2026-12-31-123238"
+   ],
+   "lines": [
+    {
+     "t": 234.85,
+     "w": "M",
+     "x": "It's the last trading day of the year, and Eddie has the prices at the markets desk. What do the last twenty-four hours look like?"
+    },
+    {
+     "t": 241.96,
+     "w": "P",
+     "x": "These prices are from just before nine thirty, Miles. Brent crude is up four point four percent in a day, at about eighty-nine dollars and twenty-five cents a barrel. Bitcoin is up three point seven percent, at about fifty thousand, seven hundred and eighty dollars."
+    },
+    {
+     "t": 257.67,
+     "w": "P",
+     "x": "Gold is up one point two percent, at about thirty-five hundred and eighty-nine dollars an ounce. The S&P 500 is down one point one percent, at about seventy-three hundred and five. The ten-year Treasury yield is five point one six percent, up about nine hundredths of a point."
+    },
+    {
+     "t": 275.22,
+     "w": "C",
+     "x": "Is the war with Iran showing up in the gas market as well, Eddie?"
+    },
+    {
+     "t": 278.81,
+     "w": "P",
+     "x": "It is in China. The shipping site gCaptain reports that Chinese imports of liquefied natural gas are heading for an eight-year low, and says high prices caused by the war have reduced demand."
+    },
+    {
+     "t": 291.4,
+     "w": "P",
+     "x": "In the US, the number of active drilling rigs ended the year at six hundred and fourteen, up about twelve percent. Baker Hughes data shows it's the first annual gain since 2022. And South Korea's won rose about eight and a half percent against the dollar this year. Back to you, Claire."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Researcher: pull funds from privacy tools",
+   "start": 310.72,
+   "end": 373.74,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-142653",
+    "https://citadelwire.com/posts/2026-12-31-120014",
+    "https://citadelwire.com/posts/2026-12-30-231740"
+   ],
+   "lines": [
+    {
+     "t": 310.72,
+     "w": "C",
+     "x": "A researcher is telling people to move their money out of three crypto privacy services, right away. Jade has that at the tech desk. What is he worried about?"
+    },
+    {
+     "t": 320.8,
+     "w": "T",
+     "x": "He's worried about the math that protects them, Claire. Justin Drake works at the Ethereum Foundation, and he's speaking for himself here. He says Tornado Cash, Railgun and Privacy Pools could plausibly be drained within days or weeks, and he estimates about five hundred million dollars is exposed."
+    },
+    {
+     "t": 338.69,
+     "w": "C",
+     "x": "How solid is his evidence?"
+    },
+    {
+     "t": 340.8,
+     "w": "T",
+     "x": "He hasn't published any. There's no paper and no proof, and he describes his own evidence as \"trust me bro.\" He also reports no thefts so far. But yesterday, five US agencies did put this same type of encryption on their list for immediate action."
+    },
+    {
+     "t": 356.95,
+     "w": "T",
+     "x": "There's also a data exposure at 37signals, the company behind Basecamp and the email service Hey. It says an internal key was left public by mistake for more than a year, and somebody used it to get at data from about seventy-six thousand accounts."
+    }
+   ]
+  },
+  {
+   "id": "code",
+   "desk": "code",
+   "title": "GitHub patches a flaw in Actions",
+   "start": 373.74,
+   "end": 417.56,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-130013",
+    "https://citadelwire.com/posts/2026-12-31-090013"
+   ],
+   "lines": [
+    {
+     "t": 373.74,
+     "w": "C",
+     "x": "What do developers need to know before the holiday?"
+    },
+    {
+     "t": 376.7,
+     "w": "T",
+     "x": "GitHub says it rushed to fix a potential flaw that could have let attackers compromise some Actions workflows. Its technology chief says the company acted as soon as it found the problem, and that Actions was briefly disrupted."
+    },
+    {
+     "t": 389.7,
+     "w": "T",
+     "x": "If you use Vim in a terminal, update it. BleepingComputer reports that a booby-trapped text file can run commands on your machine, and attack code is already public. You want 9.2.1608, or later."
+    },
+    {
+     "t": 403.38,
+     "w": "T",
+     "x": "And Ruby 4.1.0 is out. The Register says it cut memory use by sixteen percent in a Rails benchmark, and it adds encryption designed to withstand quantum computers. Miles, that's the list from me."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "markets",
+   "title": "Next: markets close out 2026",
+   "start": 417.56,
+   "end": 477.76,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-123238",
+    "https://citadelwire.com/posts/2026-12-30-151514"
+   ],
+   "lines": [
+    {
+     "t": 417.56,
+     "w": "M",
+     "x": "Later this morning, US natural gas storage numbers are due at ten thirty Eastern. At noon, Mizuho Bank in Japan begins its fifty-four-hour shutdown of online and mobile banking."
+    },
+    {
+     "t": 429.26,
+     "w": "C",
+     "x": "Bond trading in the US has a recommended early finish at two this afternoon, and stocks close at four. Both markets are shut tomorrow for New Year's Day. The new copper tariff starts just after midnight."
+    },
+    {
+     "t": 442.13,
+     "w": "M",
+     "x": "That's the ten AM edition of BW1 News, and you'll find these stories in full at Citadel Wire. I'm Miles."
+    },
+    {
+     "t": 449.68,
+     "w": "C",
+     "x": "And I'm Claire. Nora and Theo have your next update at noon, as that Mizuho shutdown begins. They'll also be following Israel's security cabinet, and any decision on Iran. Happy New Year, freaks."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 50780.5,
+  "btcChg": 3.6972,
+  "gold": 3589.45,
+  "goldChg": 1.2396,
+  "brent": 89.251,
+  "brentChg": 4.4397,
+  "spx": 7305.05,
+  "spxChg": -1.1469,
+  "us10y": 5.15875,
+  "us10yChg": 1.6903,
+  "block": 982475,
+  "ts": 1798727250363
+ },
+ "agenda": [
+  {
+   "ts": 1798731000000,
+   "text": "Weekly US natural gas storage figures."
+  },
+  {
+   "ts": 1798736400000,
+   "text": "Japan's Mizuho Bank takes its online and mobile banking offline for 54 hours."
+  },
+  {
+   "ts": 1798743600000,
+   "text": "Recommended early close for US bond trading."
+  },
+  {
+   "ts": 1798750800000,
+   "text": "US stocks close for the last time in 2026."
+  },
+  {
+   "ts": 1798779660000,
+   "text": "A 15% US tariff on refined copper imports takes effect."
+  },
+  {
+   "ts": 1798837260000,
+   "text": "The 48-hour New Year's truce between Russia and Ukraine is due to end."
+  }
+ ]
+}

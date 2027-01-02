@@ -1,0 +1,391 @@
+{
+ "made": 1798890265986,
+ "edition": "7 AM",
+ "shift": "morning",
+ "hosts": [
+  "Claire",
+  "Miles"
+ ],
+ "dur": 488.93,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 41.48,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "Iran confirms that its underground nuclear site at Fordow was hit overnight."
+    },
+    {
+     "t": 6.43,
+     "w": "M",
+     "x": "American embassies in two countries come under drone attack, and the US stops guarding ships in the Strait of Hormuz."
+    },
+    {
+     "t": 13.98,
+     "w": "C",
+     "x": "And the White House releases its intelligence report on Iran. One word from the president's case is missing."
+    },
+    {
+     "t": 25.7,
+     "w": "C",
+     "x": "Good morning, freaks. It's Saturday, January second, and this is the seven AM edition of BW1 News. I'm Claire."
+    },
+    {
+     "t": 34.09,
+     "w": "M",
+     "x": "And I'm Miles. A lot has changed in the war overnight, and we have it all from Citadel Wire."
+    }
+   ]
+  },
+  {
+   "id": "iran",
+   "desk": "world",
+   "title": "Strikes hit Iran's Fordow nuclear site",
+   "start": 41.48,
+   "end": 110.34,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-100015",
+    "https://citadelwire.com/posts/2027-01-02-054718",
+    "https://citadelwire.com/posts/2027-01-02-080014"
+   ],
+   "lines": [
+    {
+     "t": 41.48,
+     "w": "C",
+     "x": "Iran's nuclear agency has confirmed that American and Israeli strikes hit Fordow. That's the uranium enrichment plant it built underground. Tehran has notified the International Atomic Energy Agency."
+    },
+    {
+     "t": 54.84,
+     "w": "M",
+     "x": "Is there any sign of a radiation leak?"
+    },
+    {
+     "t": 57.11,
+     "w": "C",
+     "x": "Iranian officials say there's been no increase in radiation outside the site. What isn't clear is how much damage was done below ground."
+    },
+    {
+     "t": 66.05,
+     "w": "M",
+     "x": "And the campaign covers most of the country. The head of Iran's Red Crescent says more than twenty-seven of its thirty-one provinces were struck in the opening hours. On the first day of the war, last February, it was seventeen."
+    },
+    {
+     "t": 79.48,
+     "w": "C",
+     "x": "There's no nationwide count of the dead. State television reported four civilians killed in Bandar Abbas, among them a fifteen-year-old and a one-year-old."
+    },
+    {
+     "t": 89.48,
+     "w": "M",
+     "x": "President Trump is talking about what could be next. He told Fox News that a strike on Pickaxe Mountain, another site linked to the nuclear program, is highly likely."
+    },
+    {
+     "t": 99.53,
+     "w": "C",
+     "x": "As for Iran's supreme leader, Mojtaba Khamenei, there was still no confirmation early this morning of whether he survived Friday's strike in Mashhad."
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "desk": "world",
+   "title": "Drones strike US embassies in two capitals",
+   "start": 110.34,
+   "end": 176.55,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-090015",
+    "https://citadelwire.com/posts/2027-01-02-060015",
+    "https://citadelwire.com/posts/2027-01-02-100015",
+    "https://citadelwire.com/posts/2027-01-02-080014"
+   ],
+   "lines": [
+    {
+     "t": 110.34,
+     "w": "M",
+     "x": "Iran's response is being felt across the region. In Saudi Arabia, drones struck the US embassy in Riyadh three times today. A Western diplomat told the news agency AFP that a fire broke out there."
+    },
+    {
+     "t": 123.42,
+     "w": "C",
+     "x": "And in Iraq, the military says the American embassy in Baghdad came under five drone attacks this morning. Strikes in Iraq also killed at least ten members of the Popular Mobilization Forces, according to that group."
+    },
+    {
+     "t": 136.83,
+     "w": "M",
+     "x": "There's been a death in Dubai, too. Local authorities say debris from an air-defense interception hit a building. One person was killed, and two others were wounded."
+    },
+    {
+     "t": 146.9,
+     "w": "C",
+     "x": "Iran's Revolutionary Guard also claims missile and drone strikes on US bases in four Gulf countries."
+    },
+    {
+     "t": 154.02,
+     "w": "M",
+     "x": "What should people know if they're due to fly through the Gulf today?"
+    },
+    {
+     "t": 157.22,
+     "w": "C",
+     "x": "Expect disruption. Emirates has reopened check-in at Dubai after suspending it overnight. British Airways canceled today's flights from London to Tel Aviv, Dubai, Amman and Doha. And Washington has issued level four travel warnings for six countries in the region."
+    }
+   ]
+  },
+  {
+   "id": "hormuz",
+   "desk": "world",
+   "title": "US stops protecting ships in Hormuz",
+   "start": 176.55,
+   "end": 220.19,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-090015",
+    "https://citadelwire.com/posts/2027-01-02-060015"
+   ],
+   "lines": [
+    {
+     "t": 176.55,
+     "w": "M",
+     "x": "Now to the shipping lanes. The US military has suspended its security support for vessels crossing the Strait of Hormuz. Bloomberg reports that, citing sources in oil and gas shipping."
+    },
+    {
+     "t": 187.99,
+     "w": "C",
+     "x": "Did they say when it might come back?"
+    },
+    {
+     "t": 190.21,
+     "w": "M",
+     "x": "They gave no timeline. Officials advised companies not to make the crossing at all, and said they couldn't guarantee the safety of ships or their crews."
+    },
+    {
+     "t": 199.46,
+     "w": "C",
+     "x": "There's a deadline this morning as well. The Revolutionary Guard has announced a ban on oil tankers docking at terminals in the Gulf and the Gulf of Oman. It starts at eight thirty, Eastern."
+    },
+    {
+     "t": 211.02,
+     "w": "M",
+     "x": "It says any terminal that defies the order will be treated as a legitimate target. That came on Iranian state television."
+    }
+   ]
+  },
+  {
+   "id": "report",
+   "desk": "world",
+   "title": "Iran report doesn't mention fentanyl",
+   "start": 220.19,
+   "end": 262.66,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-060015"
+   ],
+   "lines": [
+    {
+     "t": 220.19,
+     "w": "C",
+     "x": "Back in Washington, the White House has now put out a document to support the president's reasons for these strikes. It's an intelligence report on Iran's chemical weapons, and much of it is blacked out."
+    },
+    {
+     "t": 232.39,
+     "w": "M",
+     "x": "He'd said that Iran was plotting to spread fentanyl through the air over cities. Does the report back that up?"
+    },
+    {
+     "t": 238.7,
+     "w": "C",
+     "x": "The word fentanyl doesn't appear in any part that can be read. The report does suggest Iran had enough of an unnamed chemical to arm a weapon within weeks. But it doesn't show the evidence for that."
+    },
+    {
+     "t": 251.37,
+     "w": "M",
+     "x": "A week before the strikes, Israel's prime minister, Gadi Eisenkot, told reporters that the threat from Iranian chemical weapons was neither direct nor immediate."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "New Year truce in Ukraine ends in barrage",
+   "start": 262.66,
+   "end": 300.6,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-080014",
+    "https://citadelwire.com/posts/2027-01-02-070015",
+    "https://citadelwire.com/posts/2027-01-02-110015"
+   ],
+   "lines": [
+    {
+     "t": 262.66,
+     "w": "C",
+     "x": "Elsewhere, the New Year truce in Ukraine is over, and Russia attacked overnight with guided missiles and more than a hundred drones. That's from Ukraine's military, which says it stopped ninety-two of them."
+    },
+    {
+     "t": 275.83,
+     "w": "M",
+     "x": "In the city of Sumy, a strike hit a nine-story apartment building. Eleven people were injured, two of them children. Ukraine also says sixteen civilians were killed during the forty-eight-hour truce itself."
+    },
+    {
+     "t": 289.28,
+     "w": "C",
+     "x": "And in northern Colombia, an airstrike on a trafficking group killed at least thirty-one people on Friday, the country's president says. That's from Al Jazeera."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Oil up 9.5%, Bitcoin down 4.8% in a day",
+   "start": 300.6,
+   "end": 363.3,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-110015"
+   ],
+   "lines": [
+    {
+     "t": 300.6,
+     "w": "M",
+     "x": "Let's turn to the markets desk and the price of oil, which has moved again overnight. Eddie, where does it stand?"
+    },
+    {
+     "t": 307.26,
+     "w": "P",
+     "x": "Brent crude was at about ninety-eight dollars and sixty-two cents a barrel at six this morning, Miles. That's up nine and a half percent in twenty-four hours. At our last update, it was about ninety-five dollars."
+    },
+    {
+     "t": 319.41,
+     "w": "P",
+     "x": "Bitcoin is at about forty-seven thousand, one hundred and seventy dollars, down four point eight percent in a day. Gold is down six tenths of a percent, at roughly thirty-five hundred and fifty-eight dollars an ounce."
+    },
+    {
+     "t": 332.57,
+     "w": "P",
+     "x": "The S&P 500 is down one point three percent in Citadel Wire's feed, at about seventy-one hundred and sixty. The ten-year Treasury yield is up five hundredths of a percentage point, at five point two two percent."
+    },
+    {
+     "t": 346.17,
+     "w": "C",
+     "x": "South Korea lifted its cap on gasoline prices yesterday. Is it already thinking about bringing it back?"
+    },
+    {
+     "t": 352.66,
+     "w": "P",
+     "x": "It says it may, if the strikes push crude prices higher. That's according to the Yonhap news agency. Claire, that's the markets desk."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "A second hacking kit targets iPhones",
+   "start": 363.3,
+   "end": 418.87,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-040014",
+    "https://citadelwire.com/posts/2027-01-02-070015"
+   ],
+   "lines": [
+    {
+     "t": 363.3,
+     "w": "C",
+     "x": "There's a reason to update your iPhone this morning. Jade has it on the tech desk. What have researchers found?"
+    },
+    {
+     "t": 369.54,
+     "w": "T",
+     "x": "They've found a second hacking kit aimed at iPhones, Claire, and it's spreading through compromised websites. It's called QuietFrame, and it goes after phones on the first versions of iOS 27. The targets are saved passwords, photos and app data."
+    },
+    {
+     "t": 384.53,
+     "w": "M",
+     "x": "Is it actually managing to steal any of that?"
+    },
+    {
+     "t": 387.28,
+     "w": "T",
+     "x": "Not at the moment. The researcher who identified it, Matt Kirkland, says bugs in the kit are blocking the theft. But his firm's data shows more than fifty thousand web hosts serving up iPhone attacks, compared with twenty-seven in August."
+    },
+    {
+     "t": 401.79,
+     "w": "T",
+     "x": "The flaws it uses are already patched, and researchers urge people to install iOS 27.3. In India, Starlink, Jio and OneWeb now have licenses for satellite internet, but they're still waiting for spectrum. Miles, over to you."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Next: Trump speaks on Iran at 9 AM",
+   "start": 418.87,
+   "end": 488.93,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-023616",
+    "https://citadelwire.com/posts/2027-01-02-060015",
+    "https://citadelwire.com/posts/2027-01-02-024240"
+   ],
+   "lines": [
+    {
+     "t": 418.87,
+     "w": "M",
+     "x": "Here's what to watch today. Iran's ban on tankers is due to start at eight thirty, Eastern. Half an hour later, President Trump holds his news conference at Mar-a-Lago."
+    },
+    {
+     "t": 429.12,
+     "w": "C",
+     "x": "Tomorrow, the new Congress takes office, with Democrats in control. The US flight ban over eastern Cuba is due to expire at two in the afternoon, and futures trading reopens at six."
+    },
+    {
+     "t": 441.73,
+     "w": "M",
+     "x": "One reminder for anyone running the Bitcoin wallet Alby Hub. Citadel Wire has had no new word overnight on how funds were drained from users, and security channels were advising people to shut the hub down and move what's left to a separate wallet."
+    },
+    {
+     "t": 456.62,
+     "w": "C",
+     "x": "You've been listening to the seven AM edition of BW1 News. The full stories are at Citadel Wire. I'm Claire."
+    },
+    {
+     "t": 464.52,
+     "w": "M",
+     "x": "And I'm Miles. We'll both be back at ten AM with what the president says about Iran, and the latest on that tanker ban. Have a good morning, freaks."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 47173.5,
+  "btcChg": -4.8096,
+  "gold": 3557.95,
+  "goldChg": -0.6409,
+  "brent": 98.6245,
+  "brentChg": 9.4928,
+  "spx": 7162.55,
+  "spxChg": -1.2906,
+  "us10y": 5.21725,
+  "us10yChg": 0.9569,
+  "block": 982756,
+  "ts": 1798887648160
+ },
+ "agenda": [
+  {
+   "ts": 1798896600000,
+   "text": "Iran's ban on oil tankers docking at Gulf terminals is due to start."
+  },
+  {
+   "ts": 1798898400000,
+   "text": "President Trump holds a news conference on Iran at Mar-a-Lago."
+  },
+  {
+   "ts": 1799002800000,
+   "text": "The US flight ban over eastern Cuba is due to expire."
+  },
+  {
+   "ts": 1799017200000,
+   "text": "US futures trading reopens after the New Year's holiday."
+  }
+ ]
+}

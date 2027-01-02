@@ -1,0 +1,365 @@
+{
+ "made": 1798803532742,
+ "edition": "7 AM",
+ "shift": "morning",
+ "hosts": [
+  "Claire",
+  "Miles"
+ ],
+ "dur": 474.71,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 38.56,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "More than forty people are dead after an avalanche hit a village in Indian-administered Kashmir."
+    },
+    {
+     "t": 7.28,
+     "w": "M",
+     "x": "President Trump says there's nothing imminent when it comes to new strikes on Iran."
+    },
+    {
+     "t": 12.18,
+     "w": "C",
+     "x": "And there's an upgrade to install if you run a Bitcoin Lightning node."
+    },
+    {
+     "t": 20.96,
+     "w": "C",
+     "x": "Good morning, freaks. It's Friday, January first, 2027, and you're listening to the seven AM edition of BW1 News. I'm Claire."
+    },
+    {
+     "t": 30.96,
+     "w": "M",
+     "x": "And I'm Miles. Our news comes from Citadel Wire, and we begin with that avalanche in Kashmir."
+    }
+   ]
+  },
+  {
+   "id": "kashmir",
+   "desk": "all",
+   "title": "Kashmir avalanche kills more than 40",
+   "start": 38.56,
+   "end": 81.85,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-110014"
+   ],
+   "lines": [
+    {
+     "t": 38.56,
+     "w": "C",
+     "x": "The avalanche buried homes in a village in the Gurez valley, in Indian-administered Kashmir. The BBC reports that more than forty people were killed, and dozens are still missing."
+    },
+    {
+     "t": 50.26,
+     "w": "M",
+     "x": "Is that number settled, Claire? There's been a higher one, too."
+    },
+    {
+     "t": 54.06,
+     "w": "C",
+     "x": "It isn't settled. Earlier, a federal minister put the death toll at sixty-five."
+    },
+    {
+     "t": 59.76,
+     "w": "M",
+     "x": "What do we know about the rescue?"
+    },
+    {
+     "t": 61.64,
+     "w": "C",
+     "x": "Poor weather kept rescue helicopters from landing. But the Indian Army has opened a route to the area, and more than a hundred people have been evacuated."
+    },
+    {
+     "t": 70.78,
+     "w": "M",
+     "x": "Word of the disaster was slow to get out, because communications were down. In Bandipora, people have protested over what they say were failures by officials."
+    }
+   ]
+  },
+  {
+   "id": "bitcoin",
+   "desk": "bitcoin",
+   "title": "Lightning node software fixes a stall bug",
+   "start": 81.85,
+   "end": 128.55,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-080014"
+   ],
+   "lines": [
+    {
+     "t": 81.85,
+     "w": "M",
+     "x": "Turning to Bitcoin, a security flaw has been made public in LND, which is software for running a node on the Lightning payment network. New versions fix it."
+    },
+    {
+     "t": 91.6,
+     "w": "C",
+     "x": "What could an attacker do with it?"
+    },
+    {
+     "t": 93.71,
+     "w": "M",
+     "x": "They could cut a node off from routing updates, which is the information it uses to find a path for payments. It took about a thousand malformed messages, and it cost nothing in on-chain fees. The node stayed stuck until somebody restarted it."
+    },
+    {
+     "t": 108.0,
+     "w": "C",
+     "x": "So which versions do people need to check for?"
+    },
+    {
+     "t": 110.88,
+     "w": "M",
+     "x": "The main attack affected versions 0.19.0 through 0.20.5. The fix is in 0.20.6 and 0.21.0. The details were posted on the developer forum Delving Bitcoin, and node operators are being urged to upgrade."
+    }
+   ]
+  },
+  {
+   "id": "iran",
+   "desk": "world",
+   "title": "Trump: 'nothing imminent' on Iran strikes",
+   "start": 128.55,
+   "end": 192.88,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-050014",
+    "https://citadelwire.com/posts/2027-01-01-020014",
+    "https://citadelwire.com/posts/2027-01-01-100014"
+   ],
+   "lines": [
+    {
+     "t": 128.55,
+     "w": "C",
+     "x": "There's a new signal from President Trump on Iran. He says there is, quote, nothing imminent on fresh American strikes. The Financial Times and Al Jazeera reported the remarks."
+    },
+    {
+     "t": 140.12,
+     "w": "M",
+     "x": "It follows a day of speculation that attacks were about to resume. And some Republicans are warning him not to widen the conflict, according to The New York Times."
+    },
+    {
+     "t": 149.4,
+     "w": "C",
+     "x": "What's happening on the diplomatic side?"
+    },
+    {
+     "t": 151.6,
+     "w": "M",
+     "x": "Axios reports that five foreign ministers from the region plan to be in Tehran on Sunday for talks."
+    },
+    {
+     "t": 157.75,
+     "w": "C",
+     "x": "In Britain, that war is now showing up in household bills. A new cap on energy prices started today in England, Scotland and Wales, and bills on variable tariffs are going up twenty-six percent."
+    },
+    {
+     "t": 171.29,
+     "w": "M",
+     "x": "How much is that for a typical home?"
+    },
+    {
+     "t": 173.44,
+     "w": "C",
+     "x": "The BBC puts it at two thousand, one hundred and sixty-six pounds a year, up from about seventeen hundred. It ties the increase to gas costs and the Iran war. On Monday, the government starts sending one-off payments of a hundred pounds to more than twenty million households."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Sudan calls Ethiopia an aggressor state",
+   "start": 192.88,
+   "end": 263.65,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-080014",
+    "https://citadelwire.com/posts/2027-01-01-090014",
+    "https://citadelwire.com/posts/2027-01-01-070014",
+    "https://citadelwire.com/posts/2027-01-01-100014"
+   ],
+   "lines": [
+    {
+     "t": 192.88,
+     "w": "M",
+     "x": "Sudan has declared Ethiopia an aggressor state. Al Jazeera reports that five drones hit a hotel in the border city of Gadarif on Thursday, killing three people, including the journalist El Tayib Hassan. Sudan says a paramilitary group, the Rapid Support Forces, attacked from Ethiopian soil. Ethiopia denies being involved."
+    },
+    {
+     "t": 214.66,
+     "w": "C",
+     "x": "The New Year's truce between Russia and Ukraine is still in effect, according to the US military's European Command, with no long-range strikes reported. But Ukraine's military counts more than fifty-seven hundred Russian violations, and says six civilians were killed."
+    },
+    {
+     "t": 231.57,
+     "w": "M",
+     "x": "In Kharkiv, the mayor says a Russian drone strike killed a child."
+    },
+    {
+     "t": 236.04,
+     "w": "C",
+     "x": "United Nations peacekeepers have started to leave southern Lebanon. France 24 reports that about seventy-five hundred troops will withdraw over twelve months. The mission had been there since 1978, and its mandate ran out last night."
+    },
+    {
+     "t": 251.56,
+     "w": "M",
+     "x": "And on Cuba, CBS News says Secretary of State Marco Rubio has spoken by phone with a grandson of the former leader Raúl Castro, following Monday's American strikes."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Bitcoin down 2.6%, oil up 0.8% in a day",
+   "start": 263.65,
+   "end": 337.09,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-110014",
+    "https://citadelwire.com/posts/2027-01-01-090014",
+    "https://citadelwire.com/posts/2027-01-01-050014"
+   ],
+   "lines": [
+    {
+     "t": 263.65,
+     "w": "C",
+     "x": "For this morning's prices, we go to Eddie at the markets desk. US stock and bond markets are closed today, so what do the latest numbers show?"
+    },
+    {
+     "t": 272.44,
+     "w": "P",
+     "x": "The biggest change is in Bitcoin, Claire. It's down two point six percent from a day earlier, at about forty-nine thousand, five hundred and sixty dollars. All of these prices are from six this morning, Eastern."
+    },
+    {
+     "t": 285.48,
+     "w": "P",
+     "x": "Brent crude is up eight tenths of a percent, at about ninety dollars a barrel. Gold is also up eight tenths of a percent, at roughly thirty-five hundred and eighty-one dollars an ounce."
+    },
+    {
+     "t": 296.39,
+     "w": "P",
+     "x": "The S&P 500 is down six tenths of a percent, at about seventy-two hundred and fifty-six. The ten-year Treasury yield is up about four hundredths of a percentage point, at five point one seven percent."
+    },
+    {
+     "t": 309.35,
+     "w": "M",
+     "x": "There's also a court ruling in China on the property developer Evergrande. What was decided, Eddie?"
+    },
+    {
+     "t": 315.22,
+     "w": "P",
+     "x": "The Financial Times reports that the court declared its onshore unit bankrupt. Evergrande defaulted on its offshore bonds in 2021."
+    },
+    {
+     "t": 323.83,
+     "w": "P",
+     "x": "And Britain has a new carbon charge on imports such as steel, cement and fertilizer. The Guardian says payments begin in May of 2028. That's the markets desk, Miles."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Claude chat titles went to an outside firm",
+   "start": 337.09,
+   "end": 410.53,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-043610",
+    "https://citadelwire.com/posts/2027-01-01-110014"
+   ],
+   "lines": [
+    {
+     "t": 337.09,
+     "w": "M",
+     "x": "Our next story is about privacy, and it concerns anyone who uses the AI assistant Claude. Jade is on the tech desk. What has its maker, Anthropic, admitted?"
+    },
+    {
+     "t": 347.78,
+     "w": "T",
+     "x": "It says it unintentionally sent the titles of people's chats, projects and artifacts to an outside company, Miles. That company is Sift, which works on fraud prevention. It went on from June of 2024 through December of 2026."
+    },
+    {
+     "t": 362.81,
+     "w": "C",
+     "x": "Was it only the titles, or the conversations as well?"
+    },
+    {
+     "t": 366.62,
+     "w": "T",
+     "x": "Anthropic says full conversations weren't shared. But it acknowledges that a title can repeat a user's own words. Page addresses went too, and in limited cases, location data from phones. The company hasn't said how many accounts were affected."
+    },
+    {
+     "t": 381.96,
+     "w": "T",
+     "x": "The notice came about a day after a researcher, David Bellamy, published evidence of it. Anthropic's head of engineering has apologized and promised a full audit. To get the fix, refresh any open Claude tabs, restart the desktop app, and update the phone app."
+    },
+    {
+     "t": 397.75,
+     "w": "T",
+     "x": "And China has published a draft of its first comprehensive law on artificial intelligence. The Financial Times says it calls on developers to control extreme risks. Claire, back to you."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Next: Cuba flight ban and truce due to end",
+   "start": 410.53,
+   "end": 474.71,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-153313",
+    "https://citadelwire.com/posts/2027-01-01-050014",
+    "https://citadelwire.com/posts/2027-01-01-090014"
+   ],
+   "lines": [
+    {
+     "t": 410.53,
+     "w": "C",
+     "x": "Here's what's on the calendar for New Year's Day. At two this afternoon, Eastern, the US flight ban over eastern Cuba is due to expire. At about four, so is the truce between Russia and Ukraine. A third one is set for January sixth and seventh."
+    },
+    {
+     "t": 426.64,
+     "w": "M",
+     "x": "In California, the Rose Parade won't be held today. A storm has pushed it to tomorrow, and the BBC says that's the first weather delay in its hundred and thirty-seven years. A tornado also touched down northeast of Los Angeles on Thursday."
+    },
+    {
+     "t": 441.37,
+     "w": "C",
+     "x": "That brings us to the end of the seven AM edition. You can read more on every story at Citadel Wire. I'm Claire."
+    },
+    {
+     "t": 449.07,
+     "w": "M",
+     "x": "And I'm Miles. We'll both be back at ten AM with any news from the rescue in Kashmir, and the latest on that truce. Thanks for starting the year with BW1 News."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 49561.5,
+  "btcChg": -2.6124,
+  "gold": 3580.85,
+  "goldChg": 0.8122,
+  "brent": 90.0525,
+  "brentChg": 0.8336,
+  "spx": 7256.45,
+  "spxChg": -0.6184,
+  "us10y": 5.1695,
+  "us10yChg": 0.7464,
+  "block": 982611,
+  "ts": 1798801248123
+ },
+ "agenda": [
+  {
+   "ts": 1798830000000,
+   "text": "The US flight ban over eastern Cuba is due to expire."
+  },
+  {
+   "ts": 1798837200000,
+   "text": "The 48-hour New Year's truce between Russia and Ukraine is due to end."
+  }
+ ]
+}

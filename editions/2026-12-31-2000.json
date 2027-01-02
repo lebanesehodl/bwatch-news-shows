@@ -1,0 +1,380 @@
+{
+ "made": 1798763975129,
+ "edition": "8 PM",
+ "shift": "night",
+ "hosts": [
+  "Elena",
+  "James"
+ ],
+ "dur": 504.14,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 41.78,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "President Trump raises the tariff on Canadian cars to thirty-five percent."
+    },
+    {
+     "t": 6.32,
+     "w": "M",
+     "x": "The Justice Department is told to look at a Cold War law, and whether it applies to people with ties to Cuba's government."
+    },
+    {
+     "t": 14.4,
+     "w": "C",
+     "x": "And on the last day of the year, a startup with a four-person team puts out one very large AI model."
+    },
+    {
+     "t": 25.92,
+     "w": "M",
+     "x": "Good evening, freaks. This is BW1 News, with the eight PM edition for Thursday, December thirty-first. I'm James."
+    },
+    {
+     "t": 34.52,
+     "w": "C",
+     "x": "And I'm Elena. Our news comes from Citadel Wire, and we'll start at the Canadian border."
+    }
+   ]
+  },
+  {
+   "id": "canada",
+   "desk": "world",
+   "title": "US tariff on Canadian cars rises to 35%",
+   "start": 41.78,
+   "end": 106.56,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-230014",
+    "https://citadelwire.com/posts/2026-12-31-220013"
+   ],
+   "lines": [
+    {
+     "t": 41.78,
+     "w": "C",
+     "x": "The president has signed a proclamation that puts a thirty-five percent tariff on passenger vehicles from Canada, and on core auto parts, too. He's citing Canada's own twenty-five percent duties on American autos, which have been in place since April of 2025."
+    },
+    {
+     "t": 58.29,
+     "w": "M",
+     "x": "Is there any break for parts that fall under the North American trade deal?"
+    },
+    {
+     "t": 62.56,
+     "w": "C",
+     "x": "A partial one. If a Canadian core part qualifies under that deal, the duty only applies to the share of it that wasn't made in the United States."
+    },
+    {
+     "t": 72.05,
+     "w": "M",
+     "x": "Citadel Wire says the two countries' parts networks are so closely tied that plants across North America could see higher production costs right away."
+    },
+    {
+     "t": 82.36,
+     "w": "C",
+     "x": "A second proclamation today offers relief from tariffs on imported cars, engines and manufacturing gear, for companies that expand production in the US. What do they have to do, James?"
+    },
+    {
+     "t": 94.19,
+     "w": "M",
+     "x": "They'd have to commit to start building or upgrading by the end of 2027, buy more American core parts, and keep up production at their existing factories."
+    }
+   ]
+  },
+  {
+   "id": "cuba",
+   "desk": "world",
+   "title": "Trump orders review of a 1954 law over Cuba",
+   "start": 106.56,
+   "end": 176.85,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-231013",
+    "https://citadelwire.com/posts/2026-12-31-230014",
+    "https://citadelwire.com/posts/2026-12-31-213013"
+   ],
+   "lines": [
+    {
+     "t": 106.56,
+     "w": "M",
+     "x": "Monday's American strikes on Havana are now having an effect on law enforcement at home. In a memo tonight, the president told the Justice Department to review the Communist Control Act, a law from 1954."
+    },
+    {
+     "t": 120.94,
+     "w": "C",
+     "x": "What exactly is he asking the department to do?"
+    },
+    {
+     "t": 124.08,
+     "w": "M",
+     "x": "To work out whether people and organizations involved with Cuba's government could be liable under that law, and to make enforcement a priority where it's legally appropriate. The memo brings no charges, and it doesn't name anyone."
+    },
+    {
+     "t": 139.6,
+     "w": "C",
+     "x": "It does allege that Havana has run a campaign of subversion in the US for decades, including spying and support for left-wing terrorism. Citadel Wire notes that no evidence is attached."
+    },
+    {
+     "t": 152.22,
+     "w": "M",
+     "x": "Politico reported earlier that the White House was looking at this law after the Democratic Socialists of America condemned the strikes. The memo itself doesn't mention that group."
+    },
+    {
+     "t": 164.1,
+     "w": "C",
+     "x": "Any prosecution would face a hard test in court. Citadel Wire says judges have historically limited enforcement to actual violent plots, and not political speech."
+    }
+   ]
+  },
+  {
+   "id": "washington",
+   "desk": "world",
+   "title": "Chief justice urges respect for the courts",
+   "start": 176.85,
+   "end": 215.49,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-000013",
+    "https://citadelwire.com/posts/2026-12-31-220013"
+   ],
+   "lines": [
+    {
+     "t": 176.85,
+     "w": "C",
+     "x": "The courts are also the subject of a warning from Chief Justice John Roberts. In his year-end report, he cautions against what he calls \"inappropriate political influence\" over the Supreme Court."
+    },
+    {
+     "t": 189.26,
+     "w": "M",
+     "x": "Who is that message aimed at?"
+    },
+    {
+     "t": 191.36,
+     "w": "C",
+     "x": "The New York Times and Politico say he's urging both President Trump and Congress to show more respect for the judiciary."
+    },
+    {
+     "t": 198.98,
+     "w": "M",
+     "x": "The US also has a new acting ambassador to the United Nations. It's Lee Zeldin, who keeps his job running the Environmental Protection Agency. Mike Waltz moves from the UN to White House press secretary tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Pakistan: 23 soldiers killed in clashes",
+   "start": 215.49,
+   "end": 263.91,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-220013",
+    "https://citadelwire.com/posts/2026-12-31-190013"
+   ],
+   "lines": [
+    {
+     "t": 215.49,
+     "w": "M",
+     "x": "In Pakistan, the military says twenty-three soldiers and forty-five militants have been killed in clashes near the Afghan border. Eighteen of those soldiers died when separatists with armed quadcopters struck a post in Balochistan."
+    },
+    {
+     "t": 231.73,
+     "w": "C",
+     "x": "The Baloch Liberation Army has claimed two attacks there. The other five soldiers were killed during three days of raids in South Waziristan. It's been Pakistan's deadliest year in over a decade."
+    },
+    {
+     "t": 244.34,
+     "w": "M",
+     "x": "Ukraine's president has removed the head of the State Bureau of Investigation, Oleksii Sukachov. Ukrinform says it follows a media investigation that linked his brother to thirty apartments in Kharkiv, bought in 2018 for far less than market prices."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "S&P 500 ends 2026 up 6.1%",
+   "start": 263.91,
+   "end": 340.88,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-220013",
+    "https://citadelwire.com/posts/2027-01-01-000013",
+    "https://citadelwire.com/posts/2026-12-31-213013"
+   ],
+   "lines": [
+    {
+     "t": 263.91,
+     "w": "C",
+     "x": "The final numbers for the year are in for American stocks, and Finley has them at the markets desk. Where did the S&P 500 finish?"
+    },
+    {
+     "t": 272.4,
+     "w": "P",
+     "x": "It ended 2026 up six point one percent, Elena, its smallest annual gain since 2022. It fell in each of the last four sessions. The New York Times and the Financial Times say the year's climb stopped because of rising interest rates, and doubts about AI spending."
+    },
+    {
+     "t": 291.91,
+     "w": "P",
+     "x": "Now the prices as of seven o'clock this evening, all compared with a day earlier. The S&P 500 is down one point one percent, at about seventy-two hundred and forty-six. Brent crude is up six percent, at about ninety dollars and fifty cents a barrel."
+    },
+    {
+     "t": 308.42,
+     "w": "P",
+     "x": "Gold is up one point seven percent, at about thirty-five hundred and eighty-two dollars an ounce. Bitcoin is down one point two percent, at about forty-nine thousand, four hundred dollars."
+    },
+    {
+     "t": 320.13,
+     "w": "M",
+     "x": "And what about government bonds, Finley?"
+    },
+    {
+     "t": 322.69,
+     "w": "P",
+     "x": "The ten-year Treasury yield is five point one nine percent, up about a seventh of a percentage point in a day. It was on track for its first year-end close above five percent since 2001. US markets are closed tomorrow for the holiday. James, back to you."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "SpaceX launches its Grok 5 AI model",
+   "start": 340.88,
+   "end": 404.2,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-000013",
+    "https://citadelwire.com/posts/2026-12-31-230014"
+   ],
+   "lines": [
+    {
+     "t": 340.88,
+     "w": "M",
+     "x": "SpaceX has a new AI model out, and Jade is following it at the tech desk. Who gets to use this one?"
+    },
+    {
+     "t": 348.13,
+     "w": "T",
+     "x": "For now, James, it's a beta test for Ultra subscribers and people who've been invited. It's called Grok 5, and it's aimed at coding, engineering and knowledge work. SpaceX says its first replies arrive about sixty percent faster."
+    },
+    {
+     "t": 362.52,
+     "w": "C",
+     "x": "How does it measure up against the other big models?"
+    },
+    {
+     "t": 365.38,
+     "w": "T",
+     "x": "The testing firm Artificial Analysis ranks it fourth on its intelligence index. Claude Opus 5.6, Fable 5.2 and GPT-6.3 Astra are ahead of it, and Gemini 4 Neon is behind it."
+    },
+    {
+     "t": 379.53,
+     "w": "T",
+     "x": "Today was also the deadline for eight big tech companies to hire outside safety auditors, under a voluntary deal with the White House. The director of national intelligence, Jay Clayton, told Semafor that they all met it."
+    },
+    {
+     "t": 392.74,
+     "w": "T",
+     "x": "They include OpenAI, Anthropic, Google, Meta and SpaceX. Next, AI company chiefs are due at a hearing in Congress in January."
+    }
+   ]
+  },
+  {
+   "id": "code",
+   "desk": "code",
+   "title": "Four-person startup releases huge AI model",
+   "start": 404.2,
+   "end": 451.24,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-222110"
+   ],
+   "lines": [
+    {
+     "t": 404.2,
+     "w": "C",
+     "x": "Let's get to that four-person team from the top of the show. What did they make, Jade?"
+    },
+    {
+     "t": 408.93,
+     "w": "T",
+     "x": "A model with almost two point seven trillion parameters, and anyone can download it. The startup is River AI, led by xAI co-founder Igor Babuschkin. River says it took about sixty days, and roughly seven and a half million dollars of computing."
+    },
+    {
+     "t": 424.68,
+     "w": "M",
+     "x": "Could somebody run that at home?"
+    },
+    {
+     "t": 426.69,
+     "w": "T",
+     "x": "No, it needs a whole cluster of machines. It also isn't a chatbot yet, just the raw base model. River says it beats a DeepSeek base model on several tests, but nobody has independently confirmed those scores."
+    },
+    {
+     "t": 440.47,
+     "w": "T",
+     "x": "Developers should read the license, too. Any model trained with River's weights needs a name that starts with River-1. That's the last item from me, Elena."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Next: copper tariff at 12:01 AM Eastern",
+   "start": 451.24,
+   "end": 504.14,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-123238",
+    "https://citadelwire.com/posts/2026-12-31-213013"
+   ],
+   "lines": [
+    {
+     "t": 451.24,
+     "w": "C",
+     "x": "Here's what's coming up. The fifteen percent US tariff on refined copper starts at one minute past midnight, Eastern time. It's set to double in 2028."
+    },
+    {
+     "t": 461.79,
+     "w": "M",
+     "x": "Tomorrow at about four in the afternoon, Eastern, the New Year's truce between Russia and Ukraine is due to end."
+    },
+    {
+     "t": 469.58,
+     "w": "C",
+     "x": "That wraps up the eight PM edition of BW1 News. All of these stories are at Citadel Wire. I'm Elena."
+    },
+    {
+     "t": 477.2,
+     "w": "M",
+     "x": "And I'm James. We'll both be back at eleven PM with our last show of 2026, and we'll keep following those tariffs on Canadian cars. Enjoy your evening, freaks."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 49384.5,
+  "btcChg": -1.2152,
+  "gold": 3582.35,
+  "goldChg": 1.65,
+  "brent": 90.4825,
+  "brentChg": 5.9837,
+  "spx": 7246.35,
+  "spxChg": -1.0508,
+  "us10y": 5.1897,
+  "us10yChg": 2.803,
+  "block": 982538,
+  "ts": 1798761653643
+ },
+ "agenda": [
+  {
+   "ts": 1798779660000,
+   "text": "A 15% US tariff on refined copper imports takes effect."
+  },
+  {
+   "ts": 1798830000000,
+   "text": "The US flight ban over eastern Cuba is due to expire."
+  },
+  {
+   "ts": 1798837200000,
+   "text": "The 48-hour New Year's truce between Russia and Ukraine is due to end."
+  }
+ ]
+}

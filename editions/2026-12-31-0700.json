@@ -1,0 +1,357 @@
+{
+ "made": 1798717234737,
+ "edition": "7 AM",
+ "shift": "morning",
+ "hosts": [
+  "Claire",
+  "Miles"
+ ],
+ "dur": 475.5,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 42.24,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "Iran says its forces are prepared for new American strikes, and cities in Israel open their public shelters."
+    },
+    {
+     "t": 8.67,
+     "w": "M",
+     "x": "Chinese cars are now banned from the US market by law, until at least 2042."
+    },
+    {
+     "t": 14.61,
+     "w": "C",
+     "x": "And about sixty people are feared dead after an avalanche in Kashmir."
+    },
+    {
+     "t": 24.22,
+     "w": "C",
+     "x": "Good morning, freaks. It's Thursday, December thirty-first, the last day of the year, and this is the seven AM edition of BW1 News. I'm Claire."
+    },
+    {
+     "t": 34.48,
+     "w": "M",
+     "x": "And I'm Miles. Everything you'll hear this morning comes from Citadel Wire, and we begin with Iran."
+    }
+   ]
+  },
+  {
+   "id": "iran",
+   "desk": "world",
+   "title": "Iran says its forces are 'loaded and locked'",
+   "start": 42.24,
+   "end": 103.34,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-110013",
+    "https://citadelwire.com/posts/2026-12-31-012213"
+   ],
+   "lines": [
+    {
+     "t": 42.24,
+     "w": "C",
+     "x": "Iran's foreign minister, Abbas Araghchi, issued a warning to Washington today. He says his country's armed forces are \"loaded and locked\" if the US strikes again, and that the wider Middle East would be at risk."
+    },
+    {
+     "t": 56.2,
+     "w": "M",
+     "x": "What are we seeing in Israel this morning?"
+    },
+    {
+     "t": 58.42,
+     "w": "C",
+     "x": "Several Israeli cities have opened their public shelters. The broadcaster DW reports that they did it ahead of a meeting of Prime Minister Gadi Eisenkot's security cabinet."
+    },
+    {
+     "t": 69.26,
+     "w": "M",
+     "x": "And has President Trump decided anything since his own meeting last night?"
+    },
+    {
+     "t": 73.27,
+     "w": "C",
+     "x": "Citadel Wire hasn't reported a decision. The New York Times reported last night that he was seriously weighing a new round of major strikes. Officials told reporters that nothing was final, and that the timing and scale were still unclear."
+    },
+    {
+     "t": 88.41,
+     "w": "M",
+     "x": "Congress could weigh in soon as well. Hakeem Jeffries, the incoming Democratic leader in the House, is promising a vote to curb further military action. It could come as early as Tuesday, two days after Democrats take control."
+    }
+   ]
+  },
+  {
+   "id": "trade",
+   "desk": "world",
+   "title": "US bans Chinese cars until at least 2042",
+   "start": 103.34,
+   "end": 161.31,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-050013",
+    "https://citadelwire.com/posts/2026-12-31-040013",
+    "https://citadelwire.com/posts/2026-12-31-080013"
+   ],
+   "lines": [
+    {
+     "t": 103.34,
+     "w": "C",
+     "x": "There's a run of new trade measures from Washington, and the first one is about cars. Miles, how far does this ban go?"
+    },
+    {
+     "t": 111.44,
+     "w": "M",
+     "x": "It covers importing, making and selling Chinese vehicles in the US, along with related technology. The White House says President Trump has signed it into law, and it lasts until at least 2042."
+    },
+    {
+     "t": 124.06,
+     "w": "C",
+     "x": "The law also covers cars from Russia, Iran and North Korea. The BBC reports that China's embassy in Washington has denounced the law as protectionism."
+    },
+    {
+     "t": 135.26,
+     "w": "M",
+     "x": "The president has also ordered a tariff on refined copper from abroad. It's fifteen percent starting tomorrow, and thirty percent a year after that. The White House says rising imports, and shrinking smelting capacity at home, threaten defense and the power grid."
+    },
+    {
+     "t": 151.36,
+     "w": "C",
+     "x": "Trading partners could still negotiate on that one. And tomorrow, South Africa and Rwanda will lose their duty-free access to the US."
+    }
+   ]
+  },
+  {
+   "id": "ukraine",
+   "desk": "world",
+   "title": "350 more Ukrainian prisoners come home",
+   "start": 161.31,
+   "end": 216.75,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-110013",
+    "https://citadelwire.com/posts/2026-12-31-060013",
+    "https://citadelwire.com/posts/2026-12-31-100013"
+   ],
+   "lines": [
+    {
+     "t": 161.31,
+     "w": "C",
+     "x": "In Ukraine, President Volodymyr Zelensky says another three hundred and fifty people have returned from Russian captivity today. It's the fourth round of a major prisoner exchange, and it comes during the New Year's truce."
+    },
+    {
+     "t": 175.1,
+     "w": "M",
+     "x": "The Guardian has been looking at Russia's newest attack drones. They're powered by jet engines, and can reach three hundred and seventy miles an hour. The paper says they rely heavily on engines from Chinese companies."
+    },
+    {
+     "t": 187.45,
+     "w": "C",
+     "x": "Doesn't China restrict exports like that?"
+    },
+    {
+     "t": 190.05,
+     "w": "M",
+     "x": "It tightened its rules in November, and these engines are above the limit where an export license is needed. Ukrainian investigators have still found them in the wreckage."
+    },
+    {
+     "t": 199.6,
+     "w": "C",
+     "x": "Farther north, Estonia's defense minister says Russia has started restoring abandoned runways from the Second World War, less than two hundred kilometers from the Estonian border. He believes they could be turned into bases for attack drones in under a month."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "About 60 feared dead in Kashmir avalanche",
+   "start": 216.75,
+   "end": 286.35,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-100013",
+    "https://citadelwire.com/posts/2026-12-31-050013",
+    "https://citadelwire.com/posts/2026-12-31-060013"
+   ],
+   "lines": [
+    {
+     "t": 216.75,
+     "w": "M",
+     "x": "In Indian-administered Kashmir, an avalanche buried homes in a village in the Gurez valley early today. The region's chief minister says around sixty people are feared dead."
+    },
+    {
+     "t": 227.7,
+     "w": "C",
+     "x": "The village had already been cut off for a week, by the heaviest snowfall in decades. Heavy snow has kept rescue helicopters from landing, so police and disaster teams are making their way in on foot."
+    },
+    {
+     "t": 240.8,
+     "w": "M",
+     "x": "In eastern Sudan, drone strikes on a hotel in the city of Gedaref killed an Al Jazeera cameraman, Al-Tayeb Hassan. The BBC reports that his colleagues were trying to evacuate him after a first hit, when a second drone struck his room."
+    },
+    {
+     "t": 255.5,
+     "w": "C",
+     "x": "Today is also the deadline Niger set for expelling its Mahamid Arab community. The Guardian says about thirty-seven thousand people have already crossed into Nigeria and Chad. Rights groups warn that thousands could be left stateless."
+    },
+    {
+     "t": 271.08,
+     "w": "M",
+     "x": "And the US has formally left UNESCO, the UN's cultural agency. It's the third American departure. UNESCO told Al Jazeera that Washington leaves with about seven hundred and fifty-seven million dollars unpaid."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Oil up 4.9%, Bitcoin 4.4%; S&P down 1.2%",
+   "start": 286.35,
+   "end": 363.81,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-100013",
+    "https://citadelwire.com/posts/2026-12-31-080013",
+    "https://citadelwire.com/posts/2026-12-31-090013"
+   ],
+   "lines": [
+    {
+     "t": 286.35,
+     "w": "C",
+     "x": "Eddie is at the markets desk with prices from just after six thirty this morning. How much has oil moved with all this talk about Iran?"
+    },
+    {
+     "t": 294.31,
+     "w": "P",
+     "x": "Brent crude is up four point nine percent over twenty-four hours, Claire, at about eighty-nine dollars and thirty-five cents a barrel. OilPrice ties the rise to reports that President Trump is weighing new strikes. For the year, Brent is up more than forty percent."
+    },
+    {
+     "t": 310.25,
+     "w": "P",
+     "x": "Bitcoin is up four point four percent in a day, at about fifty-one thousand and fifty dollars. Gold is up four tenths of a percent, at about thirty-five hundred and fifty-eight dollars an ounce. The S&P 500 is down one point two percent, at about seventy-three hundred and three."
+    },
+    {
+     "t": 328.01,
+     "w": "M",
+     "x": "What about interest rates? They were already above five percent."
+    },
+    {
+     "t": 331.98,
+     "w": "P",
+     "x": "The ten-year Treasury yield is five point one four percent, up about nine hundredths of a point in a day. CNBC connects that to the rise in oil, and says the yield is on track to end a year above five percent for the first time since 2001."
+    },
+    {
+     "t": 348.08,
+     "w": "P",
+     "x": "Copper in Shanghai rose nearly nine percent today, after that US tariff order, according to the BBC. And in Britain, the cap on household energy bills goes up twenty-six percent tomorrow. Miles, those are the numbers this morning."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Anthropic blocked an attack, Reuters reports",
+   "start": 363.81,
+   "end": 415.81,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-110013",
+    "https://citadelwire.com/posts/2026-12-31-100013",
+    "https://citadelwire.com/posts/2026-12-31-040013"
+   ],
+   "lines": [
+    {
+     "t": 363.81,
+     "w": "M",
+     "x": "Hackers stole code for some of Google's AI models this month, and now there's word of a similar attempt on another company. Jade is following it at the tech desk. Who was the target?"
+    },
+    {
+     "t": 374.65,
+     "w": "T",
+     "x": "It was Anthropic, Miles. Reuters has one source, who says the company detected the attack and blocked it. The report says there's no evidence of any stolen code, or of any material impact."
+    },
+    {
+     "t": 386.78,
+     "w": "T",
+     "x": "Google, meanwhile, is adding protection against future quantum computers to Android's encrypted connections. The Hacker News says it's coming to supported devices on Android 12 and newer."
+    },
+    {
+     "t": 397.72,
+     "w": "M",
+     "x": "And there's a figure for the year on crypto theft, Jade. How large is it?"
+    },
+    {
+     "t": 402.06,
+     "w": "T",
+     "x": "CNBC puts losses from hacks at a record nine point one billion dollars in 2026, more than triple the year before. Binance accounts for most of that. Claire, I'll leave you with the rest of the day."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Next: Mizuho goes offline at noon",
+   "start": 415.81,
+   "end": 475.5,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-30-151514",
+    "https://citadelwire.com/posts/2026-12-30-210014",
+    "https://citadelwire.com/posts/2026-12-30-220013",
+    "https://citadelwire.com/posts/2026-12-31-040013"
+   ],
+   "lines": [
+    {
+     "t": 415.81,
+     "w": "C",
+     "x": "On the calendar for this New Year's Eve, Japan's Mizuho Bank takes its online and mobile banking down at noon Eastern. It'll be off for fifty-four hours, as a precaution against cyberattacks."
+    },
+    {
+     "t": 428.4,
+     "w": "M",
+     "x": "The mandate of the UN peacekeepers in Lebanon also runs out today, with no direct successor in place. Tomorrow, the copper tariff begins, and the truce between Russia and Ukraine is due to end at about four in the afternoon."
+    },
+    {
+     "t": 442.24,
+     "w": "C",
+     "x": "You've been listening to the seven AM edition of BW1 News. All of these stories are at Citadel Wire. I'm Claire."
+    },
+    {
+     "t": 450.19,
+     "w": "M",
+     "x": "And I'm Miles. The next update is at ten AM, and we'll both be here for it, watching for any word from Israel's security cabinet. Have a safe New Year's Eve, freaks."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 51053.5,
+  "btcChg": 4.4039,
+  "gold": 3558.15,
+  "goldChg": 0.4276,
+  "brent": 89.349,
+  "brentChg": 4.8513,
+  "spx": 7302.75,
+  "spxChg": -1.2381,
+  "us10y": 5.1361,
+  "us10yChg": 1.8401,
+  "block": 982438,
+  "ts": 1798716067780
+ },
+ "agenda": [
+  {
+   "ts": 1798736400000,
+   "text": "Japan's Mizuho Bank takes its online and mobile banking offline for 54 hours."
+  },
+  {
+   "ts": 1798779600000,
+   "text": "A 15% US tariff on refined copper imports takes effect."
+  },
+  {
+   "ts": 1798790400000,
+   "text": "California's law on addictive social media features for users under 16 takes effect."
+  },
+  {
+   "ts": 1798837260000,
+   "text": "The 48-hour New Year's truce between Russia and Ukraine is due to end."
+  }
+ ]
+}

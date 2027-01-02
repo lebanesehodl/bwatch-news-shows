@@ -1,0 +1,393 @@
+{
+ "made": 1798861162807,
+ "edition": "11 PM",
+ "shift": "night",
+ "hosts": [
+  "Elena",
+  "James"
+ ],
+ "dur": 526.82,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 44.05,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "M",
+     "x": "Israel tells Washington it believes Iran's supreme leader was killed tonight. Nobody has confirmed it."
+    },
+    {
+     "t": 8.61,
+     "w": "C",
+     "x": "Bitcoin is being drained from people who use a popular Lightning wallet, and they're being urged to shut it down."
+    },
+    {
+     "t": 15.47,
+     "w": "M",
+     "x": "And the Democrats who are about to run Congress promise a binding vote to end the war with Iran."
+    },
+    {
+     "t": 26.87,
+     "w": "C",
+     "x": "Good evening, freaks. You've got the eleven PM edition of BW1 News, on Friday, January first, 2027. I'm Elena."
+    },
+    {
+     "t": 36.03,
+     "w": "M",
+     "x": "And I'm James. We take our news from Citadel Wire, and the past three hours have brought a lot of it."
+    }
+   ]
+  },
+  {
+   "id": "iran",
+   "desk": "world",
+   "title": "Israel believes Iran's leader was killed",
+   "start": 44.05,
+   "end": 128.84,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-032939",
+    "https://citadelwire.com/posts/2027-01-02-023616",
+    "https://citadelwire.com/posts/2027-01-02-022302"
+   ],
+   "lines": [
+    {
+     "t": 44.05,
+     "w": "C",
+     "x": "Israel has told the United States that it believes Iran's supreme leader, Ayatollah Mojtaba Khamenei, was killed in the first wave of strikes. Axios reported that just after ten tonight, Eastern."
+    },
+    {
+     "t": 56.83,
+     "w": "M",
+     "x": "How sure are they about that, Elena?"
+    },
+    {
+     "t": 59.26,
+     "w": "C",
+     "x": "They're still checking. Israel says it has strong indications that he was inside a compound in the city of Mashhad. A senior American official told Axios that the building was flattened, and that if he was in it, he's dead."
+    },
+    {
+     "t": 73.25,
+     "w": "M",
+     "x": "But as of about twenty-five past ten, neither government had confirmed a death, and Iran hadn't confirmed or denied one. President Trump told The New York Times that the odds are, in his words, fifty-fifty, maybe seventy-thirty."
+    },
+    {
+     "t": 90.02,
+     "w": "C",
+     "x": "He was talking about two men there. The other is General Ahmad Vahidi, who commands the Revolutionary Guard. Iranian officials told the Times that both were sheltering in a bunker in Mashhad when it was hit."
+    },
+    {
+     "t": 102.93,
+     "w": "M",
+     "x": "Iran's Fars News Agency reports two residential buildings flattened in that city. Its first count was at least two people dead, and twenty injured."
+    },
+    {
+     "t": 113.58,
+     "w": "C",
+     "x": "Iranian state television has reported one senior death. Press TV says that Saeed Jalili, an adviser to the supreme leader and a former nuclear negotiator, was killed in a strike, along with his family."
+    }
+   ]
+  },
+  {
+   "id": "bitcoin",
+   "desk": "bitcoin",
+   "title": "Bitcoin drained from Alby Hub wallets",
+   "start": 128.84,
+   "end": 198.71,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-024240"
+   ],
+   "lines": [
+    {
+     "t": 128.84,
+     "w": "M",
+     "x": "There's a warning tonight for anyone who runs Alby Hub, a Bitcoin wallet for the Lightning Network. Users say their funds are being taken without permission."
+    },
+    {
+     "t": 138.97,
+     "w": "C",
+     "x": "How much bitcoin has gone so far?"
+    },
+    {
+     "t": 141.34,
+     "w": "M",
+     "x": "Public blockchain records show one address has collected about four point three bitcoin since earlier today. That's roughly two hundred and four thousand dollars, in four hundred and thirty-five transactions."
+    },
+    {
+     "t": 154.29,
+     "w": "C",
+     "x": "And do we know how the attacker is getting in?"
+    },
+    {
+     "t": 157.06,
+     "w": "M",
+     "x": "Not yet. Most of the first victims had their wallets hosted on Alby's cloud service, but some people who host their own, linked to an Alby account, report losses as well. As of about a quarter to ten, Alby hadn't put out a statement."
+    },
+    {
+     "t": 173.73,
+     "w": "C",
+     "x": "So what are people being told to do in the meantime?"
+    },
+    {
+     "t": 177.05,
+     "w": "M",
+     "x": "Users and security channels advise them to disconnect any linked apps, close the Lightning channels, and shut the hub down. Then use the twelve recovery words to move what's left into a separate wallet. The group Bitcoin Vietnam says there's no evidence of a wider flaw in Lightning itself."
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "desk": "world",
+   "title": "Attacks and alerts spread across the region",
+   "start": 198.71,
+   "end": 259.39,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-030014",
+    "https://citadelwire.com/posts/2027-01-02-020015",
+    "https://citadelwire.com/posts/2027-01-02-023616"
+   ],
+   "lines": [
+    {
+     "t": 198.71,
+     "w": "C",
+     "x": "Coming back to the war, its effects are reaching several of Iran's neighbors tonight. Iraq's military says strikes hit four places, including a militia headquarters in Baghdad's Green Zone, and a Shiite hall in Karbala."
+    },
+    {
+     "t": 212.72,
+     "w": "M",
+     "x": "In Dubai, people heard explosions. Officials in the United Arab Emirates warned of a missile threat and told residents to take shelter. Jordan says it responded to missiles that crossed into its airspace."
+    },
+    {
+     "t": 227.14,
+     "w": "C",
+     "x": "We're learning more about the American side of this, too. James, what was the bomb they used?"
+    },
+    {
+     "t": 232.9,
+     "w": "M",
+     "x": "It's the largest non-nuclear bomb in the American arsenal. Two US officials told Axios it was dropped on a Revolutionary Guard base. It's the first time in a decade that it's been used."
+    },
+    {
+     "t": 245.84,
+     "w": "C",
+     "x": "This may go on for a while. The Associated Press and CNN report that US forces are prepared for days of strikes. And the president told the Times that he isn't looking for a deal."
+    }
+   ]
+  },
+  {
+   "id": "congress",
+   "desk": "world",
+   "title": "Democrats plan a binding vote on Iran war",
+   "start": 259.39,
+   "end": 311.15,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-004224",
+    "https://citadelwire.com/posts/2027-01-02-010014"
+   ],
+   "lines": [
+    {
+     "t": 259.39,
+     "w": "M",
+     "x": "In Washington, Democrats take control of Congress on Sunday, and they want to stop this war. The incoming House speaker, Hakeem Jeffries, says they'll move binding legislation early next week."
+    },
+    {
+     "t": 272.76,
+     "w": "C",
+     "x": "And Congressman Ro Khanna says he's working on articles of impeachment, over the strikes on both Iran and Cuba."
+    },
+    {
+     "t": 280.08,
+     "w": "M",
+     "x": "What reasons has the president given for attacking now?"
+    },
+    {
+     "t": 283.79,
+     "w": "C",
+     "x": "He accuses Iran of developing chemical weapons, with plans to spread fentanyl through the air over large cities. He also alleges a campaign to assassinate him, his cabinet and members of Congress."
+    },
+    {
+     "t": 296.82,
+     "w": "M",
+     "x": "He says he has declassified intelligence that proves it. But as of about twenty to eight tonight, the White House hadn't released any documents, or any evidence of a plan to attack a city."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Storm cuts power to 550,000 French homes",
+   "start": 311.15,
+   "end": 336.95,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-030014"
+   ],
+   "lines": [
+    {
+     "t": 311.15,
+     "w": "C",
+     "x": "Elsewhere in the world, Storm Éric has knocked out power to more than five hundred and fifty thousand homes in France. At least three people are injured, two of them seriously. Trains are canceled around the country."
+    },
+    {
+     "t": 324.82,
+     "w": "M",
+     "x": "Ukraine's gas company, Naftogaz, says Russia attacked its facilities five hundred and six times in 2026. That's more than double the year before."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Oil up 5.5%, Bitcoin down 4.2% in a day",
+   "start": 336.95,
+   "end": 401.48,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-032939",
+    "https://citadelwire.com/posts/2027-01-02-023616",
+    "https://citadelwire.com/posts/2027-01-02-010014"
+   ],
+   "lines": [
+    {
+     "t": 336.95,
+     "w": "C",
+     "x": "Oil has moved again since our last show. Finley is following it on the markets desk. What's the price of a barrel now?"
+    },
+    {
+     "t": 344.1,
+     "w": "P",
+     "x": "Brent crude was about ninety-five dollars and seventeen cents at half past ten, Elena. That's up five and a half percent from a day earlier."
+    },
+    {
+     "t": 352.5,
+     "w": "P",
+     "x": "Bitcoin is at about forty-seven thousand, two hundred and fifty dollars, down four point two percent in a day. That's almost unchanged from our eight o'clock show. Gold is down seven tenths of a percent, at roughly thirty-five hundred and fifty-four dollars an ounce."
+    },
+    {
+     "t": 368.58,
+     "w": "P",
+     "x": "The S&P 500 is also down seven tenths of a percent in Citadel Wire's feed, at about seventy-two hundred. The ten-year Treasury yield is up about five hundredths of a percentage point, at five point two two percent."
+    },
+    {
+     "t": 383.19,
+     "w": "M",
+     "x": "Are there many people trading on a holiday night, Finley?"
+    },
+    {
+     "t": 386.48,
+     "w": "P",
+     "x": "Citadel Wire calls it thin holiday trading. In Macau, gambling revenue for 2026 was thirty point six billion dollars, up a tenth of a percent on the year. James, back to you."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Iran's internet falls to 8% of normal",
+   "start": 401.48,
+   "end": 457.46,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-030014",
+    "https://citadelwire.com/posts/2027-01-02-032939",
+    "https://citadelwire.com/posts/2027-01-02-010014"
+   ],
+   "lines": [
+    {
+     "t": 401.48,
+     "w": "M",
+     "x": "One reason it's hard to know what is happening inside Iran is that the country has gone offline. Jade is on the tech desk. How complete is this blackout?"
+    },
+    {
+     "t": 412.22,
+     "w": "T",
+     "x": "It's nearly total, James. The monitoring group NetBlocks says connectivity dropped from around a hundred percent to just eight. Citadel Wire says that makes it harder to verify what's happened to the supreme leader."
+    },
+    {
+     "t": 425.06,
+     "w": "C",
+     "x": "There's some news from Taiwan tonight as well, isn't there?"
+    },
+    {
+     "t": 428.31,
+     "w": "T",
+     "x": "There is, and it's about artificial intelligence. Taiwan's government and private partners plan to invest a hundred billion dollars over ten years in AI systems of their own. That includes two gigawatts of computing capacity."
+    },
+    {
+     "t": 442.51,
+     "w": "T",
+     "x": "President William Lai also says the economy grew by more than thirteen percent in 2026, with record exports of over nine hundred billion dollars. The Taipei Times reported those figures. That's the tech news, Elena."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "world",
+   "title": "Next: Trump speaks on Iran at 9 AM",
+   "start": 457.46,
+   "end": 526.82,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-023616",
+    "https://citadelwire.com/posts/2027-01-02-010014",
+    "https://citadelwire.com/posts/2027-01-01-221104",
+    "https://citadelwire.com/posts/2027-01-01-123313"
+   ],
+   "lines": [
+    {
+     "t": 457.46,
+     "w": "C",
+     "x": "Now for what's coming up. The president holds a news conference at Mar-a-Lago at nine tomorrow morning, Eastern. The defense secretary, the CIA director and the chairman of the Joint Chiefs are due to be there."
+    },
+    {
+     "t": 470.24,
+     "w": "M",
+     "x": "Mr. Trump says that it could take twenty-four to forty-eight hours to find out whether Iran's supreme leader is dead."
+    },
+    {
+     "t": 478.07,
+     "w": "C",
+     "x": "On Sunday, the new Congress takes office, the flight ban over eastern Cuba is due to end at two in the afternoon, and US futures trading reopens at six."
+    },
+    {
+     "t": 488.83,
+     "w": "M",
+     "x": "That brings the eleven PM edition of BW1 News to a close. Every story is at Citadel Wire, if you want to read more. I'm James."
+    },
+    {
+     "t": 498.56,
+     "w": "C",
+     "x": "And I'm Elena. Claire and Miles have the next update, at seven AM. They'll follow the search for answers in Mashhad, the run-up to the president's news conference, and any word from Alby. Good night, freaks."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 47253.5,
+  "btcChg": -4.1667,
+  "gold": 3554.35,
+  "goldChg": -0.6998,
+  "brent": 95.1695,
+  "brentChg": 5.5398,
+  "spx": 7199.25,
+  "spxChg": -0.6904,
+  "us10y": 5.21825,
+  "us10yChg": 0.8981,
+  "block": 982705,
+  "ts": 1798860615615
+ },
+ "agenda": [
+  {
+   "ts": 1798898400000,
+   "text": "President Trump holds a news conference on Iran at Mar-a-Lago."
+  },
+  {
+   "ts": 1799002800000,
+   "text": "The US flight ban over eastern Cuba is due to expire."
+  },
+  {
+   "ts": 1799017200000,
+   "text": "US futures trading reopens after the New Year's holiday."
+  }
+ ]
+}

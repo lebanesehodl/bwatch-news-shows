@@ -1,0 +1,383 @@
+{
+ "made": 1798656898945,
+ "edition": "2 PM",
+ "shift": "afternoon",
+ "hosts": [
+  "Nora",
+  "Theo"
+ ],
+ "dur": 457.14,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 43.82,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "The US flight ban over eastern Cuba is due to run out at two o'clock, and there's no word yet on whether it'll be extended."
+    },
+    {
+     "t": 8.73,
+     "w": "M",
+     "x": "Thieves take tens of millions of dollars from an AI network, through code that had been flagged for serious problems."
+    },
+    {
+     "t": 15.98,
+     "w": "C",
+     "x": "And chip smugglers describe a pitch they heard: burn down a data center, and say the hardware was destroyed."
+    },
+    {
+     "t": 26.89,
+     "w": "C",
+     "x": "Good afternoon, freaks. You're with BW1 News for the two PM edition, on Wednesday, December thirtieth. I'm Nora."
+    },
+    {
+     "t": 34.13,
+     "w": "M",
+     "x": "And I'm Theo. It's been a quiet couple of hours at Citadel Wire, where our news comes from, so we've picked up some stories we hadn't brought you yet."
+    }
+   ]
+  },
+  {
+   "id": "cuba",
+   "desk": "world",
+   "title": "Eastern Cuba flight ban due to end at 2 PM",
+   "start": 43.82,
+   "end": 131.18,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-30-134612",
+    "https://citadelwire.com/posts/2026-12-29-211720"
+   ],
+   "lines": [
+    {
+     "t": 43.82,
+     "w": "C",
+     "x": "Two o'clock Eastern is a deadline for Cuba. That's when a US ban on American flights over the eastern end of the island is set to expire, unless the Federal Aviation Administration extends it."
+    },
+    {
+     "t": 55.66,
+     "w": "M",
+     "x": "Which places does it cover, and why are they still off limits?"
+    },
+    {
+     "t": 58.95,
+     "w": "C",
+     "x": "The zone takes in Santiago de Cuba and Guantanamo Bay, at every altitude. The agency's reason was ongoing military activity. The rest of Cuba, including Havana, reopened to US airlines yesterday, though American Airlines is staying away through January first."
+    },
+    {
+     "t": 75.84,
+     "w": "M",
+     "x": "Monday's US strike hit the port of Havana. Has there been any fighting since then?"
+    },
+    {
+     "t": 80.74,
+     "w": "C",
+     "x": "There hadn't been as of this morning, according to Citadel Wire. No more American strikes, and no Cuban retaliation. But Cuba's ambassador to Iran told Press TV that Havana would launch a military strike on the US if necessary. No such preparations have been observed on the island."
+    },
+    {
+     "t": 97.99,
+     "w": "M",
+     "x": "And diplomatically, the two sides can't even agree on whether they're talking."
+    },
+    {
+     "t": 102.38,
+     "w": "C",
+     "x": "They can't. President Trump says Secretary of State Marco Rubio is in contact with Cuban officials every day, even every hour. Havana flatly denies any talks since the strike. Cuba cut diplomatic ties on Monday, and the US embassy is still under a shelter-in-place alert."
+    },
+    {
+     "t": 118.92,
+     "w": "M",
+     "x": "Pope Leo has called for immediate dialogue that puts the Cuban people first. And in Washington, Congress is expected to vote next week on limiting the president's war powers."
+    }
+   ]
+  },
+  {
+   "id": "heist",
+   "desk": "tech",
+   "title": "$36 million theft freezes an AI network",
+   "start": 131.18,
+   "end": 214.19,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-30-133659"
+   ],
+   "lines": [
+    {
+     "t": 131.18,
+     "w": "M",
+     "x": "Here's a theft that raises a question about who checks the code. Bittensor is a blockchain network built for artificial intelligence, and it stopped running at about twenty past one this morning, Eastern time."
+    },
+    {
+     "t": 143.57,
+     "w": "C",
+     "x": "What did the attacker get away with?"
+    },
+    {
+     "t": 145.26,
+     "w": "M",
+     "x": "About two hundred and thirty thousand of the network's tokens, taken from large accounts. They were worth an estimated thirty-six to thirty-nine million dollars. A co-founder, Jacob Steeves, says some have been recovered and will be returned."
+    },
+    {
+     "t": 159.06,
+     "w": "C",
+     "x": "How does somebody empty an account that isn't theirs?"
+    },
+    {
+     "t": 161.86,
+     "w": "M",
+     "x": "Researchers traced it to a new feature that was meant to protect accounts from quantum computers. It let you attach a new key to an account by supplying a mathematical proof, without the owner's signature. The attacker found a way to abuse that."
+    },
+    {
+     "t": 176.15,
+     "w": "C",
+     "x": "And there had been a warning about that feature?"
+    },
+    {
+     "t": 178.27,
+     "w": "M",
+     "x": "There had, according to an outside developer who goes by Vadim. He says an automated reviewer flagged three serious problems, and the code was merged thirty-four minutes later, with no human reviewer on record. The network's own documents called it a prototype that shouldn't be deployed."
+    },
+    {
+     "t": 194.67,
+     "w": "C",
+     "x": "What do the people who run it say?"
+    },
+    {
+     "t": 196.36,
+     "w": "M",
+     "x": "Steeves points to a bug in outside software that Bittensor relied on. That bug was fixed on December fifteenth, but the network was still using the older version. He has pledged voluntary repayments over the coming weeks. As of this morning, there was no confirmed time for a restart."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "German power grid attacked daily, chief says",
+   "start": 214.19,
+   "end": 253.34,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-30-060014",
+    "https://citadelwire.com/posts/2026-12-30-000013",
+    "https://citadelwire.com/posts/2026-12-30-132714",
+    "https://citadelwire.com/posts/2026-12-30-040013"
+   ],
+   "lines": [
+    {
+     "t": 214.19,
+     "w": "C",
+     "x": "In Germany, the largest power network says it faces hostile attacks every single day. Its chief told the Financial Times that state actors are probably behind them."
+    },
+    {
+     "t": 224.47,
+     "w": "M",
+     "x": "Ukraine is about two hours from a ceasefire. The New Year's truce with Russia is due to begin at one minute past four, Eastern time. The last holiday pause, at Christmas, came hours after strikes that killed at least twenty people."
+    },
+    {
+     "t": 238.22,
+     "w": "C",
+     "x": "And North Korea has sent thousands of people to fortify its border with the South, with fences, mines and blockades. The Financial Times reports that. It comes as Kim Jong Un vows to reject South Korea unconditionally."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Oil down 3.1%, S&P 0.8%; Bitcoin up 0.6%",
+   "start": 253.34,
+   "end": 330.13,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-30-181202",
+    "https://citadelwire.com/posts/2026-12-30-132714",
+    "https://citadelwire.com/posts/2026-12-30-100012"
+   ],
+   "lines": [
+    {
+     "t": 253.34,
+     "w": "M",
+     "x": "The Federal Reserve is about to show how it reached its last decision on interest rates. Before we get to that, Allison has the latest prices at the markets desk. Where did things stand early this afternoon?"
+    },
+    {
+     "t": 265.81,
+     "w": "P",
+     "x": "These are from just after one, Eastern time, Theo, and all the changes are over twenty-four hours. Brent crude is down three point one percent, at about eighty-four dollars and eighty cents a barrel."
+    },
+    {
+     "t": 276.96,
+     "w": "P",
+     "x": "Gold is down nine tenths of a percent, at about thirty-five hundred and twenty-three dollars an ounce. The S&P 500 is down eight tenths of a percent, at about seventy-three hundred and twenty-six."
+    },
+    {
+     "t": 288.59,
+     "w": "P",
+     "x": "Bitcoin is up six tenths of a percent, at about forty-eight thousand, two hundred dollars. The ten-year Treasury yield is up about two hundredths of a point, at five point zero five percent."
+    },
+    {
+     "t": 299.01,
+     "w": "C",
+     "x": "And what is the Fed putting out at two o'clock, Allison?"
+    },
+    {
+     "t": 301.71,
+     "w": "P",
+     "x": "The minutes of its December meeting. That's when it raised its key rate to a range of four to four and a quarter percent. Citadel Wire says traders will be reading for any sign of another increase in late January."
+    },
+    {
+     "t": 312.82,
+     "w": "P",
+     "x": "One company deal to note. Samsung SDI is buying Stellantis out of a battery plant they share in Indiana. Yonhap says the forty-nine percent stake costs just over eight hundred and ten million dollars, and the sale is set for next June. Nora, that's where prices stand."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Chip smugglers describe plan to fake a fire loss",
+   "start": 330.13,
+   "end": 396.58,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-30-050012",
+    "https://citadelwire.com/posts/2026-12-30-070013",
+    "https://citadelwire.com/posts/2026-12-30-090012",
+    "https://citadelwire.com/posts/2026-12-29-213012"
+   ],
+   "lines": [
+    {
+     "t": 330.13,
+     "w": "C",
+     "x": "Now for that smuggling story from the top of the show. Jade is at the tech desk, and it involves Nvidia servers, South Korea, and a proposed fire. Who's telling this story?"
+    },
+    {
+     "t": 340.38,
+     "w": "T",
+     "x": "Two smugglers based in China, Nora, in a report from The Information. They say a seller overseas pitched them a scheme: burn down a data center in South Korea, report the Nvidia servers inside as destroyed, and move the hardware to China."
+    },
+    {
+     "t": 354.94,
+     "w": "M",
+     "x": "Did anyone actually go through with it?"
+    },
+    {
+     "t": 357.12,
+     "w": "T",
+     "x": "The report we have describes only a pitch. It doesn't say that a fire was ever set. The US restricts which chips can go to China, and new American rules on tracking them take effect on Saturday."
+    },
+    {
+     "t": 368.43,
+     "w": "T",
+     "x": "There's a deal in AI security, too. Sources told CTech that Entrust is buying a startup called PlainID, for about two hundred and fifty million dollars. Its software controls what AI agents are allowed to do inside a company."
+    },
+    {
+     "t": 382.87,
+     "w": "T",
+     "x": "And in India, Jio Financial Services has disclosed a cyber incident at its payments bank. Channel NewsAsia says Indian officials want banks to rehearse for attacks like that. Theo, it's back to you."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Next: Ukraine truce at 4, China data tonight",
+   "start": 396.58,
+   "end": 457.14,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-30-132714",
+    "https://citadelwire.com/posts/2026-12-30-151514"
+   ],
+   "lines": [
+    {
+     "t": 396.58,
+     "w": "M",
+     "x": "The next big moment on the calendar is that truce in Ukraine, just after four, Eastern time. More prisoner exchanges are expected tomorrow."
+    },
+    {
+     "t": 405.75,
+     "w": "C",
+     "x": "This evening, South Korea reports December inflation at six. At eight thirty, China's official figures will show whether its factories shrank for a third month in a row."
+    },
+    {
+     "t": 415.55,
+     "w": "M",
+     "x": "And at noon tomorrow, Eastern time, Japan's Mizuho Bank begins its New Year shutdown of online and mobile banking."
+    },
+    {
+     "t": 423.2,
+     "w": "C",
+     "x": "That wraps up the two PM edition of BW1 News. If you'd like the full reports, they're all at Citadel Wire. I'm Nora."
+    },
+    {
+     "t": 430.88,
+     "w": "M",
+     "x": "And I'm Theo. Nora and I will be back at five PM, with what the Fed's minutes said, what happened to that Cuba flight ban, and the first hour of the ceasefire. Thanks for being with us."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 48223.5,
+  "btcChg": 0.5914,
+  "gold": 3522.85,
+  "goldChg": -0.8681,
+  "brent": 84.7835,
+  "brentChg": -3.0525,
+  "spx": 7326.15,
+  "spxChg": -0.813,
+  "us10y": 5.04785,
+  "us10yChg": 0.3828,
+  "block": 982335,
+  "ts": 1798654364303
+ },
+ "agenda": [
+  {
+   "ts": 1798657200000,
+   "text": "The Federal Reserve publishes the minutes of its December meeting."
+  },
+  {
+   "ts": 1798657200000,
+   "text": "The US flight ban over eastern Cuba is due to expire."
+  },
+  {
+   "ts": 1798664460000,
+   "text": "A New Year's truce between Russia and Ukraine is due to begin."
+  },
+  {
+   "ts": 1798671600000,
+   "text": "South Korea publishes consumer inflation for December."
+  },
+  {
+   "ts": 1798680600000,
+   "text": "China publishes its official factory and services gauges for December."
+  },
+  {
+   "ts": 1798736400000,
+   "text": "Japan's Mizuho Bank takes its online and mobile banking offline for 54 hours."
+  },
+  {
+   "ts": 1798779600000,
+   "text": "The European Union's ban on Russian liquefied natural gas takes effect."
+  },
+  {
+   "ts": 1798866000000,
+   "text": "The AI chip export law takes effect, without President Trump's signature."
+  },
+  {
+   "ts": 1798952400000,
+   "text": "The new US Congress convenes, with Democrats in control of both chambers."
+  },
+  {
+   "ts": 1799125200000,
+   "text": "Deadline for the US futures regulator to comply with the order on single-stock perpetual futures."
+  },
+  {
+   "ts": 1799384400000,
+   "text": "Russia's criminal law on unregistered mining takes effect."
+  },
+  {
+   "ts": 1802149200000,
+   "text": "Five AI and tech chief executives testify to a House committee on AI safety."
+  }
+ ]
+}

@@ -1,0 +1,389 @@
+[
+ {
+  "id": "2027-01-02-1200",
+  "made": 1798908131595,
+  "edition": "Noon",
+  "hosts": [
+   "Nora",
+   "Theo"
+  ],
+  "dur": 468.45,
+  "titles": [
+   "Trump vows Iran strikes to 'total victory'",
+   "Gulf gas and oil shutdowns spread",
+   "UK says it doesn't support Iran strikes",
+   "Ukraine nuclear plant loses outside power",
+   "Oil up 10.3%, Bitcoin down 4.9% in a day",
+   "Claude starts age checks in three states"
+  ]
+ },
+ {
+  "id": "2027-01-02-1000",
+  "made": 1798900756083,
+  "edition": "10 AM",
+  "hosts": [
+   "Claire",
+   "Miles"
+  ],
+  "dur": 481.72,
+  "titles": [
+   "Israel strikes Iran's Natanz nuclear plant",
+   "Alby confirms hack of its Bitcoin wallets",
+   "Iranian attacks kill 12 in Riyadh",
+   "Gulf ports clear out as tanker ban begins",
+   "Strikes across Iraq kill 42",
+   "Oil up 10.9%, Bitcoin down 5.3% in a day",
+   "Hackers hijack business WhatsApp accounts"
+  ]
+ },
+ {
+  "id": "2027-01-02-0700",
+  "made": 1798890265986,
+  "edition": "7 AM",
+  "hosts": [
+   "Claire",
+   "Miles"
+  ],
+  "dur": 488.93,
+  "titles": [
+   "Strikes hit Iran's Fordow nuclear site",
+   "Drones strike US embassies in two capitals",
+   "US stops protecting ships in Hormuz",
+   "Iran report doesn't mention fentanyl",
+   "New Year truce in Ukraine ends in barrage",
+   "Oil up 9.5%, Bitcoin down 4.8% in a day",
+   "A second hacking kit targets iPhones"
+  ]
+ },
+ {
+  "id": "2027-01-01-2300",
+  "made": 1798861162807,
+  "edition": "11 PM",
+  "hosts": [
+   "Elena",
+   "James"
+  ],
+  "dur": 526.82,
+  "titles": [
+   "Israel believes Iran's leader was killed",
+   "Bitcoin drained from Alby Hub wallets",
+   "Attacks and alerts spread across the region",
+   "Democrats plan a binding vote on Iran war",
+   "Storm cuts power to 550,000 French homes",
+   "Oil up 5.5%, Bitcoin down 4.2% in a day",
+   "Iran's internet falls to 8% of normal"
+  ]
+ },
+ {
+  "id": "2027-01-01-2000",
+  "made": 1798850489255,
+  "edition": "8 PM",
+  "hosts": [
+   "Elena",
+   "James"
+  ],
+  "dur": 520.48,
+  "titles": [
+   "US and Israel launch new strikes on Iran",
+   "Bitcoin Core gets two maintenance releases",
+   "US readies for possible second Cuba strike",
+   "New Year's truce in Ukraine runs out",
+   "Bitcoin down 4.3%, oil up 3.1% in a day",
+   "AI took 80% of record US startup funding"
+  ]
+ },
+ {
+  "id": "2027-01-01-1700",
+  "made": 1798839578887,
+  "edition": "5 PM",
+  "hosts": [
+   "Nora",
+   "Theo"
+  ],
+  "dur": 465.01,
+  "titles": [
+   "US opens probe of leakers and Cuba activists",
+   "A draft standard for group bitcoin signing",
+   "Israel on high alert as US weighs strikes",
+   "Venezuela's opposition calls for protests",
+   "Bitcoin down 3.1%, oil up 2.6% in a day",
+   "Agencies have until Sunday to fix a flaw"
+  ]
+ },
+ {
+  "id": "2027-01-01-1400",
+  "made": 1798828729886,
+  "edition": "2 PM",
+  "hosts": [
+   "Nora",
+   "Theo"
+  ],
+  "dur": 462.78,
+  "titles": [
+   "UK withdraws embassy staff from Tehran",
+   "New ecash design lets users exit to bitcoin",
+   "Kashmir avalanche toll rises to 72",
+   "Jeffries calls for a pause on advanced AI",
+   "Oil up 0.5%, Bitcoin down 0.1% in a day",
+   "Hidden text in Claude app put off AI checks"
+  ]
+ },
+ {
+  "id": "2027-01-01-1200",
+  "made": 1798821538362,
+  "edition": "Noon",
+  "hosts": [
+   "Nora",
+   "Theo"
+  ],
+  "dur": 481.42,
+  "titles": [
+   "US spy chiefs warn of Cuba's drone program",
+   "Seven Bitcoin tools make a freedom tech list",
+   "24 security personnel wounded in Beirut",
+   "Storm Éric disrupts travel in France and UK",
+   "Bitcoin down 0.7%, oil down 0.2% in a day",
+   "Crypto service halts after suspected theft"
+  ]
+ },
+ {
+  "id": "2027-01-01-1000",
+  "made": 1798814496668,
+  "edition": "10 AM",
+  "hosts": [
+   "Claire",
+   "Miles"
+  ],
+  "dur": 481.68,
+  "titles": [
+   "Congo truce opens a path for Ebola aid",
+   "A quantum-safe way to spend bitcoin",
+   "Medicaid work rules take effect in the US",
+   "China drops Uighur's equal language status",
+   "Bitcoin down 2.8%, oil up 0.8% in a day",
+   "Hacking kit targets iPhones not yet updated",
+   "AI test agents pushed malicious code"
+  ]
+ },
+ {
+  "id": "2027-01-01-0700",
+  "made": 1798803532742,
+  "edition": "7 AM",
+  "hosts": [
+   "Claire",
+   "Miles"
+  ],
+  "dur": 474.71,
+  "titles": [
+   "Kashmir avalanche kills more than 40",
+   "Lightning node software fixes a stall bug",
+   "Trump: 'nothing imminent' on Iran strikes",
+   "Sudan calls Ethiopia an aggressor state",
+   "Bitcoin down 2.6%, oil up 0.8% in a day",
+   "Claude chat titles went to an outside firm"
+  ]
+ },
+ {
+  "id": "2026-12-31-2300",
+  "made": 1798774794707,
+  "edition": "11 PM",
+  "hosts": [
+   "Elena",
+   "James"
+  ],
+  "dur": 496.88,
+  "titles": [
+   "Five foreign ministers plan Tehran trip",
+   "Europe's gas imports hit a monthly record",
+   "UK's lifetime tobacco sales ban takes effect",
+   "Nigeria recalls its UN ambassador over Cuba",
+   "Oil up 3.5%, Bitcoin down 3.3% in a day",
+   "OpenSSH speeds up its quantum-safe shift"
+  ]
+ },
+ {
+  "id": "2026-12-31-2000",
+  "made": 1798763975129,
+  "edition": "8 PM",
+  "hosts": [
+   "Elena",
+   "James"
+  ],
+  "dur": 504.14,
+  "titles": [
+   "US tariff on Canadian cars rises to 35%",
+   "Trump orders review of a 1954 law over Cuba",
+   "Chief justice urges respect for the courts",
+   "Pakistan: 23 soldiers killed in clashes",
+   "S&P 500 ends 2026 up 6.1%",
+   "SpaceX launches its Grok 5 AI model",
+   "Four-person startup releases huge AI model"
+  ]
+ },
+ {
+  "id": "2026-12-31-1700",
+  "made": 1798753192664,
+  "edition": "5 PM",
+  "hosts": [
+   "Nora",
+   "Theo"
+  ],
+  "dur": 475.99,
+  "titles": [
+   "US tankers head back toward the Mideast",
+   "US works to evacuate Americans from Cuba",
+   "Ukraine counts 3,940 truce violations",
+   "Gaza deaths since ceasefire pass 1,800",
+   "In a year: oil up 48%, Bitcoin down 44%",
+   "Virginia declares a cyber emergency",
+   "OpenAI turns off a leaky Codex feature"
+  ]
+ },
+ {
+  "id": "2026-12-31-1400",
+  "made": 1798742504591,
+  "edition": "2 PM",
+  "hosts": [
+   "Nora",
+   "Theo"
+  ],
+  "dur": 484.37,
+  "titles": [
+   "Senator demands records on Cuba strike bets",
+   "26 naval mines cleared from the Red Sea",
+   "Panama's ex-president gets 10 years",
+   "Oil up 6.3%, Bitcoin 2%; S&P down 1.4%",
+   "France pulls passport site after breach",
+   "ZeroTier tells users to rebuild networks"
+  ]
+ },
+ {
+  "id": "2026-12-31-1200",
+  "made": 1798735282529,
+  "edition": "Noon",
+  "hosts": [
+   "Nora",
+   "Theo"
+  ],
+  "dur": 477.37,
+  "titles": [
+   "Storm postpones the Rose Parade",
+   "Adam Back: move old coins to stronger keys",
+   "CIA doubted Cuban drones' reach, reports say",
+   "US answers Kim on nuclear weapons",
+   "Oil up 5.9%, Bitcoin 1.5%; S&P down 1.4%",
+   "What WhatsApp's Mac app can log",
+   "GitHub: one customer's tokens exposed"
+  ]
+ },
+ {
+  "id": "2026-12-31-1000",
+  "made": 1798728079210,
+  "edition": "10 AM",
+  "hosts": [
+   "Claire",
+   "Miles"
+  ],
+  "dur": 477.76,
+  "titles": [
+   "Iran accuses Israel of killing 2 scientists",
+   "New US law requires aircraft proximity tech",
+   "US embassy: consider leaving Cuba",
+   "Small-boat crossings to UK fall 38%",
+   "Bitcoin up 3.7%, oil 4.4%; S&P down 1.1%",
+   "Researcher: pull funds from privacy tools",
+   "GitHub patches a flaw in Actions"
+  ]
+ },
+ {
+  "id": "2026-12-31-0700",
+  "made": 1798717234737,
+  "edition": "7 AM",
+  "hosts": [
+   "Claire",
+   "Miles"
+  ],
+  "dur": 475.5,
+  "titles": [
+   "Iran says its forces are 'loaded and locked'",
+   "US bans Chinese cars until at least 2042",
+   "350 more Ukrainian prisoners come home",
+   "About 60 feared dead in Kashmir avalanche",
+   "Oil up 4.9%, Bitcoin 4.4%; S&P down 1.2%",
+   "Anthropic blocked an attack, Reuters reports"
+  ]
+ },
+ {
+  "id": "2026-12-30-2300",
+  "made": 1798688341541,
+  "edition": "11 PM",
+  "hosts": [
+   "Elena",
+   "James"
+  ],
+  "dur": 520.12,
+  "titles": [
+   "Trump seriously weighing new Iran strikes",
+   "Rival Bitcoin upgrade plans move closer",
+   "Hacks cost Woolworths A$1 billion in sales",
+   "34 abducted men found dead in Mozambique",
+   "Bitcoin up 5.5%, oil up 0.6%, S&P down 1%",
+   "Judge clears California youth social media law"
+  ]
+ },
+ {
+  "id": "2026-12-30-2000",
+  "made": 1798677569753,
+  "edition": "8 PM",
+  "hosts": [
+   "Elena",
+   "James"
+  ],
+  "dur": 503.1,
+  "titles": [
+   "US agencies want older encryption retired",
+   "What the warning means for Bitcoin",
+   "Truce begins after strike kills 18 in Kursk",
+   "Pentagon sees rising risk over Taiwan",
+   "Vance and Rubio due at Trump's Iran meeting",
+   "Bitcoin up 4.3%; oil down 1.7%, S&P 0.8%",
+   "AI chip law to start without Trump signing"
+  ]
+ },
+ {
+  "id": "2026-12-30-1700",
+  "made": 1798666804342,
+  "edition": "5 PM",
+  "hosts": [
+   "Nora",
+   "Theo"
+  ],
+  "dur": 482.39,
+  "titles": [
+   "Trump weighs Iran strikes at meeting tonight",
+   "Bitcoin drafts propose new signatures",
+   "Fed officials see more rate hikes in 2027",
+   "US and Russia eye January talks on Ukraine",
+   "New US law bans betting on war and death",
+   "Bitcoin up 1.8%; oil down 1.8%, S&P 0.8%",
+   "US agencies have until Friday to fix 4 flaws"
+  ]
+ },
+ {
+  "id": "2026-12-30-1400",
+  "made": 1798656898945,
+  "edition": "2 PM",
+  "hosts": [
+   "Nora",
+   "Theo"
+  ],
+  "dur": 457.14,
+  "titles": [
+   "Eastern Cuba flight ban due to end at 2 PM",
+   "$36 million theft freezes an AI network",
+   "German power grid attacked daily, chief says",
+   "Oil down 3.1%, S&P 0.8%; Bitcoin up 0.6%",
+   "Chip smugglers describe plan to fake a fire loss"
+  ]
+ }
+]

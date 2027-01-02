@@ -1,0 +1,364 @@
+{
+ "made": 1798839578887,
+ "edition": "5 PM",
+ "shift": "afternoon",
+ "hosts": [
+  "Nora",
+  "Theo"
+ ],
+ "dur": 465.01,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 42.96,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "M",
+     "x": "The Trump administration opens a criminal investigation into suspected leakers, and activists who support Cuba."
+    },
+    {
+     "t": 7.99,
+     "w": "C",
+     "x": "Israel puts its military on high alert, with President Trump due to meet his security team about Iran."
+    },
+    {
+     "t": 14.36,
+     "w": "M",
+     "x": "And federal agencies have until Sunday to fix a software flaw that attackers are already using."
+    },
+    {
+     "t": 25.14,
+     "w": "C",
+     "x": "Good afternoon, freaks. You're listening to BW1 News, and this is the five PM edition for Friday, January first, 2027. I'm Nora."
+    },
+    {
+     "t": 34.71,
+     "w": "M",
+     "x": "And I'm Theo. Citadel Wire is where our news comes from, and the first story is that investigation in Florida."
+    }
+   ]
+  },
+  {
+   "id": "cuba",
+   "desk": "world",
+   "title": "US opens probe of leakers and Cuba activists",
+   "start": 42.96,
+   "end": 113.35,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-200014",
+    "https://citadelwire.com/posts/2027-01-01-190014",
+    "https://citadelwire.com/posts/2026-12-31-231013",
+    "https://citadelwire.com/posts/2027-01-01-213014"
+   ],
+   "lines": [
+    {
+     "t": 42.96,
+     "w": "M",
+     "x": "The Trump administration is opening a large criminal investigation in South Florida. Senior officials told Axios that it's looking at suspected leakers, and at communist activists who support Cuba."
+    },
+    {
+     "t": 54.72,
+     "w": "C",
+     "x": "What's the legal basis for going after activists?"
+    },
+    {
+     "t": 57.68,
+     "w": "M",
+     "x": "On Thursday, the president told the Justice Department to look at enforcing a law from 1954, called the Communist Control Act, against people and groups involved with Cuba's government. His memo also says the department has to respect constitutional guarantees."
+    },
+    {
+     "t": 73.48,
+     "w": "C",
+     "x": "One official compared the new investigation to the House Un-American Activities Committee, from the Cold War. And it comes amid a backlash over Monday's American strikes in Havana."
+    },
+    {
+     "t": 83.71,
+     "w": "M",
+     "x": "There's new information about what those strikes hit, too. What is Cuba saying now, Nora?"
+    },
+    {
+     "t": 88.68,
+     "w": "C",
+     "x": "The director of the military complex that was struck has confirmed to Reuters that one of the destroyed buildings was a drone factory. But he calls the drones defensive."
+    },
+    {
+     "t": 98.25,
+     "w": "M",
+     "x": "An American intelligence assessment, sent to Congress, says Cuba relies heavily on China to develop its drones. The Associated Press reports that US spy agencies hadn't identified an imminent threat from Cuba before the strike."
+    }
+   ]
+  },
+  {
+   "id": "bitcoin",
+   "desk": "bitcoin",
+   "title": "A draft standard for group bitcoin signing",
+   "start": 113.35,
+   "end": 153.22,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-200014"
+   ],
+   "lines": [
+    {
+     "t": 113.35,
+     "w": "C",
+     "x": "Moving to Bitcoin, where a developer has proposed a common format for people who control coins together. The draft is by Jean Pablo."
+    },
+    {
+     "t": 121.26,
+     "w": "M",
+     "x": "How does that kind of shared control work?"
+    },
+    {
+     "t": 123.74,
+     "w": "C",
+     "x": "It uses a method called FROST. Several people hold a share of the signing power, and a smaller group of them can approve a payment."
+    },
+    {
+     "t": 131.43,
+     "w": "M",
+     "x": "And what would this draft change about it?"
+    },
+    {
+     "t": 133.65,
+     "w": "C",
+     "x": "Wallets already pass around a file for a payment that's only partly signed. The draft adds three new fields to that file, so separate wallets could use FROST to sign the same transaction."
+    },
+    {
+     "t": 144.9,
+     "w": "M",
+     "x": "The newsletter Bitcoin Optech reported the proposal. It comes with test data, and a working example for developers."
+    }
+   ]
+  },
+  {
+   "id": "iran",
+   "desk": "world",
+   "title": "Israel on high alert as US weighs strikes",
+   "start": 153.22,
+   "end": 202.75,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-213014",
+    "https://citadelwire.com/posts/2027-01-01-182613",
+    "https://citadelwire.com/posts/2027-01-01-180014",
+    "https://citadelwire.com/posts/2027-01-01-020014"
+   ],
+   "lines": [
+    {
+     "t": 153.22,
+     "w": "M",
+     "x": "Israel has put its military on high alert, as the White House considers whether to resume combat operations against Iran. That's according to reports from Axios and The Guardian."
+    },
+    {
+     "t": 163.85,
+     "w": "C",
+     "x": "President Trump was expected to gather his national security team again today. Theo, do we know what came out of that?"
+    },
+    {
+     "t": 170.51,
+     "w": "M",
+     "x": "Citadel Wire hasn't reported any decision so far. Earlier today, the president said that nothing is imminent, and he added that he wouldn't say so if he were going to do it."
+    },
+    {
+     "t": 180.95,
+     "w": "C",
+     "x": "Britain, as we reported at two, has pulled its embassy staff out of Tehran. The embassy is working remotely, so it can't help anyone face to face in an emergency."
+    },
+    {
+     "t": 191.27,
+     "w": "M",
+     "x": "And there's a diplomatic effort this weekend. Egypt, Pakistan, Qatar, Saudi Arabia and Turkey plan to hold talks in Tehran, aimed at easing the tension."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Venezuela's opposition calls for protests",
+   "start": 202.75,
+   "end": 261.29,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-200014",
+    "https://citadelwire.com/posts/2027-01-01-190014",
+    "https://citadelwire.com/posts/2027-01-01-213014"
+   ],
+   "lines": [
+    {
+     "t": 202.75,
+     "w": "C",
+     "x": "In Venezuela, the opposition leader María Corina Machado is calling for protests on January twenty-third, at home and around the world. Al Jazeera reports that she wants a date set for a presidential election this year. The interim president, Delcy Rodríguez, hasn't given a timetable."
+    },
+    {
+     "t": 220.36,
+     "w": "M",
+     "x": "In Yemen, government forces have launched a counterattack against the Houthis, on high ground above the besieged city of Taiz. Local officials say the Houthis shelled a mosque there during Friday prayers, wounding three civilians. The Houthis deny it."
+    },
+    {
+     "t": 235.51,
+     "w": "C",
+     "x": "In Gaza, medics told the BBC that Israeli attacks killed eighteen Palestinians today. Israel's military says it was targeting militants."
+    },
+    {
+     "t": 244.67,
+     "w": "M",
+     "x": "Ukraine's energy minister says Russia hit the country's power grid more than ten thousand times in 2026. He says the system never collapsed."
+    },
+    {
+     "t": 254.08,
+     "w": "C",
+     "x": "Norway will give seven billion euros for Ukraine's defense this year, according to President Zelensky."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Bitcoin down 3.1%, oil up 2.6% in a day",
+   "start": 261.29,
+   "end": 331.8,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-213014",
+    "https://citadelwire.com/posts/2027-01-01-080014"
+   ],
+   "lines": [
+    {
+     "t": 261.29,
+     "w": "M",
+     "x": "Prices have changed since our last show, even with Wall Street closed. Allison has the numbers at the markets desk. What does Bitcoin look like now?"
+    },
+    {
+     "t": 269.73,
+     "w": "P",
+     "x": "Bitcoin is down three point one percent from a day earlier, Theo, at about forty-seven thousand, nine hundred dollars. At two o'clock, we had it at roughly forty-nine thousand and sixty. These prices are from half past four, Eastern."
+    },
+    {
+     "t": 283.9,
+     "w": "P",
+     "x": "Brent crude is up two point six percent over the day, at about ninety-two dollars and forty cents a barrel. Gold is down two tenths of a percent, at roughly thirty-five hundred and seventy-two dollars an ounce."
+    },
+    {
+     "t": 296.06,
+     "w": "P",
+     "x": "The S&P 500 is down two tenths of a percent in Citadel Wire's feed, at about seventy-two hundred and thirty-five. The ten-year Treasury yield is down about three hundredths of a percentage point, at five point one seven percent."
+    },
+    {
+     "t": 309.91,
+     "w": "C",
+     "x": "Does Citadel Wire give a reason for any of that?"
+    },
+    {
+     "t": 312.76,
+     "w": "P",
+     "x": "It says traders have been weighing the discussions about Iran against new trade barriers. On trade, China has promised countermeasures to a new American law on Chinese vehicles. It keeps them out of the US market until at least 2042. That's where the markets are, Nora."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Agencies have until Sunday to fix a flaw",
+   "start": 331.8,
+   "end": 404.59,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-070014",
+    "https://citadelwire.com/posts/2027-01-01-080014"
+   ],
+   "lines": [
+    {
+     "t": 331.8,
+     "w": "C",
+     "x": "We turn to security now, and that Sunday deadline for federal agencies. Jade is on the tech desk. Which software is this about?"
+    },
+    {
+     "t": 339.64,
+     "w": "T",
+     "x": "It's called HaloPSA, Nora, and the flaw is rated critical. Attackers can get past the login without a password, and then give themselves administrator access. The US cybersecurity agency, CISA, set the deadline for January third."
+    },
+    {
+     "t": 355.1,
+     "w": "M",
+     "x": "Who's at risk outside the government?"
+    },
+    {
+     "t": 357.33,
+     "w": "T",
+     "x": "Anyone who runs their own copy and hasn't updated it. The company behind it has confirmed attacks on those systems, and it's urging customers to upgrade."
+    },
+    {
+     "t": 366.27,
+     "w": "T",
+     "x": "There's also a breach at Zapier, which people use to connect their apps. The Hacker News reports that an intruder was in its analytics tool from late March to late July. Customer names, emails and scrambled passwords were exposed, and so were access keys that people had typed straight into their workflows."
+    },
+    {
+     "t": 383.91,
+     "w": "C",
+     "x": "What should those customers do about the keys?"
+    },
+    {
+     "t": 386.42,
+     "w": "T",
+     "x": "They should replace them, and Zapier has released a tool that helps you find which ones were affected. And if your company uses the Foxit Admin Console, attackers have stolen customer credentials from it. Foxit has a fix out, but you have to cancel the old ones yourself. Theo, over to you."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "world",
+   "title": "Next: word on Iran, and on Ukraine's truce",
+   "start": 404.59,
+   "end": 465.01,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-090014",
+    "https://citadelwire.com/posts/2027-01-01-050014",
+    "https://citadelwire.com/posts/2027-01-01-123313",
+    "https://citadelwire.com/posts/2027-01-01-020014"
+   ],
+   "lines": [
+    {
+     "t": 404.59,
+     "w": "M",
+     "x": "Looking ahead, the New Year's truce between Russia and Ukraine was due to end about an hour ago. We don't have a report yet on what has happened since. Another truce is planned for January sixth and seventh."
+    },
+    {
+     "t": 416.74,
+     "w": "C",
+     "x": "Tomorrow, Pasadena holds the Rose Parade, a day late because of a storm. On Sunday, foreign ministers from those five countries plan to be in Tehran. And US futures trading reopens that evening at six, Eastern."
+    },
+    {
+     "t": 430.83,
+     "w": "M",
+     "x": "That wraps up the five PM edition of BW1 News. There's more on all of this at Citadel Wire. I'm Theo."
+    },
+    {
+     "t": 438.28,
+     "w": "C",
+     "x": "And I'm Nora. Elena and James are up next, at eight PM. They'll be following the president's decision on Iran, and what's become of the truce in Ukraine. Have a good evening, freaks."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 47910.5,
+  "btcChg": -3.1172,
+  "gold": 3572.05,
+  "goldChg": -0.1635,
+  "brent": 92.4065,
+  "brentChg": 2.6055,
+  "spx": 7235.15,
+  "spxChg": -0.1979,
+  "us10y": 5.1694,
+  "us10yChg": -0.4947,
+  "block": 982667,
+  "ts": 1798839045447
+ },
+ "agenda": [
+  {
+   "ts": 1799017200000,
+   "text": "US futures trading reopens after the New Year's holiday."
+  }
+ ]
+}

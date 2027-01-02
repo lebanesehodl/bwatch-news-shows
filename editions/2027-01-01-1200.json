@@ -1,0 +1,360 @@
+{
+ "made": 1798821538362,
+ "edition": "Noon",
+ "shift": "afternoon",
+ "hosts": [
+  "Nora",
+  "Theo"
+ ],
+ "dur": 481.42,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 38.8,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "American intelligence chiefs send Congress a warning about Cuba's military drones."
+    },
+    {
+     "t": 6.46,
+     "w": "M",
+     "x": "Two dozen soldiers and security personnel are wounded in protests in Beirut."
+    },
+    {
+     "t": 11.69,
+     "w": "C",
+     "x": "And a suspected theft of almost eleven million dollars shuts down a crypto service on New Year's Day."
+    },
+    {
+     "t": 22.85,
+     "w": "C",
+     "x": "Good afternoon, freaks. I'm Nora, and this is the noon edition of BW1 News, on Friday, January first, 2027."
+    },
+    {
+     "t": 31.54,
+     "w": "M",
+     "x": "And I'm Theo. Citadel Wire is the source for everything in this show, and we're starting with Cuba."
+    }
+   ]
+  },
+  {
+   "id": "cuba",
+   "desk": "world",
+   "title": "US spy chiefs warn of Cuba's drone program",
+   "start": 38.8,
+   "end": 115.09,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-160014",
+    "https://citadelwire.com/posts/2027-01-01-090014",
+    "https://citadelwire.com/posts/2026-12-31-153313"
+   ],
+   "lines": [
+    {
+     "t": 38.8,
+     "w": "C",
+     "x": "Four US intelligence chiefs have told Congress that Cuba is expanding its military drones, and its security ties with America's adversaries. Axios reports that they said so in a letter dated Thursday, which has been declassified."
+    },
+    {
+     "t": 52.6,
+     "w": "M",
+     "x": "Who signed it, Nora, and how serious do they say the threat is?"
+    },
+    {
+     "t": 56.7,
+     "w": "C",
+     "x": "One of them is the director of national intelligence, Jay Clayton. Their assessment is five pages long. It warns that Cuba's drones could threaten US interests if the country's leaders fear they're losing power."
+    },
+    {
+     "t": 69.43,
+     "w": "M",
+     "x": "American strikes hit the port of Havana on Monday, and Democrats have been questioning whether Cuba really posed a drone threat. This letter is the answer to them."
+    },
+    {
+     "t": 78.9,
+     "w": "C",
+     "x": "There's also been a different view from inside the government. CNN and The Telegraph reported this week on a CIA assessment of Cuba's homemade drones. It reportedly found that they couldn't reach the US mainland, and were mainly meant to deter an American attack."
+    },
+    {
+     "t": 94.28,
+     "w": "M",
+     "x": "The CIA declined to comment on that. So what happens next?"
+    },
+    {
+     "t": 98.99,
+     "w": "C",
+     "x": "The US ban on flights over eastern Cuba is due to run out at two this afternoon, Eastern. American Airlines and Southwest have been aiming to restart their Havana flights tomorrow. And votes on war powers are expected in Congress next week."
+    }
+   ]
+  },
+  {
+   "id": "bitcoin",
+   "desk": "bitcoin",
+   "title": "Seven Bitcoin tools make a freedom tech list",
+   "start": 115.09,
+   "end": 173.87,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-161834",
+    "https://citadelwire.com/posts/2027-01-01-150014"
+   ],
+   "lines": [
+    {
+     "t": 115.09,
+     "w": "M",
+     "x": "Now for Bitcoin. The Human Rights Foundation has named its top fifteen freedom technology projects of 2026, and seven of them are Bitcoin tools."
+    },
+    {
+     "t": 125.03,
+     "w": "C",
+     "x": "Which ones did they pick?"
+    },
+    {
+     "t": 126.41,
+     "w": "M",
+     "x": "The Lightning payment network is there, and so are Sparrow Wallet and SeedSigner, a signing device that stays offline. Another is Tando, an app in Kenya. It lets people spend bitcoin at shops that take the mobile money service M-PESA."
+    },
+    {
+     "t": 140.93,
+     "w": "C",
+     "x": "Is there a winner on the list, or an order to it?"
+    },
+    {
+     "t": 144.04,
+     "w": "M",
+     "x": "There's no ranking. Fifteen staff members each chose one project. The foundation also says its Bitcoin development fund made forty-nine grants in 2026, worth more than twenty-two bitcoin in total."
+    },
+    {
+     "t": 157.19,
+     "w": "C",
+     "x": "There's a date for wallet makers, too. The newsletter Bitcoin Optech has scheduled a workshop in Nashville on January twenty-sixth and twenty-seventh. Engineers will work on a proposed type of bitcoin address, designed for signatures that could withstand quantum computers."
+    }
+   ]
+  },
+  {
+   "id": "lebanon",
+   "desk": "world",
+   "title": "24 security personnel wounded in Beirut",
+   "start": 173.87,
+   "end": 228.39,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-160014",
+    "https://citadelwire.com/posts/2027-01-01-100014"
+   ],
+   "lines": [
+    {
+     "t": 173.87,
+     "w": "C",
+     "x": "In Lebanon, the army says twenty-four soldiers and security personnel were wounded during protests in Beirut on New Year's Eve. Two of them were seriously hurt."
+    },
+    {
+     "t": 183.74,
+     "w": "M",
+     "x": "The army says protesters attacked its forces with military weapons, including a hand grenade. What were the protests about, Nora?"
+    },
+    {
+     "t": 191.61,
+     "w": "C",
+     "x": "They were against the plan to disarm Hezbollah. Demonstrators used burning tires to block the road to the airport, and roads leading to the central bank. Two people were arrested."
+    },
+    {
+     "t": 202.18,
+     "w": "M",
+     "x": "Lebanon's government banned Hezbollah's military activities in March. And in December, a decision was made to put thirteen people on trial for smuggling explosives."
+    },
+    {
+     "t": 212.47,
+     "w": "C",
+     "x": "All of this comes as United Nations peacekeepers begin leaving the south of the country. About seventy-five hundred of them are withdrawing over the next twelve months, and France 24 reports that southern Lebanon is still under Israeli occupation."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Storm Éric disrupts travel in France and UK",
+   "start": 228.39,
+   "end": 287.66,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-150014",
+    "https://citadelwire.com/posts/2027-01-01-090014"
+   ],
+   "lines": [
+    {
+     "t": 228.39,
+     "w": "M",
+     "x": "A storm is disrupting New Year's travel in Europe. France 24 reports that Storm Éric has stopped regional trains in northern and western France. It brought gusts of up to a hundred and forty kilometers an hour between Brittany and Normandy."
+    },
+    {
+     "t": 243.05,
+     "w": "C",
+     "x": "Officials warned of problems at airports, and on high-speed trains. Snow, rain and high winds have also affected travel in Wales, and in southern and central England."
+    },
+    {
+     "t": 253.77,
+     "w": "M",
+     "x": "Workers in Britain have new protection as of today. They can now claim unfair dismissal after six months in a job, and until now it took two years. Al Jazeera reports that unions and employers are still at odds over contracts with no guaranteed hours."
+    },
+    {
+     "t": 270.42,
+     "w": "C",
+     "x": "And Ukraine says it's setting up direct channels with Turkey, to prevent incidents in the Black Sea. Foreign Minister Andrii Sybiha blames recent ones on Russian attacks against ports and civilian ships. He says Ukraine never deliberately targets vessels from other countries."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Bitcoin down 0.7%, oil down 0.2% in a day",
+   "start": 287.66,
+   "end": 351.46,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-161834",
+    "https://citadelwire.com/posts/2027-01-01-123313",
+    "https://citadelwire.com/posts/2027-01-01-070014"
+   ],
+   "lines": [
+    {
+     "t": 287.66,
+     "w": "C",
+     "x": "Allison is at the markets desk with the noon prices. With Wall Street closed for the holiday, which numbers have changed since yesterday?"
+    },
+    {
+     "t": 294.92,
+     "w": "P",
+     "x": "Bitcoin has changed the most, Nora. It's down seven tenths of a percent from a day earlier, at about forty-nine thousand, two hundred dollars. These prices are from about eleven-twenty this morning, Eastern."
+    },
+    {
+     "t": 307.34,
+     "w": "P",
+     "x": "Brent crude is down two tenths of a percent, at about eighty-nine dollars and seventy-six cents a barrel. Gold is up two tenths of a percent, at roughly thirty-five hundred and eighty dollars an ounce."
+    },
+    {
+     "t": 318.95,
+     "w": "P",
+     "x": "The S&P 500 is almost unchanged, at about seventy-two hundred and fifty-two. So is the ten-year Treasury yield, at five point one seven percent."
+    },
+    {
+     "t": 329.27,
+     "w": "M",
+     "x": "What are you following beyond the prices, Allison?"
+    },
+    {
+     "t": 331.99,
+     "w": "P",
+     "x": "Electricity use in Great Britain. Carbon Brief reports that demand rose one and a half percent in 2026, the third yearly increase in a row. Electric vehicles accounted for about half of that, and data centers for about a fifth. That's what we have from the markets desk, Theo."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Crypto service halts after suspected theft",
+   "start": 351.46,
+   "end": 424.28,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-151214",
+    "https://citadelwire.com/posts/2027-01-01-090014"
+   ],
+   "lines": [
+    {
+     "t": 351.46,
+     "w": "M",
+     "x": "Our next story is that suspected theft from a crypto service called Relay. Jade has been following it for the tech desk. What does Relay do, and what went wrong?"
+    },
+    {
+     "t": 361.16,
+     "w": "T",
+     "x": "It moves crypto from one blockchain network to another, Theo, and it has stopped on all sixty-seven networks it supports. A blockchain investigator known as ZachXBT flagged a suspected theft of about ten point nine million dollars early this morning."
+    },
+    {
+     "t": 376.65,
+     "w": "C",
+     "x": "Do we know how it was done, or whether customers lost money?"
+    },
+    {
+     "t": 380.45,
+     "w": "T",
+     "x": "Relay says no user funds are at risk, and that it has found the source. It hasn't confirmed a loss, or explained the cause. Just after eight this morning, Eastern, it expected to start restoring service within one to two hours."
+    },
+    {
+     "t": 394.08,
+     "w": "T",
+     "x": "If you've used it, there's conflicting advice. Relay says you don't need to cancel the permissions you gave it. But two big wallet providers, Binance Wallet and Bitget Wallet, are telling people to review those permissions, and revoke them."
+    },
+    {
+     "t": 407.67,
+     "w": "T",
+     "x": "There's also been a breach at Plaud, which makes an AI note-taking service. Channel NewsAsia reports that someone got into customer data. For some customers, that exposed their recordings, transcripts and AI summaries. That's the tech news for now, Nora."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "world",
+   "title": "Next: Cuba flight ban due to end at 2 PM",
+   "start": 424.28,
+   "end": 481.42,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-153313",
+    "https://citadelwire.com/posts/2027-01-01-090014",
+    "https://citadelwire.com/posts/2027-01-01-050014",
+    "https://citadelwire.com/posts/2027-01-01-020014"
+   ],
+   "lines": [
+    {
+     "t": 424.28,
+     "w": "C",
+     "x": "Here's what else is coming up. The New Year's truce between Russia and Ukraine is due to end at about four this afternoon, Eastern. Another one is planned for January sixth and seventh."
+    },
+    {
+     "t": 435.05,
+     "w": "M",
+     "x": "Tomorrow, the Rose Parade goes ahead in Pasadena, a day late because of a storm. On Sunday, five foreign ministers plan to be in Tehran for talks, and US futures trading reopens at six in the evening, Eastern."
+    },
+    {
+     "t": 448.76,
+     "w": "C",
+     "x": "That completes the noon edition of BW1 News. You'll find each of these stories in full at Citadel Wire. I'm Nora."
+    },
+    {
+     "t": 456.62,
+     "w": "M",
+     "x": "And I'm Theo. We're both back at two PM, right when that flight ban over Cuba is set to expire, so we'll tell you what we know. Enjoy the holiday, freaks."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 49197.5,
+  "btcChg": -0.7455,
+  "gold": 3580.35,
+  "goldChg": 0.2225,
+  "brent": 89.7635,
+  "brentChg": -0.2173,
+  "spx": 7251.85,
+  "spxChg": 0.0545,
+  "us10y": 5.1695,
+  "us10yChg": 0.0426,
+  "block": 982637,
+  "ts": 1798820344983
+ },
+ "agenda": [
+  {
+   "ts": 1798830000000,
+   "text": "The US flight ban over eastern Cuba is due to expire."
+  },
+  {
+   "ts": 1798837200000,
+   "text": "The 48-hour New Year's truce between Russia and Ukraine is due to end."
+  },
+  {
+   "ts": 1799017200000,
+   "text": "US futures trading reopens after the New Year's holiday."
+  }
+ ]
+}

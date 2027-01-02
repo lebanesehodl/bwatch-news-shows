@@ -1,0 +1,438 @@
+{
+ "made": 1798666804342,
+ "edition": "5 PM",
+ "shift": "afternoon",
+ "hosts": [
+  "Nora",
+  "Theo"
+ ],
+ "dur": 482.39,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 37.18,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "President Trump calls in his defense and intelligence chiefs tonight, to weigh new combat operations in Iran."
+    },
+    {
+     "t": 7.75,
+     "w": "M",
+     "x": "Federal Reserve officials put more interest rate increases on the table for next year."
+    },
+    {
+     "t": 12.74,
+     "w": "C",
+     "x": "And three draft proposals would give Bitcoin new ways to sign a transaction."
+    },
+    {
+     "t": 22.12,
+     "w": "C",
+     "x": "Good afternoon, freaks. It's Wednesday, December thirtieth, and this is BW1 News with the five PM edition. I'm Nora."
+    },
+    {
+     "t": 30.15,
+     "w": "M",
+     "x": "And I'm Theo. Our news comes from Citadel Wire, and there's plenty that's new since two o'clock."
+    }
+   ]
+  },
+  {
+   "id": "iran",
+   "desk": "world",
+   "title": "Trump weighs Iran strikes at meeting tonight",
+   "start": 37.18,
+   "end": 84.11,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-30-213013",
+    "https://citadelwire.com/posts/2026-12-29-170012",
+    "https://citadelwire.com/posts/2026-12-30-140012"
+   ],
+   "lines": [
+    {
+     "t": 37.18,
+     "w": "C",
+     "x": "We'll begin with Iran, where the timeline appears to be getting shorter. Axios reports that President Trump has set a meeting for this evening at Mar-a-Lago, with his top defense and intelligence chiefs."
+    },
+    {
+     "t": 48.41,
+     "w": "M",
+     "x": "What exactly is he deciding?"
+    },
+    {
+     "t": 50.42,
+     "w": "C",
+     "x": "Whether to resume major combat operations in Iran. Yesterday, Axios described that as something he was considering for the coming weeks. Today's report says it could be within days."
+    },
+    {
+     "t": 61.71,
+     "w": "M",
+     "x": "So the window has moved, but there's no word of a decision."
+    },
+    {
+     "t": 65.87,
+     "w": "C",
+     "x": "There isn't. And this comes after attacks on shipping on two coasts. In the Strait of Hormuz, a drone killed an Indian seafarer."
+    },
+    {
+     "t": 74.14,
+     "w": "M",
+     "x": "And on the Red Sea, a projectile struck a tanker at Saudi Arabia's Jazan refinery. Those reports are from gCaptain and OilPrice."
+    }
+   ]
+  },
+  {
+   "id": "bitcoin",
+   "desk": "bitcoin",
+   "title": "Bitcoin drafts propose new signatures",
+   "start": 84.11,
+   "end": 143.3,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-30-213013",
+    "https://citadelwire.com/posts/2026-12-30-141012"
+   ],
+   "lines": [
+    {
+     "t": 84.11,
+     "w": "M",
+     "x": "Now to Bitcoin, where a group of contributors has published a plan for new signatures. It's called Waystone, and it came out today as three draft proposals."
+    },
+    {
+     "t": 93.65,
+     "w": "C",
+     "x": "Who's behind it, and what would it change?"
+    },
+    {
+     "t": 96.59,
+     "w": "M",
+     "x": "The authors include Pieter Wuille, Matt Corallo and Greg Sanders. They're proposing a new type of Bitcoin output, called Pay-to-Merkle-Root. It would support signatures on a larger elliptic curve, a scheme called SHRINCS, and hybrids that combine approaches."
+    },
+    {
+     "t": 112.73,
+     "w": "C",
+     "x": "Why now? Is this about the attack claim we heard this morning?"
+    },
+    {
+     "t": 116.4,
+     "w": "M",
+     "x": "It's the same concern. The authors point to advances in attacking elliptic curves with the help of AI. But there's a wrinkle. That unverified claim from this morning is about the very curve that Waystone would add as an option."
+    },
+    {
+     "t": 130.21,
+     "w": "C",
+     "x": "And what happens to the signatures Bitcoin uses today?"
+    },
+    {
+     "t": 133.38,
+     "w": "M",
+     "x": "The current curve would stay available as an option, to help build consensus. And these are only drafts, so nothing has changed for anyone's wallet."
+    }
+   ]
+  },
+  {
+   "id": "fed",
+   "desk": "markets",
+   "title": "Fed officials see more rate hikes in 2027",
+   "start": 143.3,
+   "end": 192.11,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-30-210014",
+    "https://citadelwire.com/posts/2026-12-30-213013",
+    "https://citadelwire.com/posts/2026-12-30-132714"
+   ],
+   "lines": [
+    {
+     "t": 143.3,
+     "w": "C",
+     "x": "At two o'clock, the Federal Reserve opened the record of its December meeting. Theo, what did officials say about where interest rates go next?"
+    },
+    {
+     "t": 151.53,
+     "w": "M",
+     "x": "They expect more increases in 2027. The minutes say progress against inflation has stalled, and some officials were open to larger moves. CNBC and MarketWatch have been through the details."
+    },
+    {
+     "t": 164.03,
+     "w": "C",
+     "x": "And that same meeting already raised them once."
+    },
+    {
+     "t": 167.02,
+     "w": "M",
+     "x": "It did, to a range of four to four and a quarter percent. The next decision comes in late January."
+    },
+    {
+     "t": 173.58,
+     "w": "C",
+     "x": "What does that mean for people and companies who borrow?"
+    },
+    {
+     "t": 176.7,
+     "w": "M",
+     "x": "Citadel Wire says higher long-term yields make it more expensive for companies to refinance. MarketWatch says the ten-year Treasury yield is on track to end a year above five percent for the first time since 2001."
+    }
+   ]
+  },
+  {
+   "id": "ukraine",
+   "desk": "world",
+   "title": "US and Russia eye January talks on Ukraine",
+   "start": 192.11,
+   "end": 246.51,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-30-210014",
+    "https://citadelwire.com/posts/2026-12-30-150013",
+    "https://citadelwire.com/posts/2026-12-30-060014"
+   ],
+   "lines": [
+    {
+     "t": 192.11,
+     "w": "M",
+     "x": "The New Year's truce in Ukraine was due to start about an hour ago, at one minute past four, Eastern time. Do we know if it's holding?"
+    },
+    {
+     "t": 199.7,
+     "w": "C",
+     "x": "Citadel Wire hasn't reported on that yet. What we do have is a possible next step. The Kremlin says American envoys are trying to arrange new peace talks in Abu Dhabi, as early as January."
+    },
+    {
+     "t": 212.12,
+     "w": "M",
+     "x": "Where did that come from?"
+    },
+    {
+     "t": 213.56,
+     "w": "C",
+     "x": "From a Kremlin aide, Yury Ushakov, after Vladimir Putin called President Trump. He says Putin wants a full settlement, not a temporary pause. The envoys are Steve Witkoff and Jared Kushner."
+    },
+    {
+     "t": 226.2,
+     "w": "M",
+     "x": "And the main obstacle hasn't moved. Al Jazeera reports that Kyiv still rejects Russia's demand to give up the rest of the Donbas."
+    },
+    {
+     "t": 234.23,
+     "w": "C",
+     "x": "Europe wants a say, too. The Financial Times reports that European Union countries are resisting the idea of holding talks in Moscow, and they insist on choosing their own representatives."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "New US law bans betting on war and death",
+   "start": 246.51,
+   "end": 304.7,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-30-210014",
+    "https://citadelwire.com/posts/2026-12-30-134612"
+   ],
+   "lines": [
+    {
+     "t": 246.51,
+     "w": "M",
+     "x": "In Washington, it's now against the law for regulated prediction markets to offer bets on war, assassination, terrorism or death. Axios reports that President Trump signed the ban on Monday."
+    },
+    {
+     "t": 258.93,
+     "w": "C",
+     "x": "It also covers US military operations. Senator Adam Schiff, one of its backers, says it stops insiders from making money on classified information. It's the first prediction market bill to pass both chambers of this Congress."
+    },
+    {
+     "t": 273.01,
+     "w": "M",
+     "x": "In Lebanon, Israel says it struck a Hezbollah weapons shipment, in a civilian vehicle near the northern city of Tripoli. State media say a bus was hit, and no casualties were reported."
+    },
+    {
+     "t": 284.39,
+     "w": "C",
+     "x": "Tomorrow, the mandate of the UN peacekeepers who monitor the ceasefire in Lebanon runs out, and no direct successor is in place."
+    },
+    {
+     "t": 292.54,
+     "w": "M",
+     "x": "One loose end from our last show. The US flight ban over eastern Cuba was due to expire at two o'clock, and Citadel Wire hasn't said yet whether it was lifted or extended."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Bitcoin up 1.8%; oil down 1.8%, S&P 0.8%",
+   "start": 304.7,
+   "end": 373.17,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-30-213013",
+    "https://citadelwire.com/posts/2026-12-30-210014",
+    "https://citadelwire.com/posts/2026-12-30-080012"
+   ],
+   "lines": [
+    {
+     "t": 304.7,
+     "w": "C",
+     "x": "With the Fed's minutes now public, let's see where prices are. Allison has the numbers from four thirty at the markets desk. How do stocks compare with this time yesterday?"
+    },
+    {
+     "t": 313.86,
+     "w": "P",
+     "x": "The S&P 500 is down eight tenths of a percent over twenty-four hours, Nora, at about seventy-three hundred and twenty-eight. CoinDesk says the Nasdaq reached its low for the session after the minutes came out."
+    },
+    {
+     "t": 326.22,
+     "w": "P",
+     "x": "The ten-year Treasury yield is up about three hundredths of a point, at five point zero six percent."
+    },
+    {
+     "t": 332.48,
+     "w": "P",
+     "x": "Bitcoin is up one point eight percent, at about forty-eight thousand, eight hundred and fifty dollars. Brent crude is down one point eight percent, at about eighty-five dollars and thirty cents a barrel. Gold is down half a percent, at about thirty-five hundred and twenty-five dollars an ounce."
+    },
+    {
+     "t": 349.14,
+     "w": "M",
+     "x": "And there's a change in how India pays for its oil. What's different there?"
+    },
+    {
+     "t": 353.69,
+     "w": "P",
+     "x": "It's about where the dollars come from. Reuters has sources saying India's central bank is letting state oil refiners buy most of the dollars they need on the open market. The aim is to draw less on the country's reserves, which are about seven hundred billion dollars. That's the markets report, Theo."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "US agencies have until Friday to fix 4 flaws",
+   "start": 373.17,
+   "end": 425.81,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-30-060014",
+    "https://citadelwire.com/posts/2026-12-30-050012",
+    "https://citadelwire.com/posts/2026-12-30-213013"
+   ],
+   "lines": [
+    {
+     "t": 373.17,
+     "w": "M",
+     "x": "Some government IT teams won't be getting an early start on the holiday. Jade is at the tech desk with a deadline that lands on New Year's Day. Who has to meet it?"
+    },
+    {
+     "t": 382.44,
+     "w": "T",
+     "x": "Every civilian agency in the US federal government, Theo. The cybersecurity agency CISA has listed four software flaws that attackers are already using, and it wants them patched by Friday."
+    },
+    {
+     "t": 394.24,
+     "w": "T",
+     "x": "One of them is in a tool that checks whether web pages are built correctly. The Hacker News says that's the flaw attackers used to break into the World Wide Web Consortium, the breach we reported this morning."
+    },
+    {
+     "t": 405.48,
+     "w": "C",
+     "x": "Banks have been under attack as well, Jade. Is there a figure for what's been taken?"
+    },
+    {
+     "t": 410.03,
+     "w": "T",
+     "x": "There's one for Asia. CNBC reports that four cyberattacks on banks there led to about twenty million dollars in unauthorized transfers. Customers in the region could see tighter limits and longer waits next year. Nora, back to you."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Next: Trump's Iran meeting tonight",
+   "start": 425.81,
+   "end": 482.39,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-30-213013",
+    "https://citadelwire.com/posts/2026-12-30-132714",
+    "https://citadelwire.com/posts/2026-12-30-151514"
+   ],
+   "lines": [
+    {
+     "t": 425.81,
+     "w": "C",
+     "x": "Still to come tonight is that meeting at Mar-a-Lago. South Korea publishes its December inflation figures at six, Eastern time, and China's factory numbers follow at eight thirty."
+    },
+    {
+     "t": 436.68,
+     "w": "M",
+     "x": "Tomorrow, Russia and Ukraine are expected to exchange more prisoners. And at noon Eastern, Japan's Mizuho Bank takes its online and mobile banking offline for fifty-four hours."
+    },
+    {
+     "t": 448.17,
+     "w": "C",
+     "x": "You've been listening to the five PM edition of BW1 News. For the full stories, head to Citadel Wire. I'm Nora."
+    },
+    {
+     "t": 456.05,
+     "w": "M",
+     "x": "And I'm Theo. Elena and James have your next update at eight PM. They'll be watching for word from the president's Iran meeting, and for how the truce in Ukraine is going. Enjoy your evening."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 48851.5,
+  "btcChg": 1.7506,
+  "gold": 3524.95,
+  "goldChg": -0.5319,
+  "brent": 85.2945,
+  "brentChg": -1.8261,
+  "spx": 7327.65,
+  "spxChg": -0.8196,
+  "us10y": 5.05575,
+  "us10yChg": 0.5779,
+  "block": 982360,
+  "ts": 1798666252096
+ },
+ "agenda": [
+  {
+   "ts": 1798671600000,
+   "text": "South Korea publishes consumer inflation for December."
+  },
+  {
+   "ts": 1798680600000,
+   "text": "China publishes its official factory and services gauges for December."
+  },
+  {
+   "ts": 1798736400000,
+   "text": "Japan's Mizuho Bank takes its online and mobile banking offline for 54 hours."
+  },
+  {
+   "ts": 1798779600000,
+   "text": "The European Union's ban on Russian liquefied natural gas takes effect."
+  },
+  {
+   "ts": 1798837260000,
+   "text": "The 48-hour New Year's truce between Russia and Ukraine is due to end."
+  },
+  {
+   "ts": 1798866000000,
+   "text": "The AI chip export law takes effect, without President Trump's signature."
+  },
+  {
+   "ts": 1798952400000,
+   "text": "The new US Congress convenes, with Democrats in control of both chambers."
+  },
+  {
+   "ts": 1799125200000,
+   "text": "Deadline for the US futures regulator to comply with the order on single-stock perpetual futures."
+  },
+  {
+   "ts": 1799384400000,
+   "text": "Russia's criminal law on unregistered mining takes effect."
+  },
+  {
+   "ts": 1802149200000,
+   "text": "Five AI and tech chief executives testify to a House committee on AI safety."
+  }
+ ]
+}

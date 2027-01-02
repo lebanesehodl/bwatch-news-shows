@@ -1,0 +1,358 @@
+{
+ "made": 1798742504591,
+ "edition": "2 PM",
+ "shift": "afternoon",
+ "hosts": [
+  "Nora",
+  "Theo"
+ ],
+ "dur": 484.37,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 40.07,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "A US senator wants to know who was betting on American strikes in Cuba, just hours before they happened."
+    },
+    {
+     "t": 7.7,
+     "w": "M",
+     "x": "Twenty-six naval mines are pulled from a narrow shipping route in the Red Sea."
+    },
+    {
+     "t": 12.31,
+     "w": "C",
+     "x": "And France takes its passport and ID website offline after a data breach."
+    },
+    {
+     "t": 22.06,
+     "w": "C",
+     "x": "Good afternoon, freaks. This is the two PM edition of BW1 News, on Thursday, December thirty-first. I'm Nora."
+    },
+    {
+     "t": 30.03,
+     "w": "M",
+     "x": "And I'm Theo. Citadel Wire is our source for all of today's news, and we'll start in Washington, with the bets that came before Monday's strikes."
+    }
+   ]
+  },
+  {
+   "id": "bets",
+   "desk": "world",
+   "title": "Senator demands records on Cuba strike bets",
+   "start": 40.07,
+   "end": 117.84,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-180013",
+    "https://citadelwire.com/posts/2026-12-29-180013",
+    "https://citadelwire.com/posts/2026-12-30-210014"
+   ],
+   "lines": [
+    {
+     "t": 40.07,
+     "w": "M",
+     "x": "Senator Richard Blumenthal is demanding betting records from Polymarket, the prediction market. He's asking about wagers placed shortly before Monday's American strikes on Cuba. The Block reports that the demand went to the company's chief executive, Shayne Coplan."
+    },
+    {
+     "t": 55.14,
+     "w": "C",
+     "x": "What made those bets stand out?"
+    },
+    {
+     "t": 57.12,
+     "w": "M",
+     "x": "It was the timing. The analytics firm BetInt counted sixty-one brand new accounts that bet on a strike, hours before it came. The Guardian reported that many of them placed their first and only bet within an hour of opening."
+    },
+    {
+     "t": 71.21,
+     "w": "C",
+     "x": "And how much money are we talking about?"
+    },
+    {
+     "t": 73.47,
+     "w": "M",
+     "x": "They put in about seventeen thousand dollars between them. As of early Monday, they stood to collect about a hundred and forty-three thousand. The reports we have don't say who's behind the accounts."
+    },
+    {
+     "t": 85.03,
+     "w": "C",
+     "x": "Blumenthal also wants to know what Polymarket has told law enforcement. And he'll soon have a bigger platform, because next week he takes over as chair of the Senate's homeland security investigations panel."
+    },
+    {
+     "t": 96.8,
+     "w": "M",
+     "x": "Didn't the president just sign a law against this kind of betting?"
+    },
+    {
+     "t": 100.11,
+     "w": "C",
+     "x": "He did, on Monday. It stops federally regulated prediction markets from offering bets on war, assassination, terrorism or death. But Politico reports that it covers Polymarket's domestic platform, and not the international site, where the Cuba bets were made."
+    }
+   ]
+  },
+  {
+   "id": "redsea",
+   "desk": "world",
+   "title": "26 naval mines cleared from the Red Sea",
+   "start": 117.84,
+   "end": 166.43,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-170013",
+    "https://citadelwire.com/posts/2026-12-30-140012",
+    "https://citadelwire.com/posts/2026-12-30-040013"
+   ],
+   "lines": [
+    {
+     "t": 117.84,
+     "w": "C",
+     "x": "Next, to the southern Red Sea, and a threat to the ships that pass through it. The Saudi-led coalition fighting Yemen's Houthis says it has found and removed twenty-six naval mines there. CNBC has that from a coalition spokesman."
+    },
+    {
+     "t": 132.38,
+     "w": "M",
+     "x": "Where exactly were they, Nora?"
+    },
+    {
+     "t": 134.43,
+     "w": "C",
+     "x": "The report describes an oil chokepoint, and doesn't name it. Citadel Wire says it's the narrow passage that tankers use between the Red Sea and the Gulf of Aden."
+    },
+    {
+     "t": 144.62,
+     "w": "M",
+     "x": "And just yesterday, an unknown projectile struck a tanker at Saudi Arabia's Jazan refinery. The Houthis had already claimed attacks on Saudi energy sites, and issued evacuation warnings for Saudi ports on the Red Sea."
+    },
+    {
+     "t": 157.84,
+     "w": "C",
+     "x": "The Houthis are backed by Iran, and Citadel Wire still hasn't reported a decision from President Trump on new strikes there."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Panama's ex-president gets 10 years",
+   "start": 166.43,
+   "end": 249.15,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-180013",
+    "https://citadelwire.com/posts/2026-12-31-040013",
+    "https://citadelwire.com/posts/2026-12-31-010013",
+    "https://citadelwire.com/posts/2026-12-31-181713"
+   ],
+   "lines": [
+    {
+     "t": 166.43,
+     "w": "M",
+     "x": "A court in Panama has sentenced the former president, Ricardo Martinelli, to ten years in prison for money laundering. Al Jazeera says the case involves bribes from the Brazilian builder Odebrecht. But Martinelli claimed asylum in Colombia last year, and he isn't expected to serve the time in person."
+    },
+    {
+     "t": 184.38,
+     "w": "C",
+     "x": "Ukraine's finance minister says the country raised about forty-nine billion dollars from abroad for its budget this year. More than half came from the European Union. He expects Ukraine to need almost fifty-three billion next year."
+    },
+    {
+     "t": 198.03,
+     "w": "M",
+     "x": "President Trump has signed an order banning money transfers from the US to Somalia. The White House says the armed group al-Shabaab gets some of its funding that way. Official federal operations are exempt, and so are transfers the Treasury approves, including humanitarian ones."
+    },
+    {
+     "t": 214.35,
+     "w": "C",
+     "x": "In Britain, nearly six million workers gain new job protection tomorrow. They'll be covered against unfair dismissal after six months in a job, where it used to take two years. The Guardian says business groups warn it could discourage hiring."
+    },
+    {
+     "t": 229.26,
+     "w": "M",
+     "x": "And the investor Ray Dalio and his wife, Barbara, have put nearly sixty million dollars into Trump Accounts for children in Connecticut. That's two hundred and fifty dollars each, for almost two hundred and thirty thousand kids. Nationwide, about sixty million of these accounts were still unclaimed as of last week."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Oil up 6.3%, Bitcoin 2%; S&P down 1.4%",
+   "start": 249.15,
+   "end": 323.77,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-181713",
+    "https://citadelwire.com/posts/2026-12-31-100013"
+   ],
+   "lines": [
+    {
+     "t": 249.15,
+     "w": "C",
+     "x": "US stocks have about two hours left to trade this year, and Allison is at the markets desk. Where do prices stand compared with this time yesterday?"
+    },
+    {
+     "t": 257.58,
+     "w": "P",
+     "x": "As of about one fifteen Eastern, Nora, Brent crude is up six point three percent in twenty-four hours, at about ninety dollars a barrel. OilPrice links the rise to reports that President Trump is weighing strikes on Iran."
+    },
+    {
+     "t": 271.56,
+     "w": "P",
+     "x": "Bitcoin is up two percent over the same period, at about forty-nine thousand, one hundred and seventy dollars. Gold is up one point eight percent, at about thirty-five hundred and eighty-four dollars an ounce. The S&P 500 is down one point four percent, at about seventy-two hundred and twenty-five."
+    },
+    {
+     "t": 289.47,
+     "w": "M",
+     "x": "How does that compare with a month ago?"
+    },
+    {
+     "t": 291.44,
+     "w": "P",
+     "x": "All four are down over thirty days. Bitcoin is down sixteen and a half percent, Brent is down five point seven percent, the S&P 500 is down one point nine percent, and gold is down one point six percent."
+    },
+    {
+     "t": 305.84,
+     "w": "P",
+     "x": "The ten-year Treasury yield is at about five point one nine percent, up fourteen hundredths of a point in a day. CNBC says it's on track to end a year above five percent for the first time since 2001. Theo, that's where prices are before the close."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "France pulls passport site after breach",
+   "start": 323.77,
+   "end": 387.18,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-170013",
+    "https://citadelwire.com/posts/2026-12-31-100013"
+   ],
+   "lines": [
+    {
+     "t": 323.77,
+     "w": "M",
+     "x": "A data breach has knocked out an important government website in France, and Jade is following it for the tech desk. Which one is it?"
+    },
+    {
+     "t": 331.01,
+     "w": "T",
+     "x": "It's the one for passports and national ID cards, Theo. France's Interior Ministry took the agency's online services down today. Bloomberg reports that a breach appears to have compromised personal data. The report doesn't say how many people are affected."
+    },
+    {
+     "t": 345.72,
+     "w": "T",
+     "x": "There is a number for the ski company Vail Resorts. The site Have I Been Pwned says almost nine million email addresses were exposed, after a gang leaked stolen guest records. Some of the files include birth dates, pass purchases, and partial payment card details."
+    },
+    {
+     "t": 362.14,
+     "w": "C",
+     "x": "Are the resorts still running normally?"
+    },
+    {
+     "t": 364.21,
+     "w": "T",
+     "x": "They are, according to the company. It says critical systems and mountain operations weren't affected. In other news, Airbus plans to move seventy applications that handle sensitive work from Amazon's cloud to a French provider, Scaleway. The Register says that should be done by the end of 2028. About six hundred less sensitive ones are staying with Amazon."
+    }
+   ]
+  },
+  {
+   "id": "code",
+   "desk": "code",
+   "title": "ZeroTier tells users to rebuild networks",
+   "start": 387.18,
+   "end": 416.9,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-170013"
+   ],
+   "lines": [
+    {
+     "t": 387.18,
+     "w": "C",
+     "x": "And what's on the list for people who run networks?"
+    },
+    {
+     "t": 389.96,
+     "w": "T",
+     "x": "There's an alert for anyone using ZeroTier, which links computers over a private virtual network. The company says attackers got into its older Central platform between December eighteenth and twenty-second, and it suspects they used a flaw that wasn't known before. It's advising customers to recreate their networks."
+    },
+    {
+     "t": 407.82,
+     "w": "T",
+     "x": "The company says the break-in reached its databases, some billing records, and possibly its code. Nora, I'll hand it back to you."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Next: the year's final close, then new rules",
+   "start": 416.9,
+   "end": 484.37,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-123238",
+    "https://citadelwire.com/posts/2026-12-31-153313",
+    "https://citadelwire.com/posts/2026-12-31-001813"
+   ],
+   "lines": [
+    {
+     "t": 416.9,
+     "w": "C",
+     "x": "Looking ahead, two PM is the recommended early finish for US bond trading, and stocks close at four. Both markets are shut tomorrow. The new tariff on refined copper starts just after midnight, and the law restricting AI chip exports is expected to take effect around tomorrow, without the president's signature."
+    },
+    {
+     "t": 435.92,
+     "w": "M",
+     "x": "Tomorrow afternoon, the US flight ban over eastern Cuba is due to expire at two, and the truce between Russia and Ukraine is due to end at about four. On the California storm, Citadel Wire hasn't published anything newer since our last show."
+    },
+    {
+     "t": 450.94,
+     "w": "C",
+     "x": "That's the two PM edition of BW1 News. You can read more on every one of these stories at Citadel Wire. I'm Nora."
+    },
+    {
+     "t": 458.87,
+     "w": "M",
+     "x": "And I'm Theo. Join us again at five PM, when we'll have the closing prices from the last session of 2026, and anything new on those Cuba bets. See you then, freaks."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 49167,
+  "btcChg": 1.9872,
+  "gold": 3583.85,
+  "goldChg": 1.7561,
+  "brent": 90.021,
+  "brentChg": 6.2546,
+  "spx": 7224.85,
+  "spxChg": -1.3538,
+  "us10y": 5.18585,
+  "us10yChg": 2.8102,
+  "block": 982497,
+  "ts": 1798741066928
+ },
+ "agenda": [
+  {
+   "ts": 1798750800000,
+   "text": "US stocks close for the last time in 2026."
+  },
+  {
+   "ts": 1798779660000,
+   "text": "A 15% US tariff on refined copper imports takes effect."
+  },
+  {
+   "ts": 1798830000000,
+   "text": "The US flight ban over eastern Cuba is due to expire."
+  },
+  {
+   "ts": 1798837200000,
+   "text": "The 48-hour New Year's truce between Russia and Ukraine is due to end."
+  },
+  {
+   "ts": 1798930800000,
+   "text": "Mizuho Bank's online and mobile banking is due back."
+  }
+ ]
+}

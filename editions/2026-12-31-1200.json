@@ -1,0 +1,385 @@
+{
+ "made": 1798735282529,
+ "edition": "Noon",
+ "shift": "afternoon",
+ "hosts": [
+  "Nora",
+  "Theo"
+ ],
+ "dur": 477.37,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 41.14,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "Floods and mudslides threaten southern California, and the Rose Parade is postponed for the first time."
+    },
+    {
+     "t": 7.47,
+     "w": "M",
+     "x": "One of Bitcoin's best-known cryptographers says long-term savings should eventually move to stronger keys."
+    },
+    {
+     "t": 14.0,
+     "w": "C",
+     "x": "And a CIA assessment that leaked to the press raises questions about the drone threat from Cuba."
+    },
+    {
+     "t": 24.54,
+     "w": "C",
+     "x": "Good afternoon, freaks. It's Thursday, December thirty-first, the last day of the year, and this is the noon edition of BW1 News. I'm Nora."
+    },
+    {
+     "t": 34.25,
+     "w": "M",
+     "x": "And I'm Theo. We're working from Citadel Wire's reporting, and we'll begin on the West Coast."
+    }
+   ]
+  },
+  {
+   "id": "storm",
+   "desk": "world",
+   "title": "Storm postpones the Rose Parade",
+   "start": 41.14,
+   "end": 87.96,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-160013"
+   ],
+   "lines": [
+    {
+     "t": 41.14,
+     "w": "M",
+     "x": "Forecasters have issued a rare high-risk warning for floods and mudslides in southern California. The Guardian reports that a storm from the Gulf of Alaska could drop as much as sixteen inches of rain on the mountains, over thirty-six hours."
+    },
+    {
+     "t": 55.49,
+     "w": "C",
+     "x": "How many people are being told to leave?"
+    },
+    {
+     "t": 57.81,
+     "w": "M",
+     "x": "The orders cover about two hundred properties in Los Angeles County. Warnings cover far more than that, over eight hundred thousand structures."
+    },
+    {
+     "t": 66.49,
+     "w": "C",
+     "x": "The storm has already hit the north of the state. San Francisco's airport set an hourly rainfall record, going back to 1945, and more than twenty-five thousand customers lost power."
+    },
+    {
+     "t": 78.2,
+     "w": "M",
+     "x": "And it has forced a change to a New Year tradition. The Rose Parade is postponed, and the Guardian says that has never happened before."
+    }
+   ]
+  },
+  {
+   "id": "bitcoin",
+   "desk": "bitcoin",
+   "title": "Adam Back: move old coins to stronger keys",
+   "start": 87.96,
+   "end": 149.94,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-161013",
+    "https://citadelwire.com/posts/2026-12-31-010726"
+   ],
+   "lines": [
+    {
+     "t": 87.96,
+     "w": "C",
+     "x": "Now to Bitcoin, and new advice for anyone planning to hold it for decades. It comes from Adam Back, the cryptographer who runs Blockstream."
+    },
+    {
+     "t": 96.92,
+     "w": "M",
+     "x": "He's responding to yesterday's warning from five US agencies about older encryption. It didn't name Bitcoin, but Back argues that long-term holders should eventually move to a larger type of key, with a wider safety margin."
+    },
+    {
+     "t": 110.31,
+     "w": "C",
+     "x": "Does he think today's keys can be broken?"
+    },
+    {
+     "t": 112.67,
+     "w": "M",
+     "x": "No, he says they'd still be expensive to attack. He suspects that recent AI-assisted math has narrowed the margin, and he calls that speculation. For coins left untouched for ten years or more, he'd add a second kind of signature as a backup."
+    },
+    {
+     "t": 127.99,
+     "w": "C",
+     "x": "Not everybody agrees. Another developer, Brandon Black, told Back he was \"just guessing.\" Black plans to keep his current keys until somebody proves the margin has shrunk, though he'd welcome the larger ones as an option."
+    },
+    {
+     "t": 141.78,
+     "w": "M",
+     "x": "And nobody can switch yet. The new key types are early drafts, with no timeline for bringing them to Bitcoin."
+    }
+   ]
+  },
+  {
+   "id": "cuba",
+   "desk": "world",
+   "title": "CIA doubted Cuban drones' reach, reports say",
+   "start": 149.94,
+   "end": 197.78,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-153313"
+   ],
+   "lines": [
+    {
+     "t": 149.94,
+     "w": "C",
+     "x": "Turning to Cuba, where a leaked assessment is at odds with White House claims about Cuban drones. Theo, what does it say?"
+    },
+    {
+     "t": 157.39,
+     "w": "M",
+     "x": "CNN and The Telegraph report that the CIA looked at Cuba's homemade drones, and concluded they couldn't reach the US mainland. It saw them mainly as a deterrent."
+    },
+    {
+     "t": 167.58,
+     "w": "C",
+     "x": "The CIA declined to comment, and the document isn't public. There have been no further American strikes since Monday's attack on the port of Havana, and no military response from Cuba."
+    },
+    {
+     "t": 178.74,
+     "w": "M",
+     "x": "The US ban on flights over eastern Cuba didn't expire yesterday, after all. The Federal Aviation Administration has extended it until two PM Eastern tomorrow, citing military activity."
+    },
+    {
+     "t": 190.22,
+     "w": "C",
+     "x": "What about flights to Havana?"
+    },
+    {
+     "t": 191.95,
+     "w": "M",
+     "x": "American Airlines and Southwest are aiming to start those again on Saturday."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "US answers Kim on nuclear weapons",
+   "start": 197.78,
+   "end": 249.34,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-160013",
+    "https://citadelwire.com/posts/2026-12-31-150013"
+   ],
+   "lines": [
+    {
+     "t": 197.78,
+     "w": "C",
+     "x": "In other news, Washington has answered Kim Jong Un. The State Department says it still wants North Korea to give up all its nuclear weapons, and that it's open to talks without preconditions. Yonhap reports that."
+    },
+    {
+     "t": 210.94,
+     "w": "M",
+     "x": "On Tuesday, Kim spoke of good feelings toward President Trump. But he said better relations depend on the US accepting North Korea as a nuclear power, and he promised to expand his arsenal."
+    },
+    {
+     "t": 223.29,
+     "w": "C",
+     "x": "In New Mexico, a state truth commission has published its report on Jeffrey Epstein's ranch. It says he avoided registering there as a sex offender after his 2008 guilty plea in Florida, through legal loopholes and weak oversight."
+    },
+    {
+     "t": 237.21,
+     "w": "M",
+     "x": "The report documents decades of trafficking at the ranch that was never prosecuted. The commission proposes eighteen legal reforms, and a state criminal investigation is still open."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Oil up 5.9%, Bitcoin 1.5%; S&P down 1.4%",
+   "start": 249.34,
+   "end": 331.04,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-161013",
+    "https://citadelwire.com/posts/2026-12-31-160013",
+    "https://citadelwire.com/posts/2026-12-31-100013"
+   ],
+   "lines": [
+    {
+     "t": 249.34,
+     "w": "M",
+     "x": "We're a few hours from the final closing bell of 2026. For the markets desk, here's Allison. Which prices have changed the most since this time yesterday?"
+    },
+    {
+     "t": 258.52,
+     "w": "P",
+     "x": "Oil has, Theo. As of ten past eleven Eastern, Brent crude is up five point nine percent in twenty-four hours, at just under ninety dollars a barrel. OilPrice ties the rise to reports that President Trump is weighing new strikes on Iran."
+    },
+    {
+     "t": 273.75,
+     "w": "P",
+     "x": "The S&P 500 is down one point four percent, at about seventy-two hundred and fifty. Gold is up one point two percent, at about thirty-five hundred and seventy dollars an ounce. The ten-year Treasury yield rose over the same period, from about five point zero five percent to five point one seven percent."
+    },
+    {
+     "t": 293.08,
+     "w": "C",
+     "x": "And where is Bitcoin?"
+    },
+    {
+     "t": 294.69,
+     "w": "P",
+     "x": "It's at about forty-nine thousand, four hundred and fifty dollars. That's up one point five percent in a day, and down about thirteen hundred dollars since nine thirty this morning. Over the past year, Bitcoin is down forty-four percent, Brent is up forty-eight percent, and the S&P 500 is up six percent."
+    },
+    {
+     "t": 314.07,
+     "w": "P",
+     "x": "One company story, too. The utility Xcel Energy has signed a twenty-year deal to power a data center for a large cloud company it didn't name. Reuters says it involves about eight billion dollars of investment. That's the latest from here, Nora."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "What WhatsApp's Mac app can log",
+   "start": 331.04,
+   "end": 386.39,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-144813",
+    "https://citadelwire.com/posts/2026-12-31-160013"
+   ],
+   "lines": [
+    {
+     "t": 331.04,
+     "w": "C",
+     "x": "Researchers have taken apart WhatsApp's app for the Mac, to see what it can record about your chats. Jade has been through the findings for our tech desk. Can it read your messages?"
+    },
+    {
+     "t": 341.2,
+     "w": "T",
+     "x": "They found no sign of that, Nora. The encryption holds. But the firm Symbolic Software says the app has code to log how you behave around a message, like when you start typing and then delete it, or how loud a voice note was."
+    },
+    {
+     "t": 354.74,
+     "w": "M",
+     "x": "So is WhatsApp collecting all of that?"
+    },
+    {
+     "t": 357.25,
+     "w": "T",
+     "x": "That isn't established. The most detailed log, with a hundred and ninety-eight fields for each conversation, is switched off by default. The researchers can't say whether it's on for anyone, and Meta hadn't responded publicly as of this morning."
+    },
+    {
+     "t": 371.2,
+     "w": "T",
+     "x": "If you have an Android phone, check that it's up to date. Kaspersky has found a fake VPN app that takes full control of unpatched phones, and steals the keys to cryptocurrency wallets. Google fixed the flaw it uses in November."
+    }
+   ]
+  },
+  {
+   "id": "code",
+   "desk": "code",
+   "title": "GitHub: one customer's tokens exposed",
+   "start": 386.39,
+   "end": 415.19,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-151513"
+   ],
+   "lines": [
+    {
+     "t": 386.39,
+     "w": "M",
+     "x": "There's more this hour on that GitHub security flaw. What should developers do about it?"
+    },
+    {
+     "t": 391.29,
+     "w": "T",
+     "x": "Very little, it turns out. The problem was in GitHub's own systems, not in anyone's code. Its technology chief, Vladimir Fedorov, says there's no need to replace your tokens. One customer was an exception, and has been told."
+    },
+    {
+     "t": 405.73,
+     "w": "T",
+     "x": "Do look for stuck jobs from yesterday, though. The emergency fix caused two disruptions of about four hours each. Over to you, Theo."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Next: the last closing bell of 2026",
+   "start": 415.19,
+   "end": 477.37,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-123238",
+    "https://citadelwire.com/posts/2026-12-31-153313",
+    "https://citadelwire.com/posts/2026-12-30-151514"
+   ],
+   "lines": [
+    {
+     "t": 415.19,
+     "w": "M",
+     "x": "Let's look at what's left of 2026. The recommended early finish for US bond trading is at two PM Eastern, and the stock market closes at four. In Japan, Mizuho Bank's online banking is due to be offline from now until Saturday evening, Eastern time."
+    },
+    {
+     "t": 431.23,
+     "w": "C",
+     "x": "Just after midnight, the new tariff on refined copper takes effect. We're also watching for word from Israel's security cabinet, which was due to meet today, and for any decision from President Trump on Iran. Neither has been reported so far."
+    },
+    {
+     "t": 445.28,
+     "w": "M",
+     "x": "That wraps up the noon edition of BW1 News. The full stories are on Citadel Wire. I'm Theo."
+    },
+    {
+     "t": 451.95,
+     "w": "C",
+     "x": "And I'm Nora. We'll both be here again at two PM, just as bond trading winds down, with the latest on that California storm. Until then, take care, freaks."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 49447,
+  "btcChg": 1.4651,
+  "gold": 3569.65,
+  "goldChg": 1.1634,
+  "brent": 89.8515,
+  "brentChg": 5.897,
+  "spx": 7250.55,
+  "spxChg": -1.3678,
+  "us10y": 5.1688,
+  "us10yChg": 2.2816,
+  "block": 982481,
+  "ts": 1798733450893
+ },
+ "agenda": [
+  {
+   "ts": 1798743600000,
+   "text": "Recommended early close for US bond trading."
+  },
+  {
+   "ts": 1798750800000,
+   "text": "US stocks close for the last time in 2026."
+  },
+  {
+   "ts": 1798779660000,
+   "text": "A 15% US tariff on refined copper imports takes effect."
+  },
+  {
+   "ts": 1798830000000,
+   "text": "The US flight ban over eastern Cuba is due to expire."
+  },
+  {
+   "ts": 1798837260000,
+   "text": "The 48-hour New Year's truce between Russia and Ukraine is due to end."
+  },
+  {
+   "ts": 1798930800000,
+   "text": "Mizuho Bank's online and mobile banking is due back."
+  }
+ ]
+}

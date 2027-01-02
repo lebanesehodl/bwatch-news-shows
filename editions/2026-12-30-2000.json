@@ -1,0 +1,392 @@
+{
+ "made": 1798677569753,
+ "edition": "8 PM",
+ "shift": "night",
+ "hosts": [
+  "Elena",
+  "James"
+ ],
+ "dur": 503.1,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 43.2,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "Five US agencies name the encryption they want replaced, and one deadline moves up by about three years."
+    },
+    {
+     "t": 8.48,
+     "w": "M",
+     "x": "The Pentagon says China's military buildup is raising the risk of a showdown over Taiwan."
+    },
+    {
+     "t": 14.9,
+     "w": "C",
+     "x": "And a sweeping AI chip law is about to take effect, without the president's signature."
+    },
+    {
+     "t": 25.47,
+     "w": "C",
+     "x": "Good evening, freaks. You're listening to the eight PM edition of BW1 News, on Wednesday, December thirtieth. I'm Elena."
+    },
+    {
+     "t": 33.98,
+     "w": "M",
+     "x": "And I'm James. Tonight's news comes from Citadel Wire, and we're starting with the locks that protect the internet."
+    }
+   ]
+  },
+  {
+   "id": "encryption",
+   "desk": "tech",
+   "title": "US agencies want older encryption retired",
+   "start": 43.2,
+   "end": 113.7,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-30-231740",
+    "https://citadelwire.com/posts/2026-12-30-230013"
+   ],
+   "lines": [
+    {
+     "t": 43.2,
+     "w": "C",
+     "x": "The National Security Agency and four other US offices put out a joint statement today. They named specific kinds of encryption that they want replaced sooner, because of new mathematical discoveries made with the help of AI."
+    },
+    {
+     "t": 57.09,
+     "w": "M",
+     "x": "Which kinds are we talking about? Would an ordinary person be using them?"
+    },
+    {
+     "t": 61.47,
+     "w": "C",
+     "x": "Very likely. One is called P-256. Reuters and The New York Times report that the standards on the list are widely used in messaging apps, web browsing and online banking."
+    },
+    {
+     "t": 73.74,
+     "w": "M",
+     "x": "And there's a new date attached to this, isn't there?"
+    },
+    {
+     "t": 76.88,
+     "w": "C",
+     "x": "There is. The standards agency, NIST, says the smaller elliptic curves, that one included, are now deprecated. After the end of 2027, they won't be allowed for new keys and signatures. The earlier target was 2030."
+    },
+    {
+     "t": 93.19,
+     "w": "M",
+     "x": "So how worried should people be tonight?"
+    },
+    {
+     "t": 96.17,
+     "w": "C",
+     "x": "The agencies say their view from early December hasn't changed. They don't see an immediate and widespread threat. They also didn't publish an attack method, or any proof. They want a faster move to encryption built to resist quantum computers."
+    }
+   ]
+  },
+  {
+   "id": "bitcoin",
+   "desk": "bitcoin",
+   "title": "What the warning means for Bitcoin",
+   "start": 113.7,
+   "end": 159.68,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-30-231740",
+    "https://citadelwire.com/posts/2026-12-30-230013",
+    "https://citadelwire.com/posts/2026-12-30-220013"
+   ],
+   "lines": [
+    {
+     "t": 113.7,
+     "w": "M",
+     "x": "That brings us to Bitcoin, which relies on elliptic curves for its signatures. Elena, does the government's statement mention it?"
+    },
+    {
+     "t": 122.31,
+     "w": "C",
+     "x": "Not by name, and it doesn't name Bitcoin's particular curve, either. But Citadel Wire says the wording implies curves of that size belong in the group that should move quickly. That's the second tier, not the one the agencies want dealt with right away."
+    },
+    {
+     "t": 137.9,
+     "w": "M",
+     "x": "What's the practical advice for someone holding bitcoin?"
+    },
+    {
+     "t": 141.57,
+     "w": "C",
+     "x": "Citadel Wire points to a basic habit: don't reuse addresses. And developers are already working on alternatives. The Waystone drafts, published today, would add new signature options, and their authors recommend that wallets adopt stronger cryptography."
+    }
+   ]
+  },
+  {
+   "id": "ukraine",
+   "desk": "world",
+   "title": "Truce begins after strike kills 18 in Kursk",
+   "start": 159.68,
+   "end": 202.37,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-30-220013",
+    "https://citadelwire.com/posts/2026-12-30-210014"
+   ],
+   "lines": [
+    {
+     "t": 159.68,
+     "w": "C",
+     "x": "Turning to the war in Ukraine, the New Year's truce is now in effect. The BBC reports that it began at about four this afternoon, Eastern time, and it's meant to last forty-eight hours."
+    },
+    {
+     "t": 171.7,
+     "w": "M",
+     "x": "The hours before it were deadly. The governor of Russia's Kursk region says a Ukrainian drone strike on the town of Lgov killed eighteen people, and injured forty."
+    },
+    {
+     "t": 183.87,
+     "w": "C",
+     "x": "And overnight, Russian attacks had cut power and water in Kyiv."
+    },
+    {
+     "t": 188.65,
+     "w": "M",
+     "x": "Do the leaders agree on where this is heading?"
+    },
+    {
+     "t": 191.49,
+     "w": "C",
+     "x": "They don't. President Trump has said that Vladimir Putin wants to end the war. Ukraine's president, Volodymyr Zelensky, rejects that claim."
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "desk": "world",
+   "title": "Pentagon sees rising risk over Taiwan",
+   "start": 202.37,
+   "end": 252.9,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-30-230013"
+   ],
+   "lines": [
+    {
+     "t": 202.37,
+     "w": "M",
+     "x": "The Pentagon has published its annual report on China's military, and it warns that the risk of a US showdown over Taiwan is rising."
+    },
+    {
+     "t": 211.66,
+     "w": "C",
+     "x": "What's behind that assessment?"
+    },
+    {
+     "t": 213.53,
+     "w": "M",
+     "x": "The pace of the buildup, and what the report calls Beijing's growing confidence in military escalation. It looks ahead to 2027, the projected deadline for China's forces to be ready. But defense officials say recent purges of senior commanders could still hamper that."
+    },
+    {
+     "t": 232.87,
+     "w": "C",
+     "x": "There's a spying case involving China tonight, too. The New York Times reports that Chinese intelligence used a lawyer at the American firm WilmerHale to pursue sexual relationships with US diplomats in Beijing, in an effort to collect secrets. The firm fired her in 2024."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Vance and Rubio due at Trump's Iran meeting",
+   "start": 252.9,
+   "end": 307.22,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-30-220013",
+    "https://citadelwire.com/posts/2026-12-31-000013"
+   ],
+   "lines": [
+    {
+     "t": 252.9,
+     "w": "M",
+     "x": "At Mar-a-Lago, President Trump was due to meet his national security team this evening, to weigh going back to major combat operations in Iran. Citadel Wire has no word yet on the outcome."
+    },
+    {
+     "t": 265.91,
+     "w": "C",
+     "x": "We do know more about who was expected. Two American officials told Axios the list includes Vice President Vance, Secretary of State Marco Rubio, Defense Secretary Pete Hegseth, and the head of the CIA."
+    },
+    {
+     "t": 279.91,
+     "w": "M",
+     "x": "In India, the government has set up a commission to redraw an electoral map that's been frozen since 1971. The lower house of parliament would grow from five hundred and forty-three seats to at least eight hundred and sixteen."
+    },
+    {
+     "t": 295.51,
+     "w": "C",
+     "x": "DW reports that opposition parties fear the new map will favor northern states, where Prime Minister Modi's party has more support. The government denies that."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Bitcoin up 4.3%; oil down 1.7%, S&P 0.8%",
+   "start": 307.22,
+   "end": 380.58,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-001813",
+    "https://citadelwire.com/posts/2026-12-31-000013",
+    "https://citadelwire.com/posts/2026-12-30-220013"
+   ],
+   "lines": [
+    {
+     "t": 307.22,
+     "w": "M",
+     "x": "Finley is at the markets desk with prices from about seven twenty this evening. Where does Bitcoin stand compared with a day ago?"
+    },
+    {
+     "t": 315.33,
+     "w": "P",
+     "x": "It's up four point three percent over twenty-four hours, James, at about fifty thousand, one hundred and thirty dollars. The S&P 500 is down eight tenths of a percent, at about seventy-three hundred and twenty-three."
+    },
+    {
+     "t": 328.91,
+     "w": "P",
+     "x": "Brent crude is down one point seven percent, at about eighty-five dollars and forty cents a barrel. Gold is down six tenths of a percent, at about thirty-five hundred and twenty-two dollars an ounce. The ten-year Treasury yield is up about three hundredths of a point, at five point zero six percent."
+    },
+    {
+     "t": 347.13,
+     "w": "C",
+     "x": "South Korea's inflation figures came out this evening as well. What do they show for the year, Finley?"
+    },
+    {
+     "t": 352.72,
+     "w": "P",
+     "x": "Yonhap reports that consumer prices rose two point seven percent in 2026, the largest annual increase in three years."
+    },
+    {
+     "t": 361.44,
+     "w": "P",
+     "x": "In Hong Kong, two Chinese chip companies began trading. Bloomberg says the memory maker XTX rose one hundred and fourteen percent in its debut, and the AI chip designer CVA Innovation rose one hundred and ten percent. That's where prices are, Elena."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "AI chip law to start without Trump signing",
+   "start": 380.58,
+   "end": 446.26,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-001813"
+   ],
+   "lines": [
+    {
+     "t": 380.58,
+     "w": "C",
+     "x": "From chip companies to the chips themselves, and a law that could decide who gets to buy them. Jade is at the tech desk. When does it start?"
+    },
+    {
+     "t": 389.79,
+     "w": "T",
+     "x": "On or about January first, Elena, though some legal analysts say the official date could be January second. President Trump had pledged to sign it. On Sunday he reversed that, and called it misguided, but he didn't veto it."
+    },
+    {
+     "t": 403.91,
+     "w": "M",
+     "x": "What changes on the first day?"
+    },
+    {
+     "t": 406.0,
+     "w": "T",
+     "x": "Exporters will need a license to ship advanced AI chips to buyers tied to twenty-two countries, including China, Russia and Iran. For the top tier, such as Nvidia's Blackwell class, the answer has to be no. Civil penalties go up fourfold, to one point two million dollars per violation, or four times the value of the deal."
+    },
+    {
+     "t": 426.46,
+     "w": "M",
+     "x": "And what about companies that just rent the computing power over the internet, Jade?"
+    },
+    {
+     "t": 431.12,
+     "w": "T",
+     "x": "Rules for that are due by early March. Within a year, chips will also need a way to verify where they are, to catch smuggling. Beijing has promised what it calls resolute countermeasures. James, over to you for what's next."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Next: China's factory numbers at 8:30",
+   "start": 446.26,
+   "end": 503.1,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-30-132714",
+    "https://citadelwire.com/posts/2026-12-30-151514",
+    "https://citadelwire.com/posts/2026-12-30-220013"
+   ],
+   "lines": [
+    {
+     "t": 446.26,
+     "w": "M",
+     "x": "Coming up at eight thirty tonight, Eastern time, China publishes its official factory and services figures for December. They'll show whether factory activity shrank for a third month in a row."
+    },
+    {
+     "t": 458.84,
+     "w": "C",
+     "x": "Tomorrow, more prisoner exchanges are expected between Russia and Ukraine. And at noon Eastern, Japan's Mizuho Bank takes its online and mobile banking down for fifty-four hours, as a precaution."
+    },
+    {
+     "t": 472.12,
+     "w": "M",
+     "x": "That's it for the eight PM edition. I'm James."
+    },
+    {
+     "t": 475.68,
+     "w": "C",
+     "x": "And I'm Elena. We'll both be back at eleven PM with those numbers from China, and anything that comes out of the president's meeting on Iran. Thanks for spending part of your evening with BW1 News."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 50127.5,
+  "btcChg": 4.2585,
+  "gold": 3521.85,
+  "goldChg": -0.6138,
+  "brent": 85.4125,
+  "brentChg": -1.688,
+  "spx": 7322.55,
+  "spxChg": -0.8362,
+  "us10y": 5.06015,
+  "us10yChg": 0.6654,
+  "block": 982379,
+  "ts": 1798676335360
+ },
+ "agenda": [
+  {
+   "ts": 1798680600000,
+   "text": "China publishes its official factory and services gauges for December."
+  },
+  {
+   "ts": 1798736400000,
+   "text": "Japan's Mizuho Bank takes its online and mobile banking offline for 54 hours."
+  },
+  {
+   "ts": 1798779600000,
+   "text": "The AI chip export law is due to take effect on or about January 1, without President Trump's signature."
+  },
+  {
+   "ts": 1798837260000,
+   "text": "The 48-hour New Year's truce between Russia and Ukraine is due to end."
+  },
+  {
+   "ts": 1798952400000,
+   "text": "The new US Congress convenes, with Democrats in control of both chambers."
+  },
+  {
+   "ts": 1799384400000,
+   "text": "Russia's criminal law on unregistered mining takes effect."
+  }
+ ]
+}

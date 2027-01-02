@@ -1,0 +1,361 @@
+{
+ "made": 1798850489255,
+ "edition": "8 PM",
+ "shift": "night",
+ "hosts": [
+  "Elena",
+  "James"
+ ],
+ "dur": 520.48,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 41.79,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "The US and Israel are bombing Iran again, and Iran is firing missiles at Israel."
+    },
+    {
+     "t": 7.34,
+     "w": "M",
+     "x": "The Wall Street Journal reports that American forces are moving into place for a possible second strike on Cuba."
+    },
+    {
+     "t": 14.62,
+     "w": "C",
+     "x": "And the New Year's truce in Ukraine has run out, with another one planned for next week."
+    },
+    {
+     "t": 24.7,
+     "w": "C",
+     "x": "Good evening, freaks. It's Friday, January first, 2027, and this is the eight PM edition of BW1 News. I'm Elena."
+    },
+    {
+     "t": 34.2,
+     "w": "M",
+     "x": "And I'm James. Our news comes from Citadel Wire, and tonight it starts in Iran."
+    }
+   ]
+  },
+  {
+   "id": "iran",
+   "desk": "world",
+   "title": "US and Israel launch new strikes on Iran",
+   "start": 41.79,
+   "end": 160.11,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-234343",
+    "https://citadelwire.com/posts/2027-01-01-225459",
+    "https://citadelwire.com/posts/2027-01-01-221104",
+    "https://citadelwire.com/posts/2027-01-01-020014"
+   ],
+   "lines": [
+    {
+     "t": 41.79,
+     "w": "C",
+     "x": "President Trump has confirmed that the United States is striking Iran, using missiles, aircraft and drones. His statement came at about twenty-five past six this evening, Eastern. A minute later, Israel's military said it's a joint campaign, called Operation True Alliance."
+    },
+    {
+     "t": 60.07,
+     "w": "M",
+     "x": "What do we know about the targets so far?"
+    },
+    {
+     "t": 62.78,
+     "w": "C",
+     "x": "Israel says the opening strikes went after military commanders, missile launch sites and air defenses, in central and western Iran. Iranian state media reports explosions in at least ten cities, including Tehran, Isfahan and Mashhad."
+    },
+    {
+     "t": 78.94,
+     "w": "M",
+     "x": "And Mashhad is where Iran's supreme leader may have been. Axios, Fox News and The New York Times all cite officials or other sources who say Israel tried to kill Ayatollah Mojtaba Khamenei there."
+    },
+    {
+     "t": 94.04,
+     "w": "C",
+     "x": "His condition isn't known. There are claims online that he was killed, but as of about a quarter to seven, no government or military had confirmed that he was hurt, or even there. Iranian authorities hadn't commented."
+    },
+    {
+     "t": 108.03,
+     "w": "M",
+     "x": "His father, Ali Khamenei, was killed last February, in the opening strike of the war. Elena, how has Iran responded tonight?"
+    },
+    {
+     "t": 117.61,
+     "w": "C",
+     "x": "Its state broadcaster announced a first wave of missiles. Israel's military confirmed that ballistic missiles were heading toward Israel, and said its air defenses were engaging them. We don't have any reports yet on casualties, on either side."
+    },
+    {
+     "t": 133.07,
+     "w": "M",
+     "x": "The president has also given Iran a warning about oil and gas. He says any Iranian attack on energy sites in the region would bring simultaneous strikes on Iran's own energy, infrastructure and economy."
+    },
+    {
+     "t": 147.77,
+     "w": "C",
+     "x": "Earlier today, he told reporters that nothing was imminent. But Axios reports that he'd already made the decision on Thursday evening, even though aides urged him against it."
+    }
+   ]
+  },
+  {
+   "id": "bitcoin",
+   "desk": "bitcoin",
+   "title": "Bitcoin Core gets two maintenance releases",
+   "start": 160.11,
+   "end": 212.92,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-214514"
+   ],
+   "lines": [
+    {
+     "t": 160.11,
+     "w": "M",
+     "x": "Let's move to Bitcoin, where there are updates this week for people who run a node. Bitcoin Core, the software, has two new maintenance releases, versions 32.2 and 31.4."
+    },
+    {
+     "t": 173.9,
+     "w": "C",
+     "x": "Why are there two at once, and what's changed in them?"
+    },
+    {
+     "t": 177.42,
+     "w": "M",
+     "x": "They cover two branches of the software, so people on either one can get the fixes without a major upgrade. Citadel Wire's weekly review lists bug fixes, faster performance, and updates to keep wallets compatible. And a new version of the Payjoin developer kit adds quantum-resistant encryption to the messages that wallets send each other to coordinate a payment."
+    },
+    {
+     "t": 201.68,
+     "w": "C",
+     "x": "The same review has a number on mining. It says ten publicly traded miners sold ninety-nine thousand, one hundred bitcoin in 2026."
+    }
+   ]
+  },
+  {
+   "id": "cuba",
+   "desk": "world",
+   "title": "US readies for possible second Cuba strike",
+   "start": 212.92,
+   "end": 278.81,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-221104",
+    "https://citadelwire.com/posts/2027-01-01-230014"
+   ],
+   "lines": [
+    {
+     "t": 212.92,
+     "w": "C",
+     "x": "Iran isn't the only place where American forces are on the move. The Wall Street Journal reports that the US is positioning equipment for a possible second round of airstrikes on Cuba."
+    },
+    {
+     "t": 224.16,
+     "w": "M",
+     "x": "Has the president signed off on that, Elena?"
+    },
+    {
+     "t": 226.75,
+     "w": "C",
+     "x": "Not according to the Journal. US officials told the paper that he hasn't made a final decision, and that he still wants room for diplomacy. Washington made sweeping demands after Monday's strikes, and they haven't led to negotiations."
+    },
+    {
+     "t": 241.47,
+     "w": "M",
+     "x": "The flight ban over eastern Cuba has been extended, too. It was due to end this afternoon, and now it runs until two PM on Sunday, Eastern. It covers Santiago and Guantánamo, but not Havana."
+    },
+    {
+     "t": 256.02,
+     "w": "C",
+     "x": "Sunday is also when Democrats take control of both the House and the Senate. They're planning a House vote next week on a resolution to restrict military action against Cuba that hasn't been authorized."
+    },
+    {
+     "t": 268.49,
+     "w": "M",
+     "x": "Radio Free Europe reports that they'd need some Republicans to join them, because they don't have enough votes to overcome a filibuster or a veto."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "New Year's truce in Ukraine runs out",
+   "start": 278.81,
+   "end": 331.92,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-230014"
+   ],
+   "lines": [
+    {
+     "t": 278.81,
+     "w": "M",
+     "x": "Around the world now, and first to Ukraine. The forty-eight-hour truce with Russia expired just after four this afternoon, Eastern. The news agency AFP says there weren't any major airstrikes during it, but each side accuses the other of violations."
+    },
+    {
+     "t": 297.53,
+     "w": "C",
+     "x": "Ukraine says those violations killed six civilians and wounded fifteen. The two sides did exchange fourteen hundred prisoners. Another truce is set for January sixth to eighth, and a further exchange is planned around the seventh, with five hundred people from each side."
+    },
+    {
+     "t": 314.52,
+     "w": "M",
+     "x": "In Gaza, medics told the BBC that Israeli strikes and shelling killed twenty Palestinians on New Year's Day. Seven were from one family, including two children. Israel's military says it killed more than five militants."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Bitcoin down 4.3%, oil up 3.1% in a day",
+   "start": 331.92,
+   "end": 396.52,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-000014",
+    "https://citadelwire.com/posts/2027-01-01-234343",
+    "https://citadelwire.com/posts/2027-01-01-225459",
+    "https://citadelwire.com/posts/2027-01-01-214514"
+   ],
+   "lines": [
+    {
+     "t": 331.92,
+     "w": "C",
+     "x": "Most markets are closed for the holiday, but there are still prices coming through Citadel Wire's feed. Finley is at the markets desk. Where did oil go after the strikes on Iran?"
+    },
+    {
+     "t": 342.83,
+     "w": "P",
+     "x": "Brent crude was at about ninety-three dollars and twenty-five cents a barrel at seven o'clock, Elena, up three point one percent from a day earlier."
+    },
+    {
+     "t": 351.88,
+     "w": "P",
+     "x": "Bitcoin is down four point three percent over the same day, at about forty-seven thousand, two hundred and sixty dollars. Gold is down four tenths of a percent, at roughly thirty-five hundred and seventy dollars an ounce."
+    },
+    {
+     "t": 364.88,
+     "w": "P",
+     "x": "The S&P 500 is down six tenths of a percent, at about seventy-two hundred. And the ten-year Treasury yield is up about one hundredth of a percentage point, at five point two percent."
+    },
+    {
+     "t": 376.84,
+     "w": "M",
+     "x": "Is there a reported link between those moves and the strikes?"
+    },
+    {
+     "t": 380.96,
+     "w": "P",
+     "x": "Citadel Wire says that markets repriced right after the first reports, in thin holiday trading. Over the week, the ten-year yield is up from just under five percent on Monday. James, that's the picture from here."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "AI took 80% of record US startup funding",
+   "start": 396.52,
+   "end": 456.13,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-230014",
+    "https://citadelwire.com/posts/2027-01-01-140014"
+   ],
+   "lines": [
+    {
+     "t": 396.52,
+     "w": "M",
+     "x": "On to technology, and a record year for young companies raising money. Jade has that on the tech desk. How much of it went to artificial intelligence?"
+    },
+    {
+     "t": 407.27,
+     "w": "T",
+     "x": "About eighty percent of it, James. US startups raised six hundred and eighteen point five billion dollars in 2026, and that's nearly double the year before. The figures are from PitchBook, and GeekWire reported them."
+    },
+    {
+     "t": 420.51,
+     "w": "T",
+     "x": "The largest venture deal in the world last quarter went to a space company, though. Blue Origin raised ten billion dollars."
+    },
+    {
+     "t": 428.1,
+     "w": "C",
+     "x": "All that AI needs electricity as well. Is anyone building new power for it?"
+    },
+    {
+     "t": 433.44,
+     "w": "T",
+     "x": "An American company called Last Energy wants to, in south Wales. The Guardian reports that it's planning four small nuclear reactors, to power a paper mill and proposed data centers. The project would cost three hundred million pounds."
+    },
+    {
+     "t": 448.12,
+     "w": "T",
+     "x": "Decisions from Welsh authorities and the nuclear regulator are due by the end of this year. Elena, back to you."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "world",
+   "title": "Next: Iran, and a new Congress on Sunday",
+   "start": 456.13,
+   "end": 520.48,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-234343",
+    "https://citadelwire.com/posts/2027-01-01-020014",
+    "https://citadelwire.com/posts/2027-01-01-221104",
+    "https://citadelwire.com/posts/2027-01-01-123313"
+   ],
+   "lines": [
+    {
+     "t": 456.13,
+     "w": "C",
+     "x": "Here's what to watch from here. The biggest open questions are the fate of Iran's supreme leader, and how far tonight's exchange of fire goes."
+    },
+    {
+     "t": 465.52,
+     "w": "M",
+     "x": "Five foreign ministers from the region had planned to be in Tehran on Sunday, for talks on calming things down. We haven't seen any word on whether they're still going."
+    },
+    {
+     "t": 476.42,
+     "w": "C",
+     "x": "Also on Sunday, the new Congress is sworn in, the flight ban over eastern Cuba is due to end at two, and US futures start trading again at six. Those times are Eastern."
+    },
+    {
+     "t": 488.15,
+     "w": "M",
+     "x": "That's the eight PM edition of BW1 News. You'll find the full stories at Citadel Wire. I'm James."
+    },
+    {
+     "t": 495.78,
+     "w": "C",
+     "x": "And I'm Elena. We'll both be here again at eleven PM, with the latest on the strikes in Iran and the missiles fired at Israel. Take care, freaks."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 47263.5,
+  "btcChg": -4.2706,
+  "gold": 3569.75,
+  "goldChg": -0.3531,
+  "brent": 93.251,
+  "brentChg": 3.0603,
+  "spx": 7199.15,
+  "spxChg": -0.6301,
+  "us10y": 5.1968,
+  "us10yChg": 0.1812,
+  "block": 982682,
+  "ts": 1798848067206
+ },
+ "agenda": [
+  {
+   "ts": 1799002800000,
+   "text": "The US flight ban over eastern Cuba is due to expire."
+  },
+  {
+   "ts": 1799017200000,
+   "text": "US futures trading reopens after the New Year's holiday."
+  }
+ ]
+}

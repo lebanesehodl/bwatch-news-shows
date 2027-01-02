@@ -1,0 +1,370 @@
+{
+ "made": 1798688341541,
+ "edition": "11 PM",
+ "shift": "night",
+ "hosts": [
+  "Elena",
+  "James"
+ ],
+ "dur": 520.12,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 44.4,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "The New York Times reports that President Trump is seriously weighing a new round of strikes on Iran."
+    },
+    {
+     "t": 7.56,
+     "w": "M",
+     "x": "Two rival groups of Bitcoin developers move closer on a plan for quantum-resistant signatures."
+    },
+    {
+     "t": 14.55,
+     "w": "C",
+     "x": "And the Australian retailer Woolworths says two cyberattacks cost it about a billion Australian dollars in sales."
+    },
+    {
+     "t": 26.82,
+     "w": "C",
+     "x": "Good evening, freaks. It's Wednesday, December thirtieth, and this is BW1 News with the eleven PM edition. I'm Elena."
+    },
+    {
+     "t": 35.47,
+     "w": "M",
+     "x": "I'm James. Our stories tonight come from Citadel Wire, starting with the president's meeting at Mar-a-Lago."
+    }
+   ]
+  },
+  {
+   "id": "iran",
+   "desk": "world",
+   "title": "Trump seriously weighing new Iran strikes",
+   "start": 44.4,
+   "end": 128.08,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-012213",
+    "https://citadelwire.com/posts/2026-12-30-220013"
+   ],
+   "lines": [
+    {
+     "t": 44.4,
+     "w": "C",
+     "x": "The president gathered his senior national security officials this evening to discuss Iran. The New York Times, citing US and Israeli officials, reports that he's seriously weighing a new round of major military strikes."
+    },
+    {
+     "t": 58.05,
+     "w": "M",
+     "x": "Has he actually made a decision, Elena?"
+    },
+    {
+     "t": 61.02,
+     "w": "C",
+     "x": "Not as far as anyone has said. Officials stressed that nothing is final, and that the scale and timing of any operation are unclear. By about ten past eight Eastern, neither the White House nor the Pentagon had announced an outcome."
+    },
+    {
+     "t": 76.11,
+     "w": "M",
+     "x": "The Times says the push is coming from Trump himself, more than from Israel's new government. It says he's frustrated by weeks of Iranian attacks on commercial ships in the Strait of Hormuz, and by Tehran's silence on an American offer of direct talks."
+    },
+    {
+     "t": 93.99,
+     "w": "C",
+     "x": "Are his advisers united on that?"
+    },
+    {
+     "t": 96.3,
+     "w": "M",
+     "x": "No, the report describes a split. Treasury Secretary Scott Bessent has warned about energy prices and inflation, while Vice President Vance is weighing the political fallout. Israeli forces have been put on high alert."
+    },
+    {
+     "t": 112.26,
+     "w": "C",
+     "x": "The Washington Post, meanwhile, says US intelligence believes Iran is rebuilding its underground missile and drone production, at a rate of hundreds of Shahed drones a month. The administration had said those sites were destroyed."
+    }
+   ]
+  },
+  {
+   "id": "bitcoin",
+   "desk": "bitcoin",
+   "title": "Rival Bitcoin upgrade plans move closer",
+   "start": 128.08,
+   "end": 206.02,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-010726"
+   ],
+   "lines": [
+    {
+     "t": 128.08,
+     "w": "M",
+     "x": "Now to Bitcoin, and a compromise over how to protect it from quantum computers. The developers behind the Waystone proposal have dropped a restriction that was dividing the two sides."
+    },
+    {
+     "t": 140.84,
+     "w": "C",
+     "x": "What was the restriction?"
+    },
+    {
+     "t": 142.46,
+     "w": "M",
+     "x": "Their new type of Bitcoin output would've required stronger cryptography everywhere. Now it would also let people use today's signature curve by itself. Developer Matt Corallo wrote that a consensus change needs broad agreement, and the stricter version wouldn't have it."
+    },
+    {
+     "t": 161.09,
+     "w": "C",
+     "x": "And that brings it close to a competing design called Hashstone, which James O'Beirne published on December nineteenth. He welcomed the move, and so did Blockstream's chief executive, Adam Back."
+    },
+    {
+     "t": 172.92,
+     "w": "M",
+     "x": "Some posts on social media say this is settled. Is it?"
+    },
+    {
+     "t": 177.4,
+     "w": "C",
+     "x": "It isn't. Citadel Wire says these are early drafts. None of them has been merged, there's no code proposed for Bitcoin Core to change the rules, and there's no timeline. Corallo also says there are still technical differences."
+    },
+    {
+     "t": 192.45,
+     "w": "M",
+     "x": "He's urging people not to panic, too. He says no known method on an ordinary computer breaks Bitcoin's current curve. And the group rejects freezing any coins."
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "desk": "tech",
+   "title": "Hacks cost Woolworths A$1 billion in sales",
+   "start": 206.02,
+   "end": 259.01,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-030013",
+    "https://citadelwire.com/posts/2026-12-31-020013"
+   ],
+   "lines": [
+    {
+     "t": 206.02,
+     "w": "C",
+     "x": "In Australia, the retailer Woolworths has told investors what two cyberattacks this month have cost it. They cut sales by about one billion Australian dollars between December eighth and thirtieth. That's roughly six hundred and forty-seven million US dollars."
+    },
+    {
+     "t": 222.73,
+     "w": "M",
+     "x": "Where did most of that come from?"
+    },
+    {
+     "t": 224.87,
+     "w": "C",
+     "x": "From its Australian food business, which accounts for eight hundred and sixty million of it. The BBC and The Guardian report that hackers got data on up to fourteen million customers. Online shopping isn't expected to come back until late January."
+    },
+    {
+     "t": 240.6,
+     "w": "M",
+     "x": "France is dealing with attacks of its own. Hackers defaced the National Assembly's website, and disrupted a portal for parliamentary elections. Prime Minister Sebastien Lecornu warned today that attacks driven by AI are straining the country's defenses."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "34 abducted men found dead in Mozambique",
+   "start": 259.01,
+   "end": 326.63,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-020013",
+    "https://citadelwire.com/posts/2026-12-31-030013"
+   ],
+   "lines": [
+    {
+     "t": 259.01,
+     "w": "C",
+     "x": "In northern Mozambique, the bodies of thirty-four men abducted from three churches have been found. A Catholic bishop told the BBC that they had been beheaded. Gunmen attacked during prayers on December twentieth, killed two people there, and seized about fifty men."
+    },
+    {
+     "t": 276.04,
+     "w": "M",
+     "x": "More than eighteen hundred residents have been displaced. The UN, the US and South Africa are among those condemning the violence, which comes as an Islamist insurgency expands."
+    },
+    {
+     "t": 289.02,
+     "w": "C",
+     "x": "A UN committee has ordered Cuba to locate the opposition leader Manuel Cuesta Morua by January thirteenth. He was seized after Monday's US strikes on Havana's port. The monitoring group Cubalex counts seventy-three incidents of repression since then."
+    },
+    {
+     "t": 305.81,
+     "w": "M",
+     "x": "Ukraine's military intelligence has published a breakdown of a Russian cruise missile, the Kh-69. It says thirty-seven of the eighty-seven components it identified come from manufacturers based in the US. It's asking for wider sanctions on two Russian electronics makers."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Bitcoin up 5.5%, oil up 0.6%, S&P down 1%",
+   "start": 326.63,
+   "end": 401.12,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-030013",
+    "https://citadelwire.com/posts/2026-12-30-213013",
+    "https://citadelwire.com/posts/2026-12-30-210014"
+   ],
+   "lines": [
+    {
+     "t": 326.63,
+     "w": "C",
+     "x": "Let's get the latest prices from the markets desk, as of about ten twenty tonight. Finley, what has changed in oil since our last show?"
+    },
+    {
+     "t": 335.2,
+     "w": "P",
+     "x": "Brent crude has gone from about eighty-five forty to about eighty-seven dollars a barrel, Elena. Over twenty-four hours, it's up six tenths of a percent."
+    },
+    {
+     "t": 344.75,
+     "w": "P",
+     "x": "Bitcoin is up five and a half percent over the same period, at about fifty thousand, eight hundred and sixty dollars. The S&P 500 is down one percent, at about seventy-three hundred and twenty-four. Gold is up four tenths of a percent, at about thirty-five hundred and sixty-six dollars an ounce."
+    },
+    {
+     "t": 363.53,
+     "w": "M",
+     "x": "What about interest rates, after today's Federal Reserve minutes?"
+    },
+    {
+     "t": 367.71,
+     "w": "P",
+     "x": "The ten-year Treasury yield is at five point zero six percent, up about three and a half hundredths of a point in a day. MarketWatch says it's on track to end a year above five percent for the first time since 2001."
+    },
+    {
+     "t": 381.68,
+     "w": "P",
+     "x": "The minutes show that officials expect more rate increases in 2027, because progress on inflation has stalled. Some were open to larger moves. CoinDesk reported that the tone of the minutes pushed the Nasdaq to its low of the session. James, that's the picture from here."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Judge clears California youth social media law",
+   "start": 401.12,
+   "end": 463.81,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-010013",
+    "https://citadelwire.com/posts/2026-12-31-020013"
+   ],
+   "lines": [
+    {
+     "t": 401.12,
+     "w": "M",
+     "x": "There's been a court ruling today on social media and teenagers in California. Jade is on the tech desk with that one. Who was trying to stop this law?"
+    },
+    {
+     "t": 411.36,
+     "w": "T",
+     "x": "Google, Meta and TikTok were, James. They asked a federal judge to block California's limits on addictive features for users under sixteen. Reuters says the judge refused, and called their arguments unpersuasive."
+    },
+    {
+     "t": 424.58,
+     "w": "C",
+     "x": "So how soon does it apply?"
+    },
+    {
+     "t": 427.0,
+     "w": "T",
+     "x": "It takes effect this Friday, January first, according to The New York Times."
+    },
+    {
+     "t": 431.83,
+     "w": "T",
+     "x": "There's also a new finding about AI and hacking. The security firm Lupovis says an AI agent tool called Numa was probing software called HaloPSA on December third. That was twenty-four days before a critical flaw in it was made public."
+    },
+    {
+     "t": 447.01,
+     "w": "M",
+     "x": "What was the agent doing in there, Jade?"
+    },
+    {
+     "t": 449.45,
+     "w": "T",
+     "x": "According to The Hacker News, it worked through the software's public specifications, and mapped which parts could be reached without logging in. Halo has confirmed limited attacks using the flaw. Elena, back to you for a look at tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Next: more prisoner swaps, Mizuho offline",
+   "start": 463.81,
+   "end": 520.12,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-30-150013",
+    "https://citadelwire.com/posts/2026-12-30-151514",
+    "https://citadelwire.com/posts/2026-12-30-132714"
+   ],
+   "lines": [
+    {
+     "t": 463.81,
+     "w": "C",
+     "x": "Thursday is the last day of the year, and more prisoner exchanges are expected between Russia and Ukraine, during their forty-eight-hour truce."
+    },
+    {
+     "t": 472.49,
+     "w": "M",
+     "x": "At noon Eastern, Japan's Mizuho Bank switches off online and mobile banking for fifty-four hours, as a precaution. And China's December factory figures were scheduled for this evening, but Citadel Wire hasn't carried them yet."
+    },
+    {
+     "t": 488.15,
+     "w": "C",
+     "x": "That wraps up the eleven PM edition of BW1 News. I'm Elena."
+    },
+    {
+     "t": 493.31,
+     "w": "M",
+     "x": "And I'm James. Claire and Miles have the next update, at seven AM tomorrow. They'll be following any decision on Iran, and those prisoner exchanges. Good night, freaks."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 50861.5,
+  "btcChg": 5.4758,
+  "gold": 3566.25,
+  "goldChg": 0.4181,
+  "brent": 87.0325,
+  "brentChg": 0.5784,
+  "spx": 7323.65,
+  "spxChg": -0.9782,
+  "us10y": 5.06015,
+  "us10yChg": 0.7055,
+  "block": 982389,
+  "ts": 1798687223087
+ },
+ "agenda": [
+  {
+   "ts": 1798736400000,
+   "text": "Japan's Mizuho Bank takes its online and mobile banking offline for 54 hours."
+  },
+  {
+   "ts": 1798790400000,
+   "text": "California's law on addictive social media features for users under 16 takes effect."
+  },
+  {
+   "ts": 1798822800000,
+   "text": "The AI chip export law is due to take effect on or about January 1, without President Trump's signature."
+  },
+  {
+   "ts": 1798837260000,
+   "text": "The 48-hour New Year's truce between Russia and Ukraine is due to end."
+  },
+  {
+   "ts": 1799859600000,
+   "text": "The UN committee's deadline for Cuba to locate opposition leader Manuel Cuesta Morua."
+  }
+ ]
+}

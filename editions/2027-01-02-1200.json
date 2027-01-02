@@ -1,0 +1,357 @@
+{
+ "made": 1798908131595,
+ "edition": "Noon",
+ "shift": "afternoon",
+ "hosts": [
+  "Nora",
+  "Theo"
+ ],
+ "dur": 468.45,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 39.1,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "C",
+     "x": "President Trump says the strikes on Iran will go on until what he calls total victory."
+    },
+    {
+     "t": 6.87,
+     "w": "M",
+     "x": "Gas and oil operations stop across more of the Middle East, and airlines are told to keep out of its skies."
+    },
+    {
+     "t": 13.44,
+     "w": "C",
+     "x": "And some new users of the AI app Claude now have to show that they're adults."
+    },
+    {
+     "t": 23.04,
+     "w": "C",
+     "x": "Good afternoon, freaks. This is BW1 News, and you're listening to the noon edition for Saturday, January second. I'm Nora."
+    },
+    {
+     "t": 31.24,
+     "w": "M",
+     "x": "And I'm Theo. Everything you'll hear comes from Citadel Wire, and we begin with the president's remarks in Florida."
+    }
+   ]
+  },
+  {
+   "id": "trump",
+   "desk": "world",
+   "title": "Trump vows Iran strikes to 'total victory'",
+   "start": 39.1,
+   "end": 108.82,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-160015",
+    "https://citadelwire.com/posts/2027-01-02-060015",
+    "https://citadelwire.com/posts/2027-01-02-135438"
+   ],
+   "lines": [
+    {
+     "t": 39.1,
+     "w": "C",
+     "x": "President Trump has now spoken about the new offensive. At Mar-a-Lago this morning, he vowed to keep striking until Iran's war machine is destroyed, and until it's certain that Tehran can never get a nuclear weapon. That's reported by Axios and CNBC."
+    },
+    {
+     "t": 55.07,
+     "w": "M",
+     "x": "Did he say any more about why he ordered this now?"
+    },
+    {
+     "t": 58.03,
+     "w": "C",
+     "x": "He made an allegation. He said Iran's supreme leader, Mojtaba Khamenei, had authorized chemical weapons against American forces, including fentanyl spread through the air. The director of the CIA also claimed that Iranian leaders had cleared the use of chemical and biological agents."
+    },
+    {
+     "t": 75.58,
+     "w": "M",
+     "x": "Those are claims. The intelligence report that the White House released overnight is heavily blacked out. It doesn't show its evidence, and the word fentanyl isn't in any part that can be read."
+    },
+    {
+     "t": 86.62,
+     "w": "C",
+     "x": "Defense Secretary Pete Hegseth spoke about ending the war, which is now ten months old. He said the US would, quote, negotiate with bombs."
+    },
+    {
+     "t": 96.33,
+     "w": "M",
+     "x": "And there's still no independent proof of whether Khamenei survived Friday's strike in Mashhad. Iran's foreign minister told CNN he was certain that he had, but said he hadn't spoken to him."
+    }
+   ]
+  },
+  {
+   "id": "energy",
+   "desk": "world",
+   "title": "Gulf gas and oil shutdowns spread",
+   "start": 108.82,
+   "end": 160.29,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-150015",
+    "https://citadelwire.com/posts/2027-01-02-135438"
+   ],
+   "lines": [
+    {
+     "t": 108.82,
+     "w": "M",
+     "x": "The effect on energy supplies is widening. Qatar's state company, QatarEnergy, has now suspended port operations at two sites, Ras Laffan and Mesaieed. That halts its shipments of liquefied natural gas and refined fuel, according to OilPrice.com."
+    },
+    {
+     "t": 125.67,
+     "w": "C",
+     "x": "Is this reaching beyond the ports now?"
+    },
+    {
+     "t": 127.91,
+     "w": "M",
+     "x": "It is. In Iraq's Kurdistan region, Dana Gas has stopped production at the Khor Mor field. That took away three thousand megawatts of electricity. Israel has also reportedly paused its gas exports to Egypt."
+    },
+    {
+     "t": 141.52,
+     "w": "C",
+     "x": "Ships are leaving as well. Vessels have been evacuated at Fujairah, in the Emirates, and at Sohar and Muscat, in Oman. Those are export hubs that sit outside the Strait of Hormuz."
+    },
+    {
+     "t": 153.07,
+     "w": "M",
+     "x": "All of this follows the ban on oil tankers that Iran's Revolutionary Guard brought into force this morning."
+    }
+   ]
+  },
+  {
+   "id": "uk",
+   "desk": "world",
+   "title": "UK says it doesn't support Iran strikes",
+   "start": 160.29,
+   "end": 195.54,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-160015"
+   ],
+   "lines": [
+    {
+     "t": 160.29,
+     "w": "C",
+     "x": "Britain has broken with Washington over the strikes. Its prime minister, Andy Burnham, says the UK didn't join them, and doesn't support them. The Guardian reports that he said so after an emergency meeting today."
+    },
+    {
+     "t": 173.02,
+     "w": "M",
+     "x": "What did he want the president to do instead?"
+    },
+    {
+     "t": 175.41,
+     "w": "C",
+     "x": "He says he urged Mr. Trump to keep up economic pressure on Iran. That was in a phone call on Friday night. Burnham warned that more fighting could push up the cost of petrol, food and household energy."
+    },
+    {
+     "t": 187.64,
+     "w": "M",
+     "x": "Britain is also advising its citizens against all but essential travel to eight destinations in the Middle East."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Ukraine nuclear plant loses outside power",
+   "start": 195.54,
+   "end": 252.57,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-160015",
+    "https://citadelwire.com/posts/2027-01-02-150015"
+   ],
+   "lines": [
+    {
+     "t": 195.54,
+     "w": "M",
+     "x": "In Ukraine, the Zaporizhzhia nuclear plant has lost all of its external electricity. The plant is occupied by Russia. The news agency Ukrinform reports that it happened after a high-voltage line was disconnected."
+    },
+    {
+     "t": 208.72,
+     "w": "C",
+     "x": "Six Ukrainian regions are severely short of power after new Russian strikes, and critical services there are running on backup generators."
+    },
+    {
+     "t": 216.95,
+     "w": "M",
+     "x": "President Zelensky has also spoken with President Trump. They discussed a ceasefire over Christmas in the Julian calendar, and deliveries of air-defense interceptors."
+    },
+    {
+     "t": 226.59,
+     "w": "C",
+     "x": "Back in the Middle East, Europe's aviation safety agency is telling airlines to avoid the region's airspace at every altitude. Qatar Airways has canceled flights to London, Paris, São Paulo and Dallas. Air France and Lufthansa have suspended routes to Dubai, Tel Aviv and Beirut."
+    },
+    {
+     "t": 244.62,
+     "w": "M",
+     "x": "FlightAware counted about a hundred and eighteen cancellations at Dubai International. That's a fifth of its schedule."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Oil up 10.3%, Bitcoin down 4.9% in a day",
+   "start": 252.57,
+   "end": 325.46,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-162144",
+    "https://citadelwire.com/posts/2027-01-02-160015"
+   ],
+   "lines": [
+    {
+     "t": 252.57,
+     "w": "C",
+     "x": "Allison has the numbers on the markets desk. Oil was above a hundred dollars a barrel at eleven this morning. What's the latest price?"
+    },
+    {
+     "t": 260.29,
+     "w": "P",
+     "x": "It's at about ninety-nine dollars, Nora. That's Brent crude as of eleven twenty-two, and it's up ten point three percent in twenty-four hours. The price at eleven was a hundred dollars and thirty-nine cents."
+    },
+    {
+     "t": 273.03,
+     "w": "P",
+     "x": "Bitcoin is at about forty-six thousand, eight hundred dollars, down four point nine percent in a day. Gold is down seven tenths of a percent, at around thirty-five hundred and fifty-four dollars an ounce."
+    },
+    {
+     "t": 285.35,
+     "w": "P",
+     "x": "The S&P 500 is down one point four percent in Citadel Wire's feed, at about seventy-one hundred and forty-nine. The ten-year Treasury yield is up about seven hundredths of a percentage point, at five point two four percent."
+    },
+    {
+     "t": 299.71,
+     "w": "M",
+     "x": "Tesla has its delivery figures for the year out, too. What do they show?"
+    },
+    {
+     "t": 303.84,
+     "w": "P",
+     "x": "It delivered one point eight four million electric cars in twenty twenty-six, which is a company record. China's BYD still sold more. CNBC and the Financial Times report that Tesla's shares fell last year, their first yearly drop since twenty twenty-two. Theo, that's the markets desk."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Claude starts age checks in three states",
+   "start": 325.46,
+   "end": 406.98,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-162144",
+    "https://citadelwire.com/posts/2027-01-02-150015"
+   ],
+   "lines": [
+    {
+     "t": 325.46,
+     "w": "M",
+     "x": "If you're signing up for the AI app Claude, you may have to prove your age before you can send a message. Jade is on the tech desk. Who does this apply to?"
+    },
+    {
+     "t": 334.38,
+     "w": "T",
+     "x": "Some new users in California, Colorado and New York, Theo, on the web and the desktop app. Anthropic, the company behind Claude, says it's responding to new state regulations. It hasn't said how accounts are picked, or whether this will go nationwide."
+    },
+    {
+     "t": 350.13,
+     "w": "C",
+     "x": "And how does the check actually work?"
+    },
+    {
+     "t": 352.41,
+     "w": "T",
+     "x": "It starts with your email address, which goes to an outside company called Persona. If that doesn't settle it, you're asked for a live selfie, and after that, a government ID. Anthropic says the selfies and ID images are deleted once the check is done."
+    },
+    {
+     "t": 367.42,
+     "w": "T",
+     "x": "It does keep the result, though, even if you delete your account. And there's been a backlash online. Less than a day earlier, Anthropic had apologized for sending chat titles to a different company for two and a half years."
+    },
+    {
+     "t": 380.66,
+     "w": "T",
+     "x": "In Iran, prosecutors have made it a crime to own or use Starlink equipment, or to film the places that were struck. Deutsche Welle reports that, and the monitoring group NetBlocks says the remaining internet networks there are being shut down."
+    },
+    {
+     "t": 395.03,
+     "w": "T",
+     "x": "There's one for Linux users as well. AlmaLinux has reset the password of everyone who ever logged in to its public bug tracker, after a suspected break-in. Back to you, Nora."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "all",
+   "title": "Next: Democrats take control of Congress",
+   "start": 406.98,
+   "end": 468.45,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-02-135438",
+    "https://citadelwire.com/posts/2027-01-02-130015",
+    "https://citadelwire.com/posts/2027-01-02-123258"
+   ],
+   "lines": [
+    {
+     "t": 406.98,
+     "w": "C",
+     "x": "Tomorrow is a busy day, and it starts early. Iran's closure of its airspace is due to run out at three thirty in the morning, Eastern, unless it's extended."
+    },
+    {
+     "t": 416.62,
+     "w": "M",
+     "x": "France's President Macron has called a defense council. In Washington, the new Congress convenes with Democrats in control, and they've pledged votes on war powers."
+    },
+    {
+     "t": 426.5,
+     "w": "C",
+     "x": "The US flight ban over eastern Cuba is due to end at two in the afternoon. Then, at six in the evening, futures trading reopens after the holiday."
+    },
+    {
+     "t": 435.65,
+     "w": "M",
+     "x": "That's the noon edition of BW1 News. If you want to read further into any of these stories, they're all at Citadel Wire. I'm Theo."
+    },
+    {
+     "t": 444.3,
+     "w": "C",
+     "x": "And I'm Nora. We'll be back with you at two PM, with more on the president's plans for Iran and those shutdowns in the Gulf. Take care, freaks."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 46768.5,
+  "btcChg": -4.8667,
+  "gold": 3554.35,
+  "goldChg": -0.7165,
+  "brent": 99.0155,
+  "brentChg": 10.3323,
+  "spx": 7148.55,
+  "spxChg": -1.3993,
+  "us10y": 5.23865,
+  "us10yChg": 1.3279,
+  "block": 982792,
+  "ts": 1798906952182
+ },
+ "agenda": [
+  {
+   "ts": 1798965000000,
+   "text": "Iran's airspace closure is due to expire, unless it's extended."
+  },
+  {
+   "ts": 1799002800000,
+   "text": "The US flight ban over eastern Cuba is due to expire."
+  },
+  {
+   "ts": 1799017200000,
+   "text": "US futures trading reopens after the New Year's holiday."
+  }
+ ]
+}

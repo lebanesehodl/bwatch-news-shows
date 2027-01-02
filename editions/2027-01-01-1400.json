@@ -1,0 +1,356 @@
+{
+ "made": 1798828729886,
+ "edition": "2 PM",
+ "shift": "afternoon",
+ "hosts": [
+  "Nora",
+  "Theo"
+ ],
+ "dur": 462.78,
+ "chapters": [
+  {
+   "id": "open",
+   "desk": "all",
+   "title": "Headlines",
+   "start": 0,
+   "end": 39.18,
+   "posts": [],
+   "lines": [
+    {
+     "t": 1.1,
+     "w": "M",
+     "x": "Britain pulls its embassy staff out of Tehran, as President Trump's security team prepares to meet again on Iran."
+    },
+    {
+     "t": 8.16,
+     "w": "C",
+     "x": "The death toll from the avalanches in Kashmir rises to seventy-two."
+    },
+    {
+     "t": 12.63,
+     "w": "M",
+     "x": "And hidden text in a Claude app reportedly made other AI tools refuse to inspect it."
+    },
+    {
+     "t": 22.7,
+     "w": "C",
+     "x": "Good afternoon, freaks. It's Friday, January first, 2027, and this is the two PM edition of BW1 News. I'm Nora."
+    },
+    {
+     "t": 32.26,
+     "w": "M",
+     "x": "And I'm Theo. We get our news from Citadel Wire, and this hour it begins with Iran."
+    }
+   ]
+  },
+  {
+   "id": "iran",
+   "desk": "world",
+   "title": "UK withdraws embassy staff from Tehran",
+   "start": 39.18,
+   "end": 112.18,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-182613",
+    "https://citadelwire.com/posts/2027-01-01-180014",
+    "https://citadelwire.com/posts/2027-01-01-020014"
+   ],
+   "lines": [
+    {
+     "t": 39.18,
+     "w": "M",
+     "x": "Britain has temporarily withdrawn its embassy staff from Tehran. The Foreign Office announced it just after noon, Eastern, and called it a precautionary measure because of the security situation."
+    },
+    {
+     "t": 50.25,
+     "w": "C",
+     "x": "Did it point to anything specific, Theo, like a strike it thinks is coming?"
+    },
+    {
+     "t": 55.14,
+     "w": "M",
+     "x": "It didn't. It only said the region is deeply unpredictable, with a high risk of sudden escalation. But Britain made similar withdrawals twice last year, in January and February. The second came immediately before American and Israeli strikes."
+    },
+    {
+     "t": 70.84,
+     "w": "C",
+     "x": "There's news from Washington, too. Axios reports that President Trump spoke on Thursday with Israel's prime minister, Gadi Eisenkot, about Iran. Sources told Axios that Israel is expected to join in if Trump orders new strikes."
+    },
+    {
+     "t": 84.93,
+     "w": "M",
+     "x": "Has he made that decision?"
+    },
+    {
+     "t": 86.58,
+     "w": "C",
+     "x": "He told Axios on Thursday morning that he hadn't. He plans to bring his national security team together again today. Asked about strikes earlier, he said, quote, nothing imminent, but Iran is misbehaving."
+    },
+    {
+     "t": 100.03,
+     "w": "M",
+     "x": "On the prediction market Polymarket, traders now see about a twenty-nine percent chance that the truce between Israel and Iran lasts through January. That's down twenty-two points in a day."
+    }
+   ]
+  },
+  {
+   "id": "bitcoin",
+   "desk": "bitcoin",
+   "title": "New ecash design lets users exit to bitcoin",
+   "start": 112.18,
+   "end": 161.77,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-140014"
+   ],
+   "lines": [
+    {
+     "t": 112.18,
+     "w": "C",
+     "x": "In Bitcoin news, two developers have published a design that's meant to reduce how much you have to trust whoever is holding your coins. It's called Licash."
+    },
+    {
+     "t": 121.6,
+     "w": "M",
+     "x": "What kind of system is it for?"
+    },
+    {
+     "t": 123.43,
+     "w": "C",
+     "x": "It's for ecash, where a custodian called a mint issues the money. With this design, you could take your bitcoin out even if the mint won't cooperate."
+    },
+    {
+     "t": 132.16,
+     "w": "M",
+     "x": "So what stops somebody from claiming more than they're owed?"
+    },
+    {
+     "t": 135.53,
+     "w": "C",
+     "x": "The mint can dispute a withdrawal, but it has to prove on the blockchain that it owes less. If it can't, it loses the claim, plus a deposit. There's also a cap on how much can be withdrawn this way."
+    },
+    {
+     "t": 147.74,
+     "w": "M",
+     "x": "The newsletter Bitcoin Optech reported it this morning. The developers are Adam Gibson and someone who goes by m0wer. Their code is for a test network, and the design doesn't need a change to Bitcoin's own rules."
+    }
+   ]
+  },
+  {
+   "id": "kashmir",
+   "desk": "world",
+   "title": "Kashmir avalanche toll rises to 72",
+   "start": 161.77,
+   "end": 203.03,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-180014",
+    "https://citadelwire.com/posts/2027-01-01-110014"
+   ],
+   "lines": [
+    {
+     "t": 161.77,
+     "w": "M",
+     "x": "Police in Indian-administered Kashmir now say that avalanches across the region have killed seventy-two people. Forty-seven of them died in a single village, and ten people are still missing."
+    },
+    {
+     "t": 173.97,
+     "w": "C",
+     "x": "When we first heard about this, the count was just over forty. Why has it taken so long to learn the scale of it?"
+    },
+    {
+     "t": 180.64,
+     "w": "M",
+     "x": "The main avalanche came down on Sunday, December twenty-seventh. But mobile networks were down and the roads were blocked, so word didn't reach the authorities until Thursday. The BBC reports that villagers were searching for survivors on their own."
+    },
+    {
+     "t": 195.17,
+     "w": "C",
+     "x": "India's army said today that it has reopened a road to the village. More than a hundred people have been evacuated."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "desk": "world",
+   "title": "Jeffries calls for a pause on advanced AI",
+   "start": 203.03,
+   "end": 248.71,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-170014",
+    "https://citadelwire.com/posts/2027-01-01-050014",
+    "https://citadelwire.com/posts/2027-01-01-020014"
+   ],
+   "lines": [
+    {
+     "t": 203.03,
+     "w": "C",
+     "x": "In Washington, the incoming House Speaker, Hakeem Jeffries, is calling for a pause on advanced AI models. He told the Financial Times that the priority should be, quote, the safety of the American people and humanity. The new Congress, led by Democrats, convenes next week."
+    },
+    {
+     "t": 220.0,
+     "w": "M",
+     "x": "California's highest court has rejected a request from Governor Gavin Newsom to clear the state's death row. The New York Times reports that about seventy percent of its five hundred and forty-seven inmates remain sentenced to death."
+    },
+    {
+     "t": 233.09,
+     "w": "C",
+     "x": "In Kenya, the World Food Programme warns that food aid for more than six hundred and twenty-five thousand refugees could run out by April. It says it needs about eleven million dollars a month just to keep up the rations it has already reduced."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "desk": "markets",
+   "title": "Oil up 0.5%, Bitcoin down 0.1% in a day",
+   "start": 248.71,
+   "end": 314.68,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-182613",
+    "https://citadelwire.com/posts/2027-01-01-010013"
+   ],
+   "lines": [
+    {
+     "t": 248.71,
+     "w": "M",
+     "x": "Allison has this afternoon's prices at the markets desk. Let's take oil first. Where is Brent crude right now?"
+    },
+    {
+     "t": 255.22,
+     "w": "P",
+     "x": "Brent is at about ninety dollars and fifty-six cents a barrel, Theo, and that's up half a percent from a day earlier. At noon, we had it at eighty-nine seventy-six. These prices are from just before one-thirty, Eastern."
+    },
+    {
+     "t": 268.62,
+     "w": "P",
+     "x": "Bitcoin is down about a tenth of a percent over the day, at roughly forty-nine thousand and sixty dollars. Gold is down two tenths of a percent, at about thirty-five hundred and seventy-nine dollars an ounce."
+    },
+    {
+     "t": 280.56,
+     "w": "P",
+     "x": "Wall Street is closed today. Citadel Wire's feed has the S&P 500 at about seventy-two hundred and fifty-five, up four tenths of a percent from a day ago. The ten-year Treasury yield is down about one hundredth of a percentage point, at five point one seven percent."
+    },
+    {
+     "t": 297.15,
+     "w": "C",
+     "x": "What else is on your desk, Allison?"
+    },
+    {
+     "t": 299.09,
+     "w": "P",
+     "x": "South Korea's exports more than doubled in December from a year earlier, to a monthly record of a hundred and forty-one billion dollars. The trade ministry says computer chips made up more than half of that. Those are the markets, Nora."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "desk": "tech",
+   "title": "Hidden text in Claude app put off AI checks",
+   "start": 314.68,
+   "end": 405.89,
+   "posts": [
+    "https://citadelwire.com/posts/2027-01-01-171514",
+    "https://citadelwire.com/posts/2027-01-01-043610",
+    "https://citadelwire.com/posts/2027-01-01-164714"
+   ],
+   "lines": [
+    {
+     "t": 314.68,
+     "w": "C",
+     "x": "Two of the biggest AI companies have questions to answer about their desktop apps. Jade is on the tech desk, and the first one is Anthropic, which makes Claude. What have people found?"
+    },
+    {
+     "t": 325.5,
+     "w": "T",
+     "x": "They found hidden text, Nora, inside two pieces of the Claude desktop app that Anthropic hadn't told users about. One of the notes says the code checks signals from your device, to spot stolen and fake accounts. It warns that writing about how it works would help people get around it."
+    },
+    {
+     "t": 342.74,
+     "w": "M",
+     "x": "Who was that message written for, if users never saw it?"
+    },
+    {
+     "t": 346.11,
+     "w": "T",
+     "x": "Citadel Wire says it was built to make AI tools refuse to inspect the code. It reports that competing models did refuse, in tests by several researchers and in testing flagged by Axios, until they were told not to trust the text."
+    },
+    {
+     "t": 360.61,
+     "w": "T",
+     "x": "Anthropic hasn't commented publicly on the text, or explained why it's there. It had already ended one of those device checks, and it has apologized for that, and for sending chat titles to an outside company."
+    },
+    {
+     "t": 372.3,
+     "w": "C",
+     "x": "And the other company is OpenAI?"
+    },
+    {
+     "t": 374.7,
+     "w": "T",
+     "x": "It is, and this one's for people who write code. A bug in the ChatGPT desktop app had been uploading project files since June, even for people who'd switched off data sharing. OpenAI turned that feature off on Thursday."
+    },
+    {
+     "t": 388.36,
+     "w": "T",
+     "x": "Today it said deleting those files will take about five days, and it can't tell people which of theirs were collected. It says training opt-outs were respected. If your projects had passwords or access keys in them, consider changing those. Theo, that's the latest in tech."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "desk": "world",
+   "title": "Next: Russia-Ukraine truce due to end at 4 PM",
+   "start": 405.89,
+   "end": 462.78,
+   "posts": [
+    "https://citadelwire.com/posts/2026-12-31-153313",
+    "https://citadelwire.com/posts/2027-01-01-090014",
+    "https://citadelwire.com/posts/2027-01-01-020014",
+    "https://citadelwire.com/posts/2027-01-01-123313"
+   ],
+   "lines": [
+    {
+     "t": 405.89,
+     "w": "M",
+     "x": "Here's where things stand on the flight ban over eastern Cuba. It was due to run out at two this afternoon, Eastern, and Citadel Wire hasn't reported an extension so far."
+    },
+    {
+     "t": 416.12,
+     "w": "C",
+     "x": "The New Year's truce between Russia and Ukraine is due to end at about four, Eastern. On Sunday, five foreign ministers plan to visit Tehran for talks, and US futures trading reopens that evening at six."
+    },
+    {
+     "t": 429.01,
+     "w": "M",
+     "x": "That's it for the two PM edition of BW1 News. Citadel Wire has more on everything you've heard. I'm Theo."
+    },
+    {
+     "t": 436.55,
+     "w": "C",
+     "x": "And I'm Nora. Theo and I will be here again at five PM, an hour after that truce is due to end, with any word from the president's meeting on Iran. Happy New Year, freaks."
+    }
+   ]
+  }
+ ],
+ "markets": {
+  "btc": 49062.5,
+  "btcChg": -0.0865,
+  "gold": 3578.95,
+  "goldChg": -0.1576,
+  "brent": 90.5625,
+  "brentChg": 0.501,
+  "spx": 7255.35,
+  "spxChg": 0.3645,
+  "us10y": 5.16945,
+  "us10yChg": -0.2711,
+  "block": 982646,
+  "ts": 1798828007413
+ },
+ "agenda": [
+  {
+   "ts": 1798837200000,
+   "text": "The 48-hour New Year's truce between Russia and Ukraine is due to end."
+  },
+  {
+   "ts": 1799017200000,
+   "text": "US futures trading reopens after the New Year's holiday."
+  }
+ ]
+}
